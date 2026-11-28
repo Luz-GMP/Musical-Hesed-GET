@@ -1,0 +1,157 @@
+{
+  "date": "2026-11-28",
+  "situation": "Estudos solicitados; imagens sem aprovação artística/LED; tempos provisórios",
+  "tool": "image_gen (integrado)",
+  "sources": [
+    "storyboards/guia-de-construcao.md",
+    "storyboards/briefings-dos-quadros.md (MM-04 Q01–Q04)",
+    "docs/decisoes.md D-63/D-24",
+    "docs/fontes/HESED_Biblia_de_Producao_v0_1.md §§3,5,6",
+    "docs/alinhamento-das-fontes.md",
+    "docs/briefing.md MM-04/MM-05",
+    "docs/roteiro.md Cena 3",
+    "guias/cena-a-cena/cena-03.md",
+    "guias/cena-a-cena/pdf/HESED-roteiro-de-montagem.pdf p.4",
+    "_isaac/recados/PROMPTS-GPT-MM04-MUSICA.md"
+  ],
+  "people": "Usuário determinou manter sem pessoas e usar jardim nos trechos Q06/Q07; não gerar essas figuras.",
+  "images": [
+    {
+      "local": "Q05",
+      "id": "MM-04-Q01",
+      "title": "Jardim pleno",
+      "prompt": "Use case: style-transfer. Crie UMA imagem-base limpa para Cena 3 · Há Muito Tempo Atrás · MM-04, estudo em gravura. Imagem 1 é o alvo de conversão: preserve exatamente sua composição, enquadramento e posição de cada elemento, a árvore de copa ampla à esquerda, o rio ESTREITO em S do fundo central ao primeiro plano, as pedras das margens, as colinas baixas ao fundo e o sol no alto à direita. Imagem 2 é SOMENTE referência de acabamento de gravura; NÃO copie pessoas, fruto, lago ou geografia dela. Converta a imagem 1 em gravura em metal colorida no estilo de Gustave Doré, no mesmo acabamento da imagem 2: hachuras finas e cruzadas visíveis, contorno firme, textura de papel, luz dourada brilhante, sombras em azul-noturno profundo. Não adicione nem remova elementos, pessoas, animais ou texto. Imagem horizontal 16:9 na maior resolução possível, alvo 3840×2160. Paleta: azul-noturno #142B49, sombra azul #101B29, âmbar/dourado #D3A15B, marfim #E8DFCF; céu AZUL com hachura e nuvens em marfim e dourado, sem sépia geral; vermelho apenas se já houver acento pontual. Terço inferior calmo e centro arejado, tom reverente. Sem texto, números, legenda, moldura, borda, marca-d'água, fotografia, 3D ou desenho animado. Um único instante parado; movimento será feito na edição. Sem figuras humanas, fruto ou serpente.",
+      "file": "_isaac/bases/MM04M_Q05_gravura.png",
+      "version": "estudo-gravura-v01",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "bytes": 4468238,
+      "sha256": "ac082d10d3f0d5ce4643045d74b0bb3d7acf4dfa636ecdfd5b779c94e31ee12f",
+      "feedback": "Composição próxima da base original; rio estreito, céu azul e nenhuma figura. Hachura e dourado conferidos.",
+      "approved": false,
+      "references": [
+        "_isaac/bases/MM04_Q01_base.png",
+        "_isaac/bases/MM05_Q03_gravura.png"
+      ]
+    },
+    {
+      "local": "Q01",
+      "id": "MM-04-Q05",
+      "title": "Trevas, terra sem forma",
+      "moment": "0–27 s (PROVISÓRIO)",
+      "body": "Momento anterior à luz: o mesmo vale da imagem 1, ainda sem forma e sem vida. No lugar do prado, águas escuras e paradas seguem o desenho do rio; colinas do fundo são massas escuras quase indistintas. NENHUMA árvore, planta ou nuvem iluminada. Céu e terra quase só azul-noturno #101B29 e #142B49, hachuras densas, brilho mínimo e frio na água para profundidade. Sem sol, estrelas ou fonte de luz visível. Silencioso e misterioso, reverente, não assustador. Não copiar a árvore ou luz dourada das referências; usar só geografia e técnica de gravura. Sem lua, raios ou fogo.",
+      "prompt": "Use case: illustration-story. UMA única imagem-base de estudo para Cena 3 · Há Muito Tempo Atrás · MM-04. Gravura em metal colorida no estilo de Gustave Doré, com o mesmo acabamento da referência de estilo anexada: hachuras finas e cruzadas, contorno firme, textura de papel, luz dourada brilhante, sombras em azul-noturno profundo. Horizontal 16:9, na maior resolução possível, alvo 3840×2160. Paleta azul-noturno #142B49, sombra azul #101B29, âmbar/dourado #D3A15B, marfim #E8DFCF; céu AZUL com hachura, não sépia geral. Sem texto, números, legenda, moldura, borda, marca-d'água, fotografia, 3D ou desenho animado. Um único instante parado; movimento será feito na edição. Momento anterior à luz: o mesmo vale da imagem 1, ainda sem forma e sem vida. No lugar do prado, águas escuras e paradas seguem o desenho do rio; colinas do fundo são massas escuras quase indistintas. NENHUMA árvore, planta ou nuvem iluminada. Céu e terra quase só azul-noturno #101B29 e #142B49, hachuras densas, brilho mínimo e frio na água para profundidade. Sem sol, estrelas ou fonte de luz visível. Silencioso e misterioso, reverente, não assustador. Não copiar a árvore ou luz dourada das referências; usar só geografia e técnica de gravura. Sem lua, raios ou fogo. Preserve o eixo e a geografia da imagem 1: o curso estreito de água em S vem do fundo central ao primeiro plano; colinas baixas, horizonte abaixo do meio, luz vinda do alto à direita. Só quando houver vegetação neste estado, a árvore fica à esquerda. Terço inferior calmo, sem elemento importante pois ali fica a dança no palco; centro arejado. Tom reverente. Sem pessoas, figura humana ou silhueta, fruto em destaque, serpente ou construções.",
+      "file": "_isaac/bases/MM04M_Q01_gravura.png",
+      "version": "estudo-gravura-v01",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "bytes": 3345798,
+      "sha256": "875728b316771d718a362f62b5438d53d71e4e75c4ed3cdac0c99e566fe1a643",
+      "feedback": "Trevas em azul-noturno, sem vegetação ou fonte visível; relevo e curso de água legíveis.",
+      "approved": false,
+      "references": [
+        "_isaac/bases/MM04M_Q05_gravura.png",
+        "_isaac/bases/MM05_Q03_gravura.png"
+      ]
+    },
+    {
+      "local": "Q02",
+      "id": "MM-04-Q06",
+      "title": "Haja luz",
+      "moment": "27–36 s (PROVISÓRIO)",
+      "body": "Momento do primeiro instante da luz. O mesmo vale ainda sem vida; a terceira imagem é o estado anterior Q01 e deve preservar o mesmo curso da água e as colinas. Uma luz dourada e marfim rompe as nuvens no alto à direita, no lugar do sol da imagem 1, derramando feixes diagonais sobre céu e águas que refletem o dourado. Colinas ganham contorno, primeiras manchas de terra seca nas margens. AINDA SEM árvore e SEM vegetação. Metade esquerda ainda azul-noturno, luz avançando da direita para a esquerda. Brilho forte com textura nos claros, sem branco estourado. Sem disco solar de desenho animado, mão ou rosto nas nuvens, pomba.",
+      "prompt": "Use case: illustration-story. UMA única imagem-base de estudo para Cena 3 · Há Muito Tempo Atrás · MM-04. Gravura em metal colorida no estilo de Gustave Doré, com o mesmo acabamento da referência de estilo anexada: hachuras finas e cruzadas, contorno firme, textura de papel, luz dourada brilhante, sombras em azul-noturno profundo. Horizontal 16:9, na maior resolução possível, alvo 3840×2160. Paleta azul-noturno #142B49, sombra azul #101B29, âmbar/dourado #D3A15B, marfim #E8DFCF; céu AZUL com hachura, não sépia geral. Sem texto, números, legenda, moldura, borda, marca-d'água, fotografia, 3D ou desenho animado. Um único instante parado; movimento será feito na edição. Momento do primeiro instante da luz. O mesmo vale ainda sem vida; a terceira imagem é o estado anterior Q01 e deve preservar o mesmo curso da água e as colinas. Uma luz dourada e marfim rompe as nuvens no alto à direita, no lugar do sol da imagem 1, derramando feixes diagonais sobre céu e águas que refletem o dourado. Colinas ganham contorno, primeiras manchas de terra seca nas margens. AINDA SEM árvore e SEM vegetação. Metade esquerda ainda azul-noturno, luz avançando da direita para a esquerda. Brilho forte com textura nos claros, sem branco estourado. Sem disco solar de desenho animado, mão ou rosto nas nuvens, pomba. Preserve o eixo e a geografia da imagem 1: o curso estreito de água em S vem do fundo central ao primeiro plano; colinas baixas, horizonte abaixo do meio, luz vinda do alto à direita. Só quando houver vegetação neste estado, a árvore fica à esquerda. Terço inferior calmo, sem elemento importante pois ali fica a dança no palco; centro arejado. Tom reverente. Sem pessoas, figura humana ou silhueta, fruto em destaque, serpente ou construções.",
+      "file": "_isaac/bases/MM04M_Q02_gravura.png",
+      "version": "estudo-gravura-v01",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "bytes": 3733877,
+      "sha256": "e71e8c89bba0366aa009af122ce8eeae36a27cd38728b8fec85e6c21212a624b",
+      "feedback": "Luz entra do alto à direita; esquerda escura, margens sem árvores/vegetação.",
+      "approved": false,
+      "references": [
+        "_isaac/bases/MM04M_Q05_gravura.png",
+        "_isaac/bases/MM05_Q03_gravura.png",
+        "_isaac/bases/MM04M_Q01_gravura.png"
+      ]
+    },
+    {
+      "local": "Q03",
+      "id": "MM-04-Q07",
+      "title": "Plantas, deserto, riacho e montes",
+      "moment": "36–45 s (PROVISÓRIO)",
+      "body": "Momento da terra se encher de plantas. O mesmo vale da imagem 1 em plano um pouco mais aberto: rio em S agora é riacho claro entre pedras, margens com capim, arbustos e flores pequenas; à direita ao longe um trecho discreto de terra seca e dunas baixas, mais ao fundo um monte rochoso. Árvore à esquerda jovem, ainda sem copa cheia, no mesmo ponto do tronco da referência. Luz dourada do alto à direita, dia claro, céu azul com hachura. Sem animais.",
+      "prompt": "Use case: illustration-story. UMA única imagem-base de estudo para Cena 3 · Há Muito Tempo Atrás · MM-04. Gravura em metal colorida no estilo de Gustave Doré, com o mesmo acabamento da referência de estilo anexada: hachuras finas e cruzadas, contorno firme, textura de papel, luz dourada brilhante, sombras em azul-noturno profundo. Horizontal 16:9, na maior resolução possível, alvo 3840×2160. Paleta azul-noturno #142B49, sombra azul #101B29, âmbar/dourado #D3A15B, marfim #E8DFCF; céu AZUL com hachura, não sépia geral. Sem texto, números, legenda, moldura, borda, marca-d'água, fotografia, 3D ou desenho animado. Um único instante parado; movimento será feito na edição. Momento da terra se encher de plantas. O mesmo vale da imagem 1 em plano um pouco mais aberto: rio em S agora é riacho claro entre pedras, margens com capim, arbustos e flores pequenas; à direita ao longe um trecho discreto de terra seca e dunas baixas, mais ao fundo um monte rochoso. Árvore à esquerda jovem, ainda sem copa cheia, no mesmo ponto do tronco da referência. Luz dourada do alto à direita, dia claro, céu azul com hachura. Sem animais. Preserve o eixo e a geografia da imagem 1: o curso estreito de água em S vem do fundo central ao primeiro plano; colinas baixas, horizonte abaixo do meio, luz vinda do alto à direita. Só quando houver vegetação neste estado, a árvore fica à esquerda. Terço inferior calmo, sem elemento importante pois ali fica a dança no palco; centro arejado. Tom reverente. Sem pessoas, figura humana ou silhueta, fruto em destaque, serpente ou construções.",
+      "file": "_isaac/bases/MM04M_Q03_gravura.png",
+      "version": "estudo-gravura-v01",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "bytes": 4383435,
+      "sha256": "c42906edc4d2b19c0c7f0d1f50f0355fdcf575f62076d990b8d852e864b25616",
+      "feedback": "Árvore com copa reduzida e vegetação, dunas/monte à direita; riacho ficou mais raso e pedregoso, variação a conferir na dissolução.",
+      "approved": false,
+      "references": [
+        "_isaac/bases/MM04M_Q05_gravura.png",
+        "_isaac/bases/MM05_Q03_gravura.png"
+      ]
+    },
+    {
+      "local": "Q04",
+      "id": "MM-04-Q08",
+      "title": "Animais pequenos na paisagem",
+      "moment": "45–58,5 s (PROVISÓRIO)",
+      "body": "Momento da vida que se move. Mesmo vale, enquadramento, árvore já com copa cheia, curso estreito do rio em S, pedras e colinas da imagem 1. Acrescentar animais PEQUENOS no plano médio e ao fundo, NENHUM protagonista: pequeno bando de aves no céu em diagonal, cervos bebendo no rio ao fundo, leão deitado em paz perto de cordeiro na margem direita ao longe, elefante e girafa pequenos junto às colinas; peixes apenas sugeridos por reflexos na água. Todos calmos e em harmonia; animais de terra com altura visual máxima de 4% do quadro e fora do terço inferior. Luz dourada do alto à direita. Sem animal grande no primeiro plano, caça, briga ou dentes à mostra.",
+      "prompt": "Use case: illustration-story. UMA única imagem-base de estudo para Cena 3 · Há Muito Tempo Atrás · MM-04. Gravura em metal colorida no estilo de Gustave Doré, com o mesmo acabamento da referência de estilo anexada: hachuras finas e cruzadas, contorno firme, textura de papel, luz dourada brilhante, sombras em azul-noturno profundo. Horizontal 16:9, na maior resolução possível, alvo 3840×2160. Paleta azul-noturno #142B49, sombra azul #101B29, âmbar/dourado #D3A15B, marfim #E8DFCF; céu AZUL com hachura, não sépia geral. Sem texto, números, legenda, moldura, borda, marca-d'água, fotografia, 3D ou desenho animado. Um único instante parado; movimento será feito na edição. Momento da vida que se move. Mesmo vale, enquadramento, árvore já com copa cheia, curso estreito do rio em S, pedras e colinas da imagem 1. Acrescentar animais PEQUENOS no plano médio e ao fundo, NENHUM protagonista: pequeno bando de aves no céu em diagonal, cervos bebendo no rio ao fundo, leão deitado em paz perto de cordeiro na margem direita ao longe, elefante e girafa pequenos junto às colinas; peixes apenas sugeridos por reflexos na água. Todos calmos e em harmonia; animais de terra com altura visual máxima de 4% do quadro e fora do terço inferior. Luz dourada do alto à direita. Sem animal grande no primeiro plano, caça, briga ou dentes à mostra. Preserve o eixo e a geografia da imagem 1: o curso estreito de água em S vem do fundo central ao primeiro plano; colinas baixas, horizonte abaixo do meio, luz vinda do alto à direita. Só quando houver vegetação neste estado, a árvore fica à esquerda. Terço inferior calmo, sem elemento importante pois ali fica a dança no palco; centro arejado. Tom reverente. Sem pessoas, figura humana ou silhueta, fruto em destaque, serpente ou construções.",
+      "file": "_isaac/bases/MM04M_Q04_gravura.png",
+      "version": "estudo-gravura-v01",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "bytes": 4174923,
+      "sha256": "a6977bde92171095d3101d4f67a3b08b0059f4294dbb87065760473a0ad82457",
+      "feedback": "Animais pequenos ao fundo, nenhum em primeiro plano; mantém paisagem como foco.",
+      "approved": false,
+      "references": [
+        "_isaac/bases/MM04M_Q05_gravura.png",
+        "_isaac/bases/MM05_Q03_gravura.png"
+      ]
+    },
+    {
+      "local": "Q08",
+      "id": "MM-04-Q09",
+      "title": "Jardim em glória",
+      "moment": "180–239 s (PROVISÓRIO)",
+      "body": "Jardim pleno no auge para o refrão final: EXATAMENTE mesma composição da imagem 1 Q05, mesma árvore, mesmo rio estreito em S, mesmas pedras e colinas. Mudar só intensidade e temperatura da luz: um pouco mais alta e quente, dourado nas nuvens e refletido ao longo do rio, flores pequenas marfim/dourado nas margens e poucas aves pequenas no céu. Manter céu azul, sombras azul-noturno e detalhes de gravura. Plenitude sem brilho de final de espetáculo, sem branco estourado nem raios exagerados. Sem animais em destaque.",
+      "prompt": "Use case: illustration-story. UMA única imagem-base de estudo para Cena 3 · Há Muito Tempo Atrás · MM-04. Gravura em metal colorida no estilo de Gustave Doré, com o mesmo acabamento da referência de estilo anexada: hachuras finas e cruzadas, contorno firme, textura de papel, luz dourada brilhante, sombras em azul-noturno profundo. Horizontal 16:9, na maior resolução possível, alvo 3840×2160. Paleta azul-noturno #142B49, sombra azul #101B29, âmbar/dourado #D3A15B, marfim #E8DFCF; céu AZUL com hachura, não sépia geral. Sem texto, números, legenda, moldura, borda, marca-d'água, fotografia, 3D ou desenho animado. Um único instante parado; movimento será feito na edição. Jardim pleno no auge para o refrão final: EXATAMENTE mesma composição da imagem 1 Q05, mesma árvore, mesmo rio estreito em S, mesmas pedras e colinas. Mudar só intensidade e temperatura da luz: um pouco mais alta e quente, dourado nas nuvens e refletido ao longo do rio, flores pequenas marfim/dourado nas margens e poucas aves pequenas no céu. Manter céu azul, sombras azul-noturno e detalhes de gravura. Plenitude sem brilho de final de espetáculo, sem branco estourado nem raios exagerados. Sem animais em destaque. Preserve o eixo e a geografia da imagem 1: o curso estreito de água em S vem do fundo central ao primeiro plano; colinas baixas, horizonte abaixo do meio, luz vinda do alto à direita. Só quando houver vegetação neste estado, a árvore fica à esquerda. Terço inferior calmo, sem elemento importante pois ali fica a dança no palco; centro arejado. Tom reverente. Sem pessoas, figura humana ou silhueta, fruto em destaque, serpente ou construções.",
+      "file": "_isaac/bases/MM04M_Q08_gravura.png",
+      "version": "estudo-gravura-v01",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "bytes": 4159056,
+      "sha256": "bb915c6d42dbf8b8d6be1cba5f0528405ded1096f2d28300a88f02d5b661f960",
+      "feedback": "Mesma geografia próxima de Q05, luz mais quente e poucas aves; sem pessoas.",
+      "approved": false,
+      "references": [
+        "_isaac/bases/MM04M_Q05_gravura.png",
+        "_isaac/bases/MM05_Q03_gravura.png"
+      ]
+    }
+  ]
+}
