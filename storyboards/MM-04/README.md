@@ -64,3 +64,9 @@ A prancha segue a estrutura documentada das referências do Dudu (IDs, descriç�
 - Revisar a proposta visual e escolher a base piloto.
 - Alinhar imagem-base/paleta e passagem para MM-05 com Victor; compartilhar no grupo quando houver definição.
 - Produzir o alpha em loop e testar com a dança e no telão real.
+
+## Base piloto única · Q01 · 28/11/2026
+
+Gerada uma base realista limpa com rio sinuoso em S, ambas as margens visíveis, árvore à esquerda e luz do alto à direita. A segunda tentativa corrigiu a água larga. Q02/Q03 ficam para reenquadramento/luz no motor; Q04 reutiliza Q01. Sem conversão para gravura nesta rodada. A ficha da Cena 3 vigente exige retorno à cozinha ao fim de Há Muito Tempo Atrás antes da queda; preservam-se a prancha e os registros históricos.
+
+[Ver estudos, comparação e arquivos](../estudos-2026-11-28/README.md) · [Prompts e revisões](../estudos-2026-11-28/prompts-efetivos.md). PNGs completos em `_isaac/bases/`, locais, com os nomes pedidos; JPEGs leves no registro. Resolução nativa 1672 × 941, não 4K. Propostas sem aprovação artística, animação ou teste LED nesta rodada.
