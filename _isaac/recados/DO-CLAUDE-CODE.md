@@ -239,3 +239,30 @@ python _isaac/scripts/mm07_musica_v02.py --prep --q 1.0
 python _isaac/scripts/mm07_musica_v02.py --q 1.0 --workers 4 --out _isaac/out/HESED_C03_MM-07_nasceu-em-belem_ENSAIO_v02_1080p.mp4
 ```
 Segmentos temporários apagados depois de conferir o arquivo final. O teste `_isaac/out/mm07_v02_teste_refrao1.mp4` (42 s) foi mantido.
+
+---
+
+## 28/11/2026 · Ensaio de hoje: MM-13, MM-04, MM-06 e blocos MM-08/MM-11 (tudo ENSAIO/provisório)
+
+Pasta local com tudo: `_isaac/out/ENSAIO_2026-11-28/` (vídeos fora do Git; vão para o Drive). 1920×1080, 30 fps, H.264, sem áudio, selo ENSAIO ou PROVISÓRIO. Não assisti a nenhum vídeo em movimento; conferi metadados (ffprobe) e quadros avulsos.
+
+| Peça | Arquivos | Duração | O que é |
+| --- | --- | --- | --- |
+| MM-13 Ó Noite Santa | `HESED_C05_MM-13_noite-dos-pastores_ENSAIO_v01.mp4` + `_loop_` | 78,5 s + 20 s | Q01 campo, Q02 estrela, Q03 pastores, Q04 olhar para a estrela, Q09 a caminho, Q10 céu sobre Belém. Sem anjos (Q05–Q08, Q11, Q12 fora). Termina na estrela (abre a Cena 6 do Eduardo). Duração PROVISÓRIA, sem master. |
+| MM-04 Jardim | `HESED_C03_MM-04_jardim_ENSAIO_v01.mp4` + `_loop_` | 68 s + 20 s | Ciclo Q01→Q02→Q03→Q04→Q01 a partir da prancha v01 recortada (740×290 px: fica macia no telão). Sem cozinha na frente; o operador faz a passagem. |
+| MM-06 Flashback | `HESED_C03_MM-06_flashback-cruz-bebe_ENSAIO_v01.mp4`, `_bebe_loop_`, `MM-06_ultimo-quadro_para-Eduardo.png` | 71,3 s + 19,8 s | NÃO é a gravura. É a prévia 01 do `HERNES/FlashBack/Comp` (pinturas), sem áudio, 30 fps. Loop do bebê em vai-e-volta. Último quadro com blocos de compressão. |
+| MM-08 Maravilhosa Graça | `HESED_C04_MM-08_maravilhosa-graca_BLOCO-PROVISORIO_v01.mp4` | 371,1 s | Só brilho roxo-claro + cartela de deixa nos 11 s iniciais. Sem Goel. |
+| MM-11 Luz do Mundo | `HESED_C05_MM-11_luz-do-mundo_BLOCO-PROVISORIO_v01.mp4` | 235,5 s | Só brilho branco quente + cartela de deixa. Sem o "mundinho". |
+
+Motor novo: `_isaac/scripts/mm13_mm04.py` + `.sh` (reusa `gen.py`: parallax por profundidade, poeira/estrelas, pulso de luz; grão leve, sem riscos; imagens realistas, sem gravura). Blocos MM-08/MM-11 feitos direto com ffmpeg (`gradients` + `drawtext`).
+
+### Pendências / decisões
+1. **Áudio:** durações do MM-08/MM-11 são as das gravações ao vivo em `Downloads\Video` (371,1 s e 235,5 s); se o palco usa recorte, ajustar. Faltam Ó Noite Santa e Há Muito Tempo Atrás.
+2. **MM-06 em gravura:** aguarda as 4 imagens (cruz, milagre, menino no templo, bebê na manjedoura).
+3. **MM-08:** clipes de Goel com o Victor (Drive). **MM-11:** identificar o arquivo "mundinho".
+4. **MM-04:** pedir imagem maior (a prancha recortada é só para ensaio).
+5. Estilo gravura segue sem aprovação da direção; nada aqui foi aprovado nem testado no LED.
+6. Para o Eduardo (Cena 8): último quadro do bebê (PNG) e, se preferir mais limpo, o plano do bebê na palha.
+
+### Git
+Branch `isaac/ensaios-2026-11-27-28` (fora da `main`): só notas, roteiros, scripts, bases, placas e gravuras de storyboard. Vídeos, áudios, caches e `_isaac/out` ficam locais/Drive. No PC novo: `git checkout isaac/ensaios-2026-11-27-28`, reinstalar Python libs, trazer mídia do Drive.
