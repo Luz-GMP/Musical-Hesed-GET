@@ -57,6 +57,7 @@ Os prompts abaixo já repetem a instrução de imagem limpa; ao levá-los à fer
 
 - [MM-03 · Casa da Religiosidade](#mm-03--casa-da-religiosidade)
 - [MM-04 · Criação perfeita](#mm-04--criação-perfeita)
+- [MM-06 · Regressão · estudo em gravura](#mm-06--regressão--estudo-em-gravura)
 - [MM-05 · Queda — silhuetas de luz](#mm-05--queda--silhuetas-de-luz)
 
 - [MM-07 · Nasceu em Belém](#mm-07--nasceu-em-belém)
@@ -597,6 +598,21 @@ As oito placas foram geradas em **1672×941** e exportadas em **3840×2160**, PN
 
 > Crie uma única imagem-base individual para MM-10-Q12, HESED, Cena 5: Horizonte da Terra e foco luminoso no céu conforme a prancha; luz com forma simples e espaço limpo ao redor. Plano geral estável, ponto luminoso isolado e curva terrestre baixa. Iluminação e cor: azul profundo e branco quente controlado; o brilho final deve ser combinado com Isaac. Estilo realista e cinematográfico, reverente, textura natural e leitura clara no telão. Preserve margem para reenquadramento. Sem texto, timecode, moldura, grade ou colagem. Evite: finalizar em branco total sem acordo, fixar a saída em 04:00 ou impor efeito ao responsável seguinte.
 
+
+#### Estudo adicional · MM-10-Q12 · 28/11/2026
+
+Pedido local de Isaac, executado por Codex; proposta sem aprovação. Alternativa de estrela pequena de quatro pontas, preservando o disco atual. Q12 acompanha a fala de João 1 e entrega ao mundinho MM-11, arquivo ainda não identificado (P-10). A escolha disco/estrela depende de Isaac/direção e não será registrada como decisão aprovada.
+
+Referências na ordem: storyboards/_gravura-ensaio/MM-10/MM10-Q12-gravura.png, _isaac/bases/MM05_Q03_gravura.png. Fontes documentais: as mesmas da rodada MM-06 registrada abaixo, mais o contrato e quadros vizinhos desta peça.
+
+**Prompt preparado:**
+
+```text
+Converta a imagem 1 mantendo a mesma curvatura da Terra, o mesmo céu estrelado e a mesma gravura em metal colorida da imagem 2 (hachuras finas e cruzadas, dourado, azul-noturno). Troque o grande disco solar por uma estrela brilhante de quatro pontas, isolada, relativamente pequena, pousada logo acima do horizonte, no centro do quadro, com brilho dourado-marfim controlado e raios finos. Deixe bastante espaço escuro e limpo ao redor dela. Não termine em branco total. Sem texto, moldura ou marca-d'água. Horizontal 16:9, maior resolução possível.
+```
+
+**Arquivo/versão/feedback:** [cópia leve de estudo](estudos-2026-11-28/MM-10/MM10-Q12.jpg); PNG completo local `_isaac/bases/MM10_Q12_estrela_gravura.png`, 1672 × 941, estudo v01 de 28/11, sem aprovação artística/LED. [Prompt efetivamente enviado, referências, revisão e hash](estudos-2026-11-28/registro-geracao.json); [comparações e operação](estudos-2026-11-28/README.md).
+
 ## MM-13 · Noite, estrela, pastores e anjos
 
 **Cena:** 7. **Responsável:** Eduardo (Dudu). **Ficha-resumo:** [MM-13/README.md](MM-13/README.md).
@@ -997,6 +1013,21 @@ As oito placas foram geradas em **1672×941** e exportadas em **3840×2160**, PN
 - **Referências usadas:** fontes documentais listadas no contrato; sem referência visual externa fornecida.
 - **Tempo:** gatilhos de fala; duração variável, sem medição de áudio disponível.
 - **Arquivo/versão/feedback:** incluído na [prancha v01](<MM-04/STB MM04.jpg>), 1536×1024, JPEG de 673.733 bytes; ver registro de geração e revisão abaixo. Base individual não produzida; aprovação pendente.
+
+
+#### Estudo adicional · MM-04-Q01 · 28/11/2026
+
+Pedido local de Isaac, executado por Codex; proposta sem aprovação. Base piloto realista única. Q02/Q03 serão derivados por reenquadramento/luz; Q04 reutiliza Q01. Seguir a Cena 3 vigente: voltar à cozinha ao fim da música antes da queda, sem adotar a passagem direta histórica. A ficha antiga cita responsáveis e ausência da Bíblia de outubro; nesta rodada a Bíblia foi consultada e Isaac prepara MM-04/MM-05.
+
+Referências na ordem: storyboards/MM-04/STB MM04.jpg. Fontes documentais: as mesmas da rodada MM-06 registrada abaixo, mais o contrato e quadros vizinhos desta peça.
+
+**Prompt preparado:**
+
+```text
+Crie UMA única imagem horizontal 16:9 na maior resolução possível (alvo 3840×2160). Paisagem natural harmoniosa ao amanhecer, grande plano geral ao nível dos olhos. Um rio calmo curva do fundo central até o primeiro plano. Uma árvore de copa ampla à esquerda. Margem gramada com arbustos discretos à direita. Colinas baixas ao fundo. Horizonte abaixo do meio do quadro; centro arejado e limpo. Luz natural branca e dourada vinda do alto à direita, céu azul delicado, textura nos claros, sombras abertas, verde natural de apoio sem dominar a imagem. Realista e cinematográfico, reverente, com profundidade e margem para reenquadramento e movimento. Sem pessoas, animais em destaque, construções, fruto, serpente, grade, colagem, texto, número, legenda, marca-d'água ou elementos modernos. Use a imagem anexada apenas como referência de atmosfera e posição dos elementos; não copie a moldura nem divida em painéis.
+```
+
+**Arquivo/versão/feedback:** [cópia leve de estudo](estudos-2026-11-28/MM-04/MM04-Q01.jpg); PNG completo local `_isaac/bases/MM04_Q01_base.png`, 1672 × 941, estudo v01 de 28/11, sem aprovação artística/LED. [Prompt efetivamente enviado, referências, revisão e hash](estudos-2026-11-28/registro-geracao.json); [comparações e operação](estudos-2026-11-28/README.md).
 
 ### MM-04-Q02 · Vida em movimento
 
@@ -1868,3 +1899,133 @@ Usuário solicita cada imagem correspondente aos quatro quadros antes da publica
 - **Referências usadas:** quadros planejados Q01/Q02; MM12-Q06 e MM13-Q06 v09 somente para continuidade tonal.
 - **Tempo:** reservar ao crescimento musical real; duração a medir com o master.
 - **Arquivo/versão/feedback:** [MM17-Q03.png](MM-17/alpha-v02/assets/MM17-Q03.png), 1672×941 px, 2.144.404 bytes, SHA-256 `413a4d3928a44fb4a89388d61ea26c01826c2450dbf2da3391978666b26c2cba`. Revisão visual da direção pendente.
+
+## MM-06 · Regressão · estudo em gravura
+
+**Cena 3 · Isaac · 28/11/2026 · proposta para revisão.** Pedido: executar o recado local de pendências de 28/11. A autorização é para produzir estudos; não aprova o estilo gravura para o espetáculo. A composição Q04 de 27/11 e suas camadas permanecem preservadas, em avaliação; o novo Q04 centralizado com Maria/José é uma alternativa explícita, sem substituir o quadro sob a lanterna nem sua continuidade com MM12-Q06 V06.
+
+**Fontes consultadas:** guia de construção; este caderno (MM-04 Q01–Q04, MM-10 Q03/Q11/Q12 e MM-07); Bíblia v0.1 §§3, 5.1–5.2 e 6; alinhamento das fontes; briefing MM-04/MM-06/MM-10; roteiro Cenas 3 e 5; roteiro de montagem pp. 4 e 6; fichas das Cenas 3 e 5; ficha MM-06, retomada e composição Q04 de 27/11; decisões D-00/D-01/D-24/D-54/D-55; status, pendências, dependências e fila de Isaac. D-01 continua proposta. Responsabilidade atual: Isaac na Cena 3 e Victor na Cena 8; Eduardo é autor de bases existentes.
+
+**Função visual:** montagem narrativa reversa; personagens históricos necessários no telão conforme briefing/Bíblia. **Palco:** Mari e as detentas conversam à mesa; não projetar cópias delas. **Entrada:** Profanação pergunta como Deus resolveria a situação; Mari responde “Enviando alguém pra nos salvar”. **Recebe:** fim da queda MM-05, operada por Isaac. **Saída:** manter bebê enquanto houver diálogo e passar ao céu MM-07 em Nasceu em Belém, após a resposta da Ladra sobre Belém da Judeia. Música de Marcus Salles preparada por Isaac; sem master medido nesta entrega. Victor reutiliza na Cena 8 somente o quadro confirmado por Isaac/direção. Não reescrever os sinais existentes por causa de uma alternativa.
+
+**Contrato do estudo:** gravura em metal colorida, hachuras finas/cruzadas e papel; azul-noturno #142B49 (base), azul #101B29 (sombra), âmbar #D3A15B (luz), marfim #E8DFCF (tecido/claros), vermelho apenas pontual. Luz dourada controlada e sombras legíveis. Jesus adulto de lado/de costas ou distante, cabelo longo ondulado castanho, barba e túnica clara; referências locais MM05_Q03_gravura (acabamento apenas) e MM10-Q03-gravura (identidade/figurino apenas). Sem copiar nudez/fruto da referência de estilo nem cosmos da referência de identidade. Centro respirável; quadros limpos, sem texto, moldura, sangue ou nudez. Movimento/efeitos na edição futura; nenhum loop, vídeo ou sincronismo comprovado por estas bases.
+
+### MM-06-Q01 · A cruz
+
+- **Situação/origem:** estudo v01, proposta do recado de Isaac; sem aprovação artística.
+- **Função narrativa/gatilho:** estágio da regressão iniciada em “Enviando alguém pra nos salvar”; entradas internas a combinar com a fala real.
+- **Imagem-base:** Colina do Gólgota ao entardecer; cruz à direita com silhueta pequena coberta e sem detalhe corporal, três pessoas enlutadas de costas ao pé da colina.
+- **Composição:** Plano geral distante; cruz na direita, centro/esquerda arejados.
+- **Luz/cor:** Azul-noturno nas nuvens; raio dourado atrás da cruz.
+- **Continuidade/animação/transição:** Abre a regressão; dissolve/recuo proposto para o ministério, sem tempos fixos.
+- **Evitar:** texto, molduras, close de dor, sangue, nudez, objetos modernos, rosto detalhado de Jesus ou copiar a cena das referências.
+- **Referências:** _isaac/bases/MM05_Q03_gravura.png, storyboards/_gravura-ensaio/MM-10/MM10-Q03-gravura.png; `HERNES/FlashBack/Comp` não localizado/consultado.
+- **Tempo:** a definir por fala/ensaio; nenhum timecode musical inventado.
+- **Prompt preparado:**
+
+```text
+Gravura em metal colorida no estilo de Gustave Doré, no mesmo acabamento da imagem de referência anexada: hachuras finas e cruzadas, contorno firme, textura de papel, luz dourada brilhante, sombras em azul-noturno profundo. Imagem horizontal 16:9, na maior resolução possível. Paleta: azul-noturno #142B49, sombra azul #101B29, âmbar/dourado #D3A15B, marfim #E8DFCF; vermelho só como acento pontual. Sem texto, números, legenda, moldura, borda, marca-d'água, estilo fotográfico, 3D ou desenho animado. Um único instante parado; o movimento será feito na edição.
+
+Momento: a cruz. Colina do Gólgota ao entardecer, vista de longe. Uma cruz de madeira em primeiro plano à direita, recortada contra um céu azul-noturno carregado, com um único raio dourado rompendo as nuvens atrás dela. Uma silhueta humana pequena e distante na cruz, sem rosto, sem sangue, sem detalhe do corpo. Ao pé da colina, duas ou três figuras de costas, de manto, abaixadas, de luto. Reverente e silencioso. Centro e esquerda do quadro arejados.
+
+Não incluir: close, expressão de dor, sangue, soldados, texto.
+Referências: imagem 1 fornece apenas acabamento de gravura e paleta; imagem 2 fornece identidade visual de Jesus adulto (cabelo longo ondulado castanho, barba, túnica clara simples, perfil discreto). Não copiar nudez, fruto, personagens ou paisagem da imagem 1; não copiar o cosmos da imagem 2. Manter o centro respirável e preservar reverência. Gerar uma única base limpa 16:9, alvo 3840×2160; sem prancha.
+```
+
+- **Arquivo/versão/feedback:** [cópia leve de estudo](estudos-2026-11-28/MM-06/MM06-Q01.jpg); PNG completo local `_isaac/bases/MM06_Q01_gravura.png`, 1672 × 941, estudo v01 de 28/11, sem aprovação artística/LED. [Prompt efetivamente enviado, referências, revisão e hash](estudos-2026-11-28/registro-geracao.json); [comparações e operação](estudos-2026-11-28/README.md).
+
+### MM-06-Q02 · O milagre
+
+- **Situação/origem:** estudo v01, proposta do recado de Isaac; sem aprovação artística.
+- **Função narrativa/gatilho:** estágio da regressão iniciada em “Enviando alguém pra nos salvar”; entradas internas a combinar com a fala real.
+- **Imagem-base:** Jesus de túnica clara, de lado, toca os olhos de um homem ajoelhado; pequena multidão e muros de cidade antiga ao fundo.
+- **Composição:** Ação lateral, mãos legíveis; preservar centro respirável.
+- **Luz/cor:** Manhã dourada pela esquerda; tecido marfim e sombras azuis.
+- **Continuidade/animação/transição:** Mesma identidade adulta de MM10-Q03; transição cronológica para infância, sem reproduzir cura ao contrário.
+- **Evitar:** texto, molduras, close de dor, sangue, nudez, objetos modernos, rosto detalhado de Jesus ou copiar a cena das referências.
+- **Referências:** _isaac/bases/MM05_Q03_gravura.png, storyboards/_gravura-ensaio/MM-10/MM10-Q03-gravura.png; `HERNES/FlashBack/Comp` não localizado/consultado.
+- **Tempo:** a definir por fala/ensaio; nenhum timecode musical inventado.
+- **Prompt preparado:**
+
+```text
+Gravura em metal colorida no estilo de Gustave Doré, no mesmo acabamento da imagem de referência anexada: hachuras finas e cruzadas, contorno firme, textura de papel, luz dourada brilhante, sombras em azul-noturno profundo. Imagem horizontal 16:9, na maior resolução possível. Paleta: azul-noturno #142B49, sombra azul #101B29, âmbar/dourado #D3A15B, marfim #E8DFCF; vermelho só como acento pontual. Sem texto, números, legenda, moldura, borda, marca-d'água, estilo fotográfico, 3D ou desenho animado. Um único instante parado; o movimento será feito na edição.
+
+Momento: Jesus cura um cego. Jesus de lado, de túnica clara e manto, inclina-se e toca com a mão os olhos de um homem ajoelhado à sua frente; o rosto de Jesus quase não aparece. O homem tem barba e roupas simples; seu rosto está voltado para cima, com expressão de espanto e esperança, legível. Atrás deles, uma pequena multidão de manto, desfocada, e muros de pedra de uma cidade antiga. Luz dourada de manhã vinda da esquerda, caindo sobre as duas mãos. Centro livre.
+
+Não incluir: texto, halo exagerado, rosto detalhado de Jesus, estilo cartoon.
+Referências: imagem 1 fornece apenas acabamento de gravura e paleta; imagem 2 fornece identidade visual de Jesus adulto (cabelo longo ondulado castanho, barba, túnica clara simples, perfil discreto). Não copiar nudez, fruto, personagens ou paisagem da imagem 1; não copiar o cosmos da imagem 2. Manter o centro respirável e preservar reverência. Gerar uma única base limpa 16:9, alvo 3840×2160; sem prancha.
+```
+
+- **Arquivo/versão/feedback:** [cópia leve de estudo](estudos-2026-11-28/MM-06/MM06-Q02.jpg); PNG completo local `_isaac/bases/MM06_Q02_gravura.png`, 1672 × 941, estudo v01 de 28/11, sem aprovação artística/LED. [Prompt efetivamente enviado, referências, revisão e hash](estudos-2026-11-28/registro-geracao.json); [comparações e operação](estudos-2026-11-28/README.md).
+
+### MM-06-Q03 · O menino no templo
+
+- **Situação/origem:** estudo v01, proposta do recado de Isaac; sem aprovação artística.
+- **Função narrativa/gatilho:** estágio da regressão iniciada em “Enviando alguém pra nos salvar”; entradas internas a combinar com a fala real.
+- **Imagem-base:** Menino de doze anos em degrau de pedra diante de três doutores atentos; colunas, arcos e rolos sem letras legíveis.
+- **Composição:** Plano aberto lateral, menino em perfil discreto, centro arejado.
+- **Luz/cor:** Abertura alta ilumina o menino em dourado; doutores em sombra azul.
+- **Continuidade/animação/transição:** Mesmo tecido claro como motivo; dissolução para nascimento sem fazer o adulto encolher.
+- **Evitar:** texto, molduras, close de dor, sangue, nudez, objetos modernos, rosto detalhado de Jesus ou copiar a cena das referências.
+- **Referências:** _isaac/bases/MM05_Q03_gravura.png, storyboards/_gravura-ensaio/MM-10/MM10-Q03-gravura.png; `HERNES/FlashBack/Comp` não localizado/consultado.
+- **Tempo:** a definir por fala/ensaio; nenhum timecode musical inventado.
+- **Prompt preparado:**
+
+```text
+Gravura em metal colorida no estilo de Gustave Doré, no mesmo acabamento da imagem de referência anexada: hachuras finas e cruzadas, contorno firme, textura de papel, luz dourada brilhante, sombras em azul-noturno profundo. Imagem horizontal 16:9, na maior resolução possível. Paleta: azul-noturno #142B49, sombra azul #101B29, âmbar/dourado #D3A15B, marfim #E8DFCF; vermelho só como acento pontual. Sem texto, números, legenda, moldura, borda, marca-d'água, estilo fotográfico, 3D ou desenho animado. Um único instante parado; o movimento será feito na edição.
+
+Momento: Jesus aos doze anos no templo. Um menino de túnica clara, sentado em um degrau de pedra, de lado, falando com três doutores da lei de barba e manto escuro, sentados à sua frente e ouvindo atentos, com expressão de surpresa. Colunas de pedra e arcos altos do templo, luz dourada entrando por uma abertura no alto e caindo sobre o menino. Rolos de pergaminho no chão. Rostos dos doutores legíveis, olhos abertos; o rosto do menino discreto, de perfil. Centro arejado.
+
+Não incluir: texto, objetos modernos, adulto no lugar do menino.
+Referências: imagem 1 fornece apenas acabamento de gravura e paleta; imagem 2 fornece identidade visual de Jesus adulto (cabelo longo ondulado castanho, barba, túnica clara simples, perfil discreto). Não copiar nudez, fruto, personagens ou paisagem da imagem 1; não copiar o cosmos da imagem 2. Manter o centro respirável e preservar reverência. Gerar uma única base limpa 16:9, alvo 3840×2160; sem prancha.
+```
+
+- **Arquivo/versão/feedback:** [cópia leve de estudo](estudos-2026-11-28/MM-06/MM06-Q03.jpg); PNG completo local `_isaac/bases/MM06_Q03_gravura.png`, 1672 × 941, estudo v01 de 28/11, sem aprovação artística/LED. [Prompt efetivamente enviado, referências, revisão e hash](estudos-2026-11-28/registro-geracao.json); [comparações e operação](estudos-2026-11-28/README.md).
+
+### MM-06-Q04 · O bebê na manjedoura
+
+- **Situação/origem:** estudo v01, proposta do recado de Isaac; sem aprovação artística.
+- **Função narrativa/gatilho:** estágio da regressão iniciada em “Enviando alguém pra nos salvar”; entradas internas a combinar com a fala real.
+- **Imagem-base:** Bebê envolto em panos claros no centro da manjedoura, Maria à esquerda e José à direita ajoelhados, estábulo noturno, céu pela abertura alta à direita.
+- **Composição:** Composição simétrica; bebê grande/legível e espaço limpo ao redor.
+- **Luz/cor:** Bebê é fonte dourada suave; fundo azul-noturno, sem estrela desenhada.
+- **Continuidade/animação/transição:** Alternativa ao Q04 sob a lanterna de 27/11, ainda sem escolha; sustentar fala, ligação ao céu MM-07 e reuso por Victor na Cena 8 dependem de confirmação.
+- **Evitar:** texto, molduras, close de dor, sangue, nudez, objetos modernos, rosto detalhado de Jesus ou copiar a cena das referências.
+- **Referências:** _isaac/bases/MM05_Q03_gravura.png, storyboards/_gravura-ensaio/MM-10/MM10-Q03-gravura.png; `HERNES/FlashBack/Comp` não localizado/consultado.
+- **Tempo:** a definir por fala/ensaio; nenhum timecode musical inventado.
+- **Prompt preparado:**
+
+```text
+Gravura em metal colorida no estilo de Gustave Doré, no mesmo acabamento da imagem de referência anexada: hachuras finas e cruzadas, contorno firme, textura de papel, luz dourada brilhante, sombras em azul-noturno profundo. Imagem horizontal 16:9, na maior resolução possível. Paleta: azul-noturno #142B49, sombra azul #101B29, âmbar/dourado #D3A15B, marfim #E8DFCF; vermelho só como acento pontual. Sem texto, números, legenda, moldura, borda, marca-d'água, estilo fotográfico, 3D ou desenho animado. Um único instante parado; o movimento será feito na edição.
+
+Momento: o nascimento. Interior de um estábulo de pedra e madeira, de noite. No centro, o bebê enrolado em panos claros, deitado na palha de uma manjedoura simples de madeira, em repouso; é a fonte de luz do quadro, com um brilho dourado suave saindo dele. Maria à esquerda e José à direita, ajoelhados e de manto, olhando para o bebê, rostos serenos e discretos, sem competir com ele. Ao fundo, o escuro do estábulo e, por uma abertura no alto à direita, um pedaço de céu estrelado azul-noturno. Composição simétrica e estável, com o bebê grande e legível a distância, e espaço limpo ao redor dele, porque esta imagem vira loop, abre a MM-07 e vai para o Eduardo.
+
+Não incluir: anjos, pastores, magos, animais em primeiro plano, estrela desenhada no céu, texto.
+Referências: imagem 1 fornece apenas acabamento de gravura e paleta; imagem 2 fornece identidade visual de Jesus adulto (cabelo longo ondulado castanho, barba, túnica clara simples, perfil discreto). Não copiar nudez, fruto, personagens ou paisagem da imagem 1; não copiar o cosmos da imagem 2. Manter o centro respirável e preservar reverência. Gerar uma única base limpa 16:9, alvo 3840×2160; sem prancha.
+```
+
+- **Arquivo/versão/feedback:** [cópia leve de estudo](estudos-2026-11-28/MM-06/MM06-Q04.jpg); PNG completo local `_isaac/bases/MM06_Q04_gravura.png`, 1672 × 941, estudo v01 de 28/11, sem aprovação artística/LED. [Prompt efetivamente enviado, referências, revisão e hash](estudos-2026-11-28/registro-geracao.json); [comparações e operação](estudos-2026-11-28/README.md).
+
+### Revisão de geração · MM-06-Q01/Q02 · 28/11/2026
+
+Q01 gerado e inspecionado: cruz à direita, centro/esquerda arejados, três enlutados, hachuras e paleta coerentes. Q02 primeira tentativa: acabamento coerente, mas plano fechado com personagens cortados e centro ocupado; rejeitada como base. Antes de nova chamada, a correção exige plano geral, corpos inteiros e ação no terço direito. Os prompts e originais de tentativa ficam no registro da rodada; não constituem aprovação artística.
+
+### Resultado visual · MM-06 · gravuras v01 · 28/11/2026
+
+Quatro PNGs locais gerados com ImageGen integrado e inspecionados. Q01: cruz distante à direita, três enlutados e centro aberto. Q02: segunda tentativa selecionada após corrigir o close; corpos inteiros à direita e espaço para rebobinar. Q03: menino em perfil e três doutores com olhos abertos, eixo central respirável; arquitetura de arcos/colunas é estilização de gravura, sem pretensão de reconstrução histórica. Q04: bebê central envolto em panos, foco luminoso, Maria/José laterais e céu sem estrela desenhada; alternativa ao quadro composto de 27/11. Paleta e hachuras coerentes, sem texto/moldura/sangue. Intensidade do dourado e leitura à distância precisam de direção/LED.
+
+- MM-06-Q01: `_isaac/bases/MM06_Q01_gravura.png` · PNG 1672 × 941 · 4060368 bytes · estudo v01, aprovação pendente.
+- MM-06-Q02: `_isaac/bases/MM06_Q02_gravura.png` · PNG 1672 × 941 · 4177184 bytes · estudo v01, aprovação pendente.
+- MM-06-Q03: `_isaac/bases/MM06_Q03_gravura.png` · PNG 1672 × 941 · 4434139 bytes · estudo v01, aprovação pendente.
+- MM-06-Q04: `_isaac/bases/MM06_Q04_gravura.png` · PNG 1672 × 941 · 4242100 bytes · estudo v01, aprovação pendente.
+
+Imagens nativas abaixo de 3840 × 2160; não são 4K. Bases isoladas, não loops nem MP4. Prompts efetivamente enviados e a correção do Q02 serão publicados no registro da rodada.
+
+### Revisão da base piloto MM-04 · 28/11/2026
+
+Primeira tentativa com água larga no primeiro plano; corrigir antes de selecionar a base: rio estreito sinuoso em S, ambas as margens visíveis continuamente e margem gramada no primeiro plano direito. Preservar árvore, céu, colinas e luz do alto à direita. Sem aprovação artística.
+
+
+### Fechamento da rodada de estudos · 28/11/2026
+
+[Seis resultados, revisão e comparação disco/estrela](estudos-2026-11-28/README.md) · [Todos os prompts efetivamente enviados, inclusive correções](estudos-2026-11-28/prompts-efetivos.md) · [Originais locais, dimensões, SHA-256 e referências reais por chamada](estudos-2026-11-28/registro-geracao.json). Q02 precisou abrir o plano; MM-04 precisou estreitar o rio. Selecionadas as segundas tentativas dessas duas imagens. Q03 tem arquitetura estilizada, a revisar se a direção exigir precisão histórica. Estrela MM-10 mantém a composição geral e varia pequenos detalhes de nuvens/hachuras; conferir com mundinho quando recebido. Todas as bases são PNG 1672 × 941, abaixo da referência 4K; JPEGs leves no Git para consulta. Estilo gravura, alternativas Q04/Q12, continuidade e LED sem aprovação. Q04 composto de 27/11 e disco atual preservados. Nenhum sinal de direção alterado, vídeo renderizado, tempo fixado, pendência encerrada ou mensagem enviada.

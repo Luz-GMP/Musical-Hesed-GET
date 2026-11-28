@@ -8,6 +8,8 @@ Para registrar o andamento, use a **cena e a deixa** do [Roteiro de montagem do 
 
 **Distribuição atualizada:** 19/11/2026. **Última conciliação das versões abaixo:** 16/11/2026 · por Codex, a pedido de Victor (conciliação local/remota de MM-01/MM-02 e feedback de produção; sem novo aceite técnico). **Atualização de andamento:** 21/11/2026 · Codex (Q01–Q03 e insert v16 em animações 2.5D individuais silenciosas; marcadores por arquivo; tempos musicais pendentes de P-02; sem montagem completa da Cena 7 nesta entrega). **MM-12:** 27/11/2026 · Codex (Etapa 2 da v05 em revisão, oito pilhas 2.5D). **MM-06-Q04:** 27/11/2026 · Codex (composição v01 em avaliação por Isaac). **Cena 1 · Quebrando as Correntes:** 27/11/2026 · Victor / Antigravity (6 takes aprovados e Master Integral v01 1080p24 compilado; 51 marcadores D-60 conferidos).
 
+**Estudos de Isaac · 28/11/2026 · Codex:** bases MM-06 Q01–Q04, base piloto MM-04 Q01 e alternativa estrela MM-10 Q12 geradas e inspecionadas; [registro](storyboards/estudos-2026-11-28/README.md), sem aprovação da direção ou LED. Q04 anterior e disco atual preservados.
+
 Cada pessoa atualiza **a própria linha** quando muda de etapa. Na dúvida sobre as etapas, veja [guias/fluxo-de-trabalho.md](guias/fluxo-de-trabalho.md).
 
 **Etapas:** ⬜ não iniciado · 📖 leitura · 🎨 referências/storyboard · 🧪 alpha · 🔗 integração · 📺 teste no telão · 🔧 ajustes · ✅ congelado · ⛔ travado
@@ -19,13 +21,13 @@ Cada pessoa atualiza **a própria linha** quando muda de etapa. Na dúvida sobre
 | MM-01 | Abertura interna → exterior da prisão | 1 | Victor | 🧪 | Corredor frontal V13 + costas V01 aprovados; exterior V06 preservado; abertura V04 em revisão | [Revisar abertura 13 s/24 fps](docs/producao-victor/README.md), canto dos anjos/luz branca e passagem ao palco | Cue musical/ensaio; P-01 |
 | MM-02 | Flashback de Goel (recap) | 1 | Victor | 🧪 | B02 V07, B03 V03, B04 V02, B05 V03, B06 V03 aprovados; B01B V07 em revisão | [Integrar B01A/B01B, cinco highlights e B07–B14](docs/producao-victor/README.md); narração recebida; áudio da vinheta com Victor | Montagem integral, P-04, P-01/P-13 |
 | MM-03 | Sala da casa | 2–8, nos retornos indicados | Victor | 🎨 | V03 e variações preservadas; estado cozinha direita/preto esquerda definido | [Preparar/revisar enquadramento e cues recebidos](docs/plano-ajustes-2026-11-16.md) sem regerar a casa aprovada | Enquadramento/ensaio; P-09/P-15 |
-| MM-04 | Criação perfeita (loop) | 3 | Isaac | 🎨 | storyboard v01 | Revisar [prancha](<storyboards/MM-04/STB MM04.jpg>), escolher base piloto e conferir a continuidade com MM-05 | - |
+| MM-04 | Criação perfeita (loop) | 3 | Isaac | 🎨 | storyboard v01; [base piloto Q01 · estudo 28/11](storyboards/estudos-2026-11-28/README.md) | Isaac/direção revisam a base única; derivar Q02/Q03 por movimento/luz e reutilizar Q01 no Q04; retornar à cozinha antes da queda | - |
 | MM-05 | Queda (silhuetas de luz) | 3 | Isaac | 🎨 | **V03 oficial · 6 quadros (D-24)** | Usar [V03 aprovada](<storyboards/MM-05/STB MM05.jpg>); alinhar bases MM-04/MM-06, produzir alpha e testar no LED | Base/paleta final MM-04 |
-| MM-06 | Retorno temporal → bebê | 3 | Isaac | 🎨 | [Q04 composição v01](storyboards/MM-06/q04-composicao-v01/README.md), com parallax conferido | Isaac avalia o quadro e a passagem à MM-07. Victor usa o quadro confirmado na Cena 8, com texto em camada própria na fala coletiva. | Revisão artística, deixa e teste no LED |
+| MM-06 | Retorno temporal → bebê | 3 | Isaac | 🎨 | [Q04 composição v01](storyboards/MM-06/q04-composicao-v01/README.md), com parallax conferido; [4 gravuras · estudo 28/11](storyboards/estudos-2026-11-28/README.md) | Comparar a série em gravura com a pintura e o Q04 composto preservado; Isaac/direção escolhem bebê e passagem MM-07; Victor reutiliza o confirmado na Cena 8 | Revisão artística, deixa e teste no LED |
 | MM-07 | Nasceu em Belém (playback) | 3 | Isaac | ⬜ | - | Mapear a faixa | MM-06 (frame final) |
 | MM-08 | Maravilhosa Graça / Goel (arquivo) | 4 | Isaac | ⬜ | - | Localizar material bruto de Goel | P-03 |
 | MM-09 | Profetas (loop) | 5 | Isaac | 🎨 | novo estudo v03 | Revisar [nova proposta](<storyboards/MM-09/STB MM09.jpg>): anúncio, espera e crença/dúvida; versões antigas excluídas (D-27) | - |
-| MM-10 | Cristo eterno / universo | 5 | Isaac | ⬜ | - | - | - |
+| MM-10 | Cristo eterno / universo | 5 | Isaac | 🎨 | [Q12 estrela · estudo 28/11](storyboards/estudos-2026-11-28/README.md) | Isaac/direção comparam disco e estrela com a fala real e o mundinho (P-10); disco preservado | Aprovação da direção (estilo gravura) |
 | MM-11 | Luz do Mundo (playback) | 5 | Isaac | ⬜ | - | Mapear a faixa | P-02 (audio master) |
 | MM-12 | Viagem a Belém e chegada ao abrigo | 6–7 | Victor | 🔗 | v05 · oito pilhas 2.5D em revisão | [Revisar Etapa 2](storyboards/MM-12/pacote-2p5d-codex-v05/etapa-2-revisao.md), conferir o céu de Isaac e ensaiar a passagem para a Cena 7 | P-01, P-12, P-13 e P-17 |
 | MM-13 | Noite, estrela e pastores | 5 | Isaac | ⬜ | referências da MM-13 | Preparar Ó Noite Santa na Cena 5 e indicar o último céu a Victor. A imagem de anjos da revisão 11 fica na Cena 7. | Luz a validar no ensaio |

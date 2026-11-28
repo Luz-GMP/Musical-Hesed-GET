@@ -42,3 +42,9 @@ Como preencher: [storyboards/README.md](../README.md).
 
 ## Notas e feedback
 
+
+## Estudos em gravura · Q01–Q04 · 28/11/2026
+
+Quatro bases alternativas foram geradas em gravura, conforme o recado de Isaac: cruz → cura do cego → menino no templo → bebê central com Maria/José. O Q04 sob a lanterna, de 27/11, continua preservado e em avaliação; a alternativa centralizada não substitui sua geografia nem confirma o reuso. Isaac/direção escolhem qual quadro sustentar na fala e entregar ao céu MM-07; Victor reutiliza o quadro confirmado na Cena 8.
+
+[Ver estudos, comparação e arquivos](../estudos-2026-11-28/README.md) · [Prompts e revisões](../estudos-2026-11-28/prompts-efetivos.md). PNGs completos em `_isaac/bases/`, locais, com os nomes pedidos; JPEGs leves no registro. Resolução nativa 1672 × 941, não 4K. Propostas sem aprovação artística, animação ou teste LED nesta rodada.
