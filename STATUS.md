@@ -16,6 +16,8 @@ Cada pessoa atualiza **a própria linha** quando muda de etapa. Na dúvida sobre
 
 **Etapas:** ⬜ não iniciado · 📖 leitura · 🎨 referências/storyboard · 🧪 alpha · 🔗 integração · 📺 teste no telão · 🔧 ajustes · ✅ congelado · ⛔ travado
 
+**MM-04 · 28/11/2026 · Codex:** seis bases em gravura geradas a pedido do usuário; escolha sem pessoas registrada em D-64. Prompts, hashes e acesso local no registro da peça; sem novo aceite artístico/técnico.
+
 ## Peças com os 16 códigos originais
 
 | MM | Peça | Cena | Responsável | Etapa | Versão | Próximo passo | Travado por |
@@ -23,7 +25,7 @@ Cada pessoa atualiza **a própria linha** quando muda de etapa. Na dúvida sobre
 | MM-01 | Abertura interna → exterior da prisão | 1 | Victor | 🧪 | Corredor frontal V13 + costas V01 aprovados; exterior V06 preservado; abertura V04 em revisão | [Revisar abertura 13 s/24 fps](docs/producao-victor/README.md), canto dos anjos/luz branca e passagem ao palco | Cue musical/ensaio; P-01 |
 | MM-02 | Flashback de Goel (recap) | 1 | Victor | 🧪 | B02 V07, B03 V03, B04 V02, B05 V03, B06 V03 aprovados; B01B V07 em revisão | [Integrar B01A/B01B, cinco highlights e B07–B14](docs/producao-victor/README.md); narração recebida; áudio da vinheta com Victor | Montagem integral, P-04, P-01/P-13 |
 | MM-03 | Sala da casa | 2–8, nos retornos indicados | Victor | 🎨 | V03 e variações preservadas; estado cozinha direita/preto esquerda definido | [Preparar/revisar enquadramento e cues recebidos](docs/plano-ajustes-2026-11-16.md) sem regerar a casa aprovada | Enquadramento/ensaio; P-09/P-15 |
-| MM-04 | Criação perfeita (loop) | 3 | Isaac | 🎨 | storyboard v01; [base piloto Q01 · estudo 28/11](storyboards/estudos-2026-11-28/README.md) | Isaac/direção revisam a base única; derivar Q02/Q03 por movimento/luz e reutilizar Q01 no Q04; retornar à cozinha antes da queda | - |
+| MM-04 | Criação perfeita (loop) | 3 | Isaac | 🧪 | storyboard v01; [seis paisagens em gravura · estudo 28/11](storyboards/MM-04/gravura-2026-11-28/README.md), PNGs locais 1672 × 941; D-63/D-64; sem pessoas, Q06/Q07 locais usam o jardim | Isaac/direção revisam imagens e montagem; conferir continuidade do riacho no estado de plantas e tempos provisórios; retornar à cozinha antes da queda | Aprovação individual; sincronismo e teste LED |
 | MM-05 | Queda (silhuetas de luz) | 3 | Isaac | 🎨 | **V03 oficial · 6 quadros (D-24)** | Usar [V03 aprovada](<storyboards/MM-05/STB MM05.jpg>); alinhar bases MM-04/MM-06, produzir alpha e testar no LED | Base/paleta final MM-04 |
 | MM-06 | Retorno temporal → bebê | 3 | Isaac | 🎨 | [Q04 composição v01](storyboards/MM-06/q04-composicao-v01/README.md), com parallax conferido; [4 gravuras · estudo 28/11](storyboards/estudos-2026-11-28/README.md) | Comparar a série em gravura com a pintura e o Q04 composto preservado; Isaac/direção escolhem bebê e passagem MM-07; Victor reutiliza o confirmado na Cena 8 | Revisão artística, deixa e teste no LED |
 | MM-07 | Nasceu em Belém (playback) | 3 | Isaac | ⬜ | - | Mapear a faixa | MM-06 (frame final) |

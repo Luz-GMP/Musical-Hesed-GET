@@ -987,6 +987,63 @@ Converta a imagem 1 mantendo a mesma curvatura da Terra, o mesmo céu estrelado 
 
 ## MM-04 · Criação perfeita
 
+### Estudos musicais em gravura · 28/11/2026
+
+Responsável atual: Isaac. Execução solicitada pelo usuário a partir do plano local. O contrato v01 abaixo é histórico/proposto; estes estados adicionais são estudos da proposta musical, sem promover sua montagem a decisão da direção. D-63 rege o acabamento. O usuário confirmou **sem pessoas; usar o jardim nos trechos locais Q06/Q07**. Não produzir figuras humanas. O Q05 local corresponde ao Q01 canônico existente; novos IDs abaixo não substituem Q02–Q04. Fontes e prompts efetivos preparados antes da geração no [registro](MM-04/gravura-2026-11-28/prompts-e-resultados.json). Jardim íntegro ao concluir; retorno à cozinha antes da pergunta de Adultério, sem mudança de sinal nesta tarefa.
+
+### MM-04-Q05 · Trevas, terra sem forma
+
+- Situação/origem: estudo proposto pelo plano local, execução solicitada em 28/11/2026; não altera a deixa nem aprova narrativa/peça final.
+- Função visual: ambientação simbólica musical. Palco: Mari/detentas à mesa e elenco de dança. Telão: paisagem sem pessoas; animais apenas pequenos no Q08.
+- Imagem, composição, luz, restrições e prompt: [registro completo](MM-04/gravura-2026-11-28/prompts-e-resultados.json), chave local Q01; mesma geografia de MM-04-Q01, ressalvadas as transformações explicitadas no prompt.
+- Continuidade: referências reais MM04M_Q05_gravura.png (geografia) e MM05_Q03_gravura.png (somente técnica); MM-04-Q06 (local Q02) também recebe o estado de trevas. Não antecipar queda. Entrada e retorno à cozinha mantidos na Cena 3; GO exato depende do ensaio.
+- Movimento separado: aproximação/recuo lento e luz/transições na edição; nenhuma sequência embutida na base.
+- Tempo: 0–27 s (PROVISÓRIO), exclusivamente mapa local de ensaio não validado com master.
+- Arquivo gerado (1672 × 941; estudo v01, sem aprovação): `_isaac/bases/MM04M_Q01_gravura.png`; prompt, hash e revisão no registro completo. Nome local explicitamente solicitado; futuro nome canônico `MM04-Q05.png` sem renumerar.
+
+### MM-04-Q06 · Haja luz
+
+- Situação/origem: estudo proposto pelo plano local, execução solicitada em 28/11/2026; não altera a deixa nem aprova narrativa/peça final.
+- Função visual: ambientação simbólica musical. Palco: Mari/detentas à mesa e elenco de dança. Telão: paisagem sem pessoas; animais apenas pequenos no Q08.
+- Imagem, composição, luz, restrições e prompt: [registro completo](MM-04/gravura-2026-11-28/prompts-e-resultados.json), chave local Q02; mesma geografia de MM-04-Q01, ressalvadas as transformações explicitadas no prompt.
+- Continuidade: referências reais MM04M_Q05_gravura.png (geografia) e MM05_Q03_gravura.png (somente técnica); MM-04-Q06 (local Q02) também recebe o estado de trevas. Não antecipar queda. Entrada e retorno à cozinha mantidos na Cena 3; GO exato depende do ensaio.
+- Movimento separado: aproximação/recuo lento e luz/transições na edição; nenhuma sequência embutida na base.
+- Tempo: 27–36 s (PROVISÓRIO), exclusivamente mapa local de ensaio não validado com master.
+- Arquivo gerado (1672 × 941; estudo v01, sem aprovação): `_isaac/bases/MM04M_Q02_gravura.png`; prompt, hash e revisão no registro completo. Nome local explicitamente solicitado; futuro nome canônico `MM04-Q06.png` sem renumerar.
+
+### MM-04-Q07 · Plantas, deserto, riacho e montes
+
+- Situação/origem: estudo proposto pelo plano local, execução solicitada em 28/11/2026; não altera a deixa nem aprova narrativa/peça final.
+- Função visual: ambientação simbólica musical. Palco: Mari/detentas à mesa e elenco de dança. Telão: paisagem sem pessoas; animais apenas pequenos no Q08.
+- Imagem, composição, luz, restrições e prompt: [registro completo](MM-04/gravura-2026-11-28/prompts-e-resultados.json), chave local Q03; mesma geografia de MM-04-Q01, ressalvadas as transformações explicitadas no prompt.
+- Continuidade: referências reais MM04M_Q05_gravura.png (geografia) e MM05_Q03_gravura.png (somente técnica); MM-04-Q06 (local Q02) também recebe o estado de trevas. Não antecipar queda. Entrada e retorno à cozinha mantidos na Cena 3; GO exato depende do ensaio.
+- Movimento separado: aproximação/recuo lento e luz/transições na edição; nenhuma sequência embutida na base.
+- Tempo: 36–45 s (PROVISÓRIO), exclusivamente mapa local de ensaio não validado com master.
+- Arquivo gerado (1672 × 941; estudo v01, sem aprovação): `_isaac/bases/MM04M_Q03_gravura.png`; prompt, hash e revisão no registro completo. Nome local explicitamente solicitado; futuro nome canônico `MM04-Q07.png` sem renumerar.
+
+### MM-04-Q08 · Animais pequenos na paisagem
+
+- Situação/origem: estudo proposto pelo plano local, execução solicitada em 28/11/2026; não altera a deixa nem aprova narrativa/peça final.
+- Função visual: ambientação simbólica musical. Palco: Mari/detentas à mesa e elenco de dança. Telão: paisagem sem pessoas; animais apenas pequenos no Q08.
+- Imagem, composição, luz, restrições e prompt: [registro completo](MM-04/gravura-2026-11-28/prompts-e-resultados.json), chave local Q04; mesma geografia de MM-04-Q01, ressalvadas as transformações explicitadas no prompt.
+- Continuidade: referências reais MM04M_Q05_gravura.png (geografia) e MM05_Q03_gravura.png (somente técnica); MM-04-Q06 (local Q02) também recebe o estado de trevas. Não antecipar queda. Entrada e retorno à cozinha mantidos na Cena 3; GO exato depende do ensaio.
+- Movimento separado: aproximação/recuo lento e luz/transições na edição; nenhuma sequência embutida na base.
+- Tempo: 45–58,5 s (PROVISÓRIO), exclusivamente mapa local de ensaio não validado com master.
+- Arquivo gerado (1672 × 941; estudo v01, sem aprovação): `_isaac/bases/MM04M_Q04_gravura.png`; prompt, hash e revisão no registro completo. Nome local explicitamente solicitado; futuro nome canônico `MM04-Q08.png` sem renumerar.
+
+### MM-04-Q09 · Jardim em glória
+
+- Situação/origem: estudo proposto pelo plano local, execução solicitada em 28/11/2026; não altera a deixa nem aprova narrativa/peça final.
+- Função visual: ambientação simbólica musical. Palco: Mari/detentas à mesa e elenco de dança. Telão: paisagem sem pessoas; animais apenas pequenos no Q08.
+- Imagem, composição, luz, restrições e prompt: [registro completo](MM-04/gravura-2026-11-28/prompts-e-resultados.json), chave local Q08; mesma geografia de MM-04-Q01, ressalvadas as transformações explicitadas no prompt.
+- Continuidade: referências reais MM04M_Q05_gravura.png (geografia) e MM05_Q03_gravura.png (somente técnica); MM-04-Q06 (local Q02) também recebe o estado de trevas. Não antecipar queda. Entrada e retorno à cozinha mantidos na Cena 3; GO exato depende do ensaio.
+- Movimento separado: aproximação/recuo lento e luz/transições na edição; nenhuma sequência embutida na base.
+- Tempo: 180–239 s (PROVISÓRIO), exclusivamente mapa local de ensaio não validado com master.
+- Arquivo gerado (1672 × 941; estudo v01, sem aprovação): `_isaac/bases/MM04M_Q08_gravura.png`; prompt, hash e revisão no registro completo. Nome local explicitamente solicitado; futuro nome canônico `MM04-Q09.png` sem renumerar.
+
+
+### Contrato histórico v01 · 16/10/2026
+
 **Cena:** 3 · Bloco II. **Responsável:** Victor. **Ficha-resumo:** [MM-04/README.md](MM-04/README.md).
 
 **Situação:** proposta de storyboard v01, 16/10/2026, preparada pelo Codex a pedido do usuário. Sem aprovação artística ou técnica presumida. Dudu/Eduardo fora desta produção: o usuário informou que seus storyboards já foram feitos; os registros anteriores foram preservados.
@@ -1030,6 +1087,12 @@ Crie UMA única imagem horizontal 16:9 na maior resolução possível (alvo 3840
 ```
 
 **Arquivo/versão/feedback:** [cópia leve de estudo](estudos-2026-11-28/MM-04/MM04-Q01.jpg); PNG completo local `_isaac/bases/MM04_Q01_base.png`, 1672 × 941, estudo v01 de 28/11, sem aprovação artística/LED. [Prompt efetivamente enviado, referências, revisão e hash](estudos-2026-11-28/registro-geracao.json); [comparações e operação](estudos-2026-11-28/README.md).
+
+#### Conversão para gravura · MM-04-Q01 · prévia 28/11/2026
+
+Pedido: executar `_isaac/recados/PROMPTS-GPT-MM04-MUSICA.md`. D-63 aprova o estilo, sem aprovar individualmente esta base. Referências reais: alvo `_isaac/bases/MM04_Q01_base.png`; acabamento `_isaac/bases/MM05_Q03_gravura.png`, usado somente como estilo, sem copiar casal/fruto/lago. Função: ambientação para a dança; atrizes e dança no palco, jardim sem pessoas no telão. Preservar rio estreito em S, árvore à esquerda, colinas e luz do alto à direita; voltar à cozinha no fim da música, conforme Cena 3/PDF p. 4. Movimento separado: aproximação lenta e reenquadramento na edição. Tempo: mapa local provisório, sem sincronismo confirmado.
+
+Fontes consultadas: guia de construção e este contrato/quadros Q01–Q04, D-63/D-24, Bíblia §§3/5/6, alinhamento das fontes, briefing MM-04/MM-05, roteiro Cena 3, ficha/PDF de montagem, inventário das 19 peças e página de Isaac. Destino solicitado para a prévia local: `_isaac/bases/MM04M_Q05_gravura.png`; Q05 é o índice de trabalho do script, corresponde ao ID estável MM-04-Q01. Prompt efetivo, referências, hash, dimensões e revisão registrados em MM-04/gravura-2026-11-28/prompts-e-resultados.json; arquivo gerado em 1672 × 941, estudo v01, sem aprovação presumida. Os estados adicionais da proposta musical serão registrados separadamente, sem substituir este contrato histórico nem liberar figuras condicionais por inferência.
 
 ### MM-04-Q02 · Vida em movimento
 
