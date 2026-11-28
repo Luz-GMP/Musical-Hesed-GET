@@ -119,3 +119,7 @@ Identificador e seleção visual continuam propostos. Os três PNGs 1672 × 941 
 - [MM17-Q01.png](MM-17/alpha-v02/assets/MM17-Q01.png): os que esperaram; 2.082.359 bytes.
 - [MM17-Q02.png](MM-17/alpha-v02/assets/MM17-Q02.png): os que louvam hoje; 2.059.251 bytes.
 - [MM17-Q03.png](MM-17/alpha-v02/assets/MM17-Q03.png): os que virão; 2.144.404 bytes.
+
+## Acréscimo de estudo · Cena 8 · Brilha Tua Luz · 28/11/2026
+
+A contagem histórica acima não foi recalculada nesta tarefa. Acrescentadas três cópias JPEG leves dos quadros `Brilha-Tua-Luz-Q01`, `Q02` e `Q03` em [estudo-v01](Brilha-Tua-Luz/estudo-v01/README.md). A peça permanece identificada pelo título, sem atribuição de novo MM. Originais PNG 1672 × 941 locais em `entregas/Brilha-Tua-Luz/estudo-v01/`, com nomes pelo título e quadro; dimensões, SHA-256, versões e situação no [registro](Brilha-Tua-Luz/estudo-v01/registro-geracao.json). As três imagens são propostas, sem aprovação artística ou LED.

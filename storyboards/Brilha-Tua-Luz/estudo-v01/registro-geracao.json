@@ -1,0 +1,66 @@
+[
+  {
+    "id": "Brilha-Tua-Luz-Q01",
+    "title": "A luz permanece",
+    "prompt": "Uma única imagem-base horizontal 16:9, alvo 3840×2160 na maior resolução nativa disponível, para o telão do musical HESED, Cena 8, Brilha Tua Luz. Estudo de ambientação abstrata de luz que apoia pessoas reais no palco. Linguagem cinematográfica reverente, acabamento pictórico delicado e materialidade tátil de papel algodão azul-noturno, fibras finas, dobras largas suaves em profundidade, sem aparência digital plástica. Azul-noturno #142B49 e sombra azul #101B29, âmbar #D3A15B e marfim #E8DFCF nos realces. Contraste contido com detalhe nas sombras e nos claros. A luz é orgânica e suave, nunca neon ou laser; sem explosão branca. Centro arejado e base com contraste moderado para não competir com o elenco. Uma cena contínua de ponta a ponta, sem bordas, grade, colagem, títulos, letras, números, legendas, marca-d'água. Sem pessoas, rostos, mãos, bebê, manjedoura, casa, estábulo, árvore de Natal, cruz, anjos, arquitetura, estrelas protagonistas, planetas ou fogos. Um instante estático: movimento, projeção sobre palco e sincronismo serão feitos na edição e na luz real.\nComposição Q01: visão íntima de uma pequena crista de papel escuro que nasce no quadrante inferior esquerdo e corre em diagonal suave até o meio direito. Um fio estreito de luz dourada repousa nessa dobra, com um halo âmbar baixo e delicado, sugerindo que o calor do nascimento permanece depois que a imagem do bebê se dissolve. Grande área de azul profundo respirável acima e à direita, relevo apenas sugerido, sem paisagem literal. Nenhum núcleo circular, objeto ou símbolo. O fio é pequeno e o brilho é de abertura da música, não de clímax. A imagem de referência serve SOMENTE ao contraste de noite azul e calor âmbar: não reproduzir ou redesenhar o bebê, o estábulo, a lanterna ou a paisagem. Esta base limpa recebe, na edição, a transição a partir do bebê já existente.",
+    "references": [
+      "storyboards/MM-06/q04-composicao-v01/MM06-Q04.jpg"
+    ],
+    "source": "C:\\Users\\is4c3\\.codex\\generated_images\\01a22424-0751-7d50-b64f-86ebee33bf16\\exec-b57c9f22-5809-41cb-b350-293ce71f3ac8.png",
+    "tool": "image_gen.imagegen",
+    "transparent_background": false,
+    "version": "estudo v01 · 28/11/2026",
+    "approval": "pendente",
+    "file_local": "entregas/Brilha-Tua-Luz/estudo-v01/Brilha-Tua-Luz-Q01.png",
+    "width": 1672,
+    "height": 941,
+    "bytes": 2317434,
+    "sha256": "788022bc0735f035b957f8ad38c99d0f028fe02a43e6ae6b0349c27ba22a86fd",
+    "feedback": "Fio dourado contido e dobras azul-noturnas com espaço superior amplo; nenhuma pessoa, arquitetura ou texto.",
+    "preview": "storyboards/Brilha-Tua-Luz/estudo-v01/Brilha-Tua-Luz-Q01.jpg",
+    "preview_bytes": 113057
+  },
+  {
+    "id": "Brilha-Tua-Luz-Q02",
+    "title": "A luz ocupa o ambiente",
+    "prompt": "Uma única imagem-base horizontal 16:9, alvo 3840×2160 na maior resolução nativa disponível, para o telão do musical HESED, Cena 8, Brilha Tua Luz. Estudo de ambientação abstrata de luz que apoia pessoas reais no palco. Linguagem cinematográfica reverente, acabamento pictórico delicado e materialidade tátil de papel algodão azul-noturno, fibras finas, dobras largas suaves em profundidade, sem aparência digital plástica. Azul-noturno #142B49 e sombra azul #101B29, âmbar #D3A15B e marfim #E8DFCF nos realces. Contraste contido com detalhe nas sombras e nos claros. A luz é orgânica e suave, nunca neon ou laser; sem explosão branca. Centro arejado e base com contraste moderado para não competir com o elenco. Uma cena contínua de ponta a ponta, sem bordas, grade, colagem, títulos, letras, números, legendas, marca-d'água. Sem pessoas, rostos, mãos, bebê, manjedoura, casa, estábulo, árvore de Natal, cruz, anjos, arquitetura, estrelas protagonistas, planetas ou fogos. Um instante estático: movimento, projeção sobre palco e sincronismo serão feitos na edição e na luz real.\nComposição Q02: usar a imagem Q01 fornecida como referência do mesmo material, crista diagonal e fio dourado. Abrir o campo para mostrar três planos largos de papel azul em profundidade. A mesma luz agora banha discretamente as dobras laterais em âmbar, com dois ou três percursos orgânicos finos se ramificando pela textura do papel, sem parecer circuito eletrônico. O caminho original continua reconhecível do canto inferior esquerdo ao meio direito. Distribuição luminosa mais ampla que Q01, intensidade moderada, centro com respiro e espaço negativo suficiente acima. Sem alterar a materialidade, inventar outro cenário ou adicionar objetos/personagens. Um estado de ambientação iluminada, sem cena dentro da cena.",
+    "references": [
+      "entregas/Brilha-Tua-Luz/estudo-v01/Brilha-Tua-Luz-Q01.png"
+    ],
+    "source": "C:\\Users\\is4c3\\.codex\\generated_images\\01a22424-0751-7d50-b64f-86ebee33bf16\\exec-074e1239-0145-41a7-b939-554f315224cd.png",
+    "tool": "image_gen.imagegen",
+    "transparent_background": false,
+    "version": "estudo v01 · 28/11/2026",
+    "approval": "pendente",
+    "file_local": "entregas/Brilha-Tua-Luz/estudo-v01/Brilha-Tua-Luz-Q02.png",
+    "width": 1672,
+    "height": 941,
+    "bytes": 2202093,
+    "sha256": "8976cf8a4bc5b193b239877a390be975686dde6edec2b84c1cae6cf305b736df",
+    "feedback": "Piloto Q01 usado como referência: diagonal e matéria mantêm relação visual, com luz nas dobras adicionais. As bases não têm registro geométrico pixel a pixel.",
+    "preview": "storyboards/Brilha-Tua-Luz/estudo-v01/Brilha-Tua-Luz-Q02.jpg",
+    "preview_bytes": 112933
+  },
+  {
+    "id": "Brilha-Tua-Luz-Q03",
+    "title": "A luz chega até nós",
+    "prompt": "Uma única imagem-base horizontal 16:9, alvo 3840×2160 na maior resolução nativa disponível, para o telão do musical HESED, Cena 8, Brilha Tua Luz. Estudo de ambientação abstrata de luz que apoia pessoas reais no palco. Linguagem cinematográfica reverente, acabamento pictórico delicado e materialidade tátil de papel algodão azul-noturno, fibras finas, dobras largas suaves em profundidade, sem aparência digital plástica. Azul-noturno #142B49 e sombra azul #101B29, âmbar #D3A15B e marfim #E8DFCF nos realces. Contraste contido com detalhe nas sombras e nos claros. A luz é orgânica e suave, nunca neon ou laser; sem explosão branca. Centro arejado e base com contraste moderado para não competir com o elenco. Uma cena contínua de ponta a ponta, sem bordas, grade, colagem, títulos, letras, números, legendas, marca-d'água. Sem pessoas, rostos, mãos, bebê, manjedoura, casa, estábulo, árvore de Natal, cruz, anjos, arquitetura, estrelas protagonistas, planetas ou fogos. Um instante estático: movimento, projeção sobre palco e sincronismo serão feitos na edição e na luz real.\nComposição Q03: preservar os mesmos três planos de papel azul, a crista diagonal e a luz das imagens Q01/Q02 de referência. Vista mais ampla em que pequenos percursos dourados se aproximam suavemente do primeiro plano pelas duas laterais inferiores. Alguns pontos âmbar esparsos e discretos nas fibras sugerem luz compartilhada, sem desenhar pessoas, plateia, cidade ou fileiras de lâmpadas. O centro inferior permanece azul com detalhe e contraste moderado para apoiar a presença do elenco real; a luz se distribui principalmente nas laterais e nas cristas do relevo, sem preencher tudo com ouro. Céu abstrato superior azul profundo, sem estrelas, fogo de artifício, raios ou portal. É uma expansão acolhedora antes do final do espetáculo; guardar o grande brilho branco/dourado para a Cena 9. Manter margem e matéria azul nas bordas para futura passagem ao quadro comum da MM-16, que será reutilizado em edição, sem recriá-lo aqui.",
+    "references": [
+      "entregas/Brilha-Tua-Luz/estudo-v01/Brilha-Tua-Luz-Q01.png",
+      "entregas/Brilha-Tua-Luz/estudo-v01/Brilha-Tua-Luz-Q02.png"
+    ],
+    "source": "C:\\Users\\is4c3\\.codex\\generated_images\\01a22424-0751-7d50-b64f-86ebee33bf16\\exec-d3dd4374-89e2-4fec-a7e4-d74190e22d85.png",
+    "tool": "image_gen.imagegen",
+    "transparent_background": false,
+    "version": "estudo v01 · 28/11/2026",
+    "approval": "pendente",
+    "file_local": "entregas/Brilha-Tua-Luz/estudo-v01/Brilha-Tua-Luz-Q03.png",
+    "width": 1672,
+    "height": 941,
+    "bytes": 2089131,
+    "sha256": "06e424f0ca5ad2bf515fa1e869138406562dc8d8a7168754e8415f4638af93c0",
+    "feedback": "Q01/Q02 usados como referência: luz aproxima-se pelas laterais inferiores, centro inferior mais contido. Expansão discreta, sem branco integral nem fogos.",
+    "preview": "storyboards/Brilha-Tua-Luz/estudo-v01/Brilha-Tua-Luz-Q03.jpg",
+    "preview_bytes": 109369
+  }
+]

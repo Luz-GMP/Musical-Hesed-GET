@@ -53,6 +53,8 @@ Os prompts abaixo já repetem a instrução de imagem limpa; ao levá-los à fer
 
 ## Índice
 
+- [Cena 8 · Brilha Tua Luz · estudo](#cena-8--brilha-tua-luz--estudo-v01--28112026)
+
 - [MM-01 · Exterior/entrada da prisão](#mm-01--exteriorentrada-da-prisão)
 
 - [MM-03 · Casa da Religiosidade](#mm-03--casa-da-religiosidade)
@@ -2029,3 +2031,88 @@ Primeira tentativa com água larga no primeiro plano; corrigir antes de selecion
 ### Fechamento da rodada de estudos · 28/11/2026
 
 [Seis resultados, revisão e comparação disco/estrela](estudos-2026-11-28/README.md) · [Todos os prompts efetivamente enviados, inclusive correções](estudos-2026-11-28/prompts-efetivos.md) · [Originais locais, dimensões, SHA-256 e referências reais por chamada](estudos-2026-11-28/registro-geracao.json). Q02 precisou abrir o plano; MM-04 precisou estreitar o rio. Selecionadas as segundas tentativas dessas duas imagens. Q03 tem arquitetura estilizada, a revisar se a direção exigir precisão histórica. Estrela MM-10 mantém a composição geral e varia pequenos detalhes de nuvens/hachuras; conferir com mundinho quando recebido. Todas as bases são PNG 1672 × 941, abaixo da referência 4K; JPEGs leves no Git para consulta. Estilo gravura, alternativas Q04/Q12, continuidade e LED sem aprovação. Q04 composto de 27/11 e disco atual preservados. Nenhum sinal de direção alterado, vídeo renderizado, tempo fixado, pendência encerrada ou mensagem enviada.
+
+## Cena 8 · Brilha Tua Luz · estudo v01 · 28/11/2026
+
+**Responsável:** Victor. **Música:** Brilha Tua Luz, Aline Barros e Isaías Saad; master de palco não recebido nesta rodada (P-02/P-18). **Situação:** usuário autorizou gerar as imagens após a identificação da lacuna do projeto; três bases de estudo, sem aprovação antecipada da direção. Não criar código MM: a peça continua identificada pelo título, como no inventário das 19 peças. `Brilha-Tua-Luz-Q01` a `Q03` são IDs internos de quadros desta peça, não novos MMs.
+
+**Fontes consultadas:** guia de construção (consulta obrigatória, escopo/personagens e padrão musical); este caderno (MM-06-Q04, MM-14/MM-15 e fronteira com MM-16); ficha Cena 8; roteiro de montagem p. 9 lido integralmente; roteiro Cena 8; briefing, trecho Brilha Tua Luz/Cena 8; Bíblia v0.1 §§3/Cena 8, 5.1, 6 e 7.2; alinhamento das fontes; plano de ajustes 16/11 FB-C8-03/04; decisões D-54/D-55 e distribuição atual de 24/11; STATUS, P-08/P-13/P-18, inventário e fila de Victor. Transcrição original da reunião não recebida (P-14). A página do PDF conserva o cabeçalho histórico Eduardo; a responsabilidade atual é Victor. Não alterar sinais de palco por causa deste estudo.
+
+**Função visual:** ambientação abstrata e transformação simbólica de luz. **Palco:** dez detentas e ensemble cantam/atuam; pequenas luzes portáteis são diretriz a testar. **Telão:** luz que parte da lembrança do nascimento, ocupa o espaço e se aproxima do primeiro plano. **Personagens no telão:** não previstos nas três bases novas; o bebê da fala anterior é reutilizado em edição, após confirmação de Isaac. Não redesenhar bebê ou projetar cópias do elenco.
+
+**Entrada/saída:** depois da fala coletiva “ELE NASCEU, E ISSO MUDA TUDO.”, sobre o bebê já visto, GO da música. Recebe a composição da fala da Cena 8 (Victor, com bebê confirmado por Isaac). Ao fim da canção, cortina para retirada de cenário/troca de roupa; depois a operação chama MM-16 de Victor. O quadro comum de papel escuro/fio dourado está descrito em `docs/producao-victor/mm16-integral-v01.md`, mas o PNG `entregas/MM16/integral-v01/MM16-Quadro-Comum-Brilha-Tua-Luz.png` não está neste checkout; não foi usado visualmente nem recriado. Reutilizá-lo ao montar a saída. A conferência geométrica dessa costura permanece pendente.
+
+**Contrato de estudo:** azul-noturno #142B49 e #101B29 (base/sombra), âmbar #D3A15B (luz), marfim #E8DFCF (realces); papel algodão e microtextura pictórica, três planos de dobras suaves, fio orgânico dourado. A referência do nascimento orienta só temperatura e contraste, nunca arquitetura/personagens. Q01 piloto define o novo ambiente abstrato; Q02/Q03 usam esse piloto. É proposta específica desta peça, não adoção de gravura para todo o projeto. Bases limpas sem texto/grade/moldura, sem pessoas/arquitetura, sem brilho de final.
+
+**Movimento previsto:** progressão da luz por máscaras, parallax discreto entre os planos e aproximação muito lenta na montagem. As bases são achatadas e não entregam camadas separadas nem loop testado. Nenhum MP4 ou sincronismo será declarado nesta rodada. Não usar os intervalos de ensaio do PDF como duração medida.
+
+| Quadro | Intenção musical proposta | Tempo/fonte | Resposta visual e relação com palco |
+| --- | --- | --- | --- |
+| Brilha-Tua-Luz-Q01 | Abertura / nascimento e celebração, a localizar no master | A definir; master não usado | Receber o bebê por dissolução, deixando um fio âmbar pequeno; elenco ganha espaço |
+| Brilha-Tua-Luz-Q02 | Ampliação da celebração, a localizar no master | A definir; master não usado | Luz ocupa dobras laterais; centro preservado e nenhum elenco virtual |
+| Brilha-Tua-Luz-Q03 | Resposta coletiva / refrão, a localizar no master | A definir; master não usado | Luz se aproxima do primeiro plano pelas laterais; luz de palco é ação externa a ensaiar; final não antecipa o clímax da MM-16 |
+
+### Brilha-Tua-Luz-Q01 · A luz permanece
+
+- **Situação e origem:** estudo v01, autorizado para geração pelo usuário em 28/11/2026; aprovação artística pendente.
+- **Função/gatilho:** Fio dourado pequeno numa dobra de papel azul; abertura íntima depois do bebê. Entrada interna a definir com o master; GO geral após a fala coletiva.
+- **Imagem-base/composição:** Crista diagonal do inferior esquerdo ao meio direito; centro e alto respiram.
+- **Luz/atmosfera:** Calor herdado do nascimento em pequena área; fundo azul profundo.
+- **Continuidade/movimento:** Recebe dissolução do bebê existente; piloto define o papel e a crista para Q02/Q03.
+- **Evitar:** pessoas, bebê redesenhado, casa/estábulo, símbolos novos, neon, portal, fogos, branco estourado ou texto.
+- **Referências previstas:** storyboards/MM-06/q04-composicao-v01/MM06-Q04.jpg
+- **Tempo:** a definir com master/ensaio; sem onda, batida ou segundos inventados.
+- **Prompt preparado:**
+
+```text
+Uma única imagem-base horizontal 16:9, alvo 3840×2160 na maior resolução nativa disponível, para o telão do musical HESED, Cena 8, Brilha Tua Luz. Estudo de ambientação abstrata de luz que apoia pessoas reais no palco. Linguagem cinematográfica reverente, acabamento pictórico delicado e materialidade tátil de papel algodão azul-noturno, fibras finas, dobras largas suaves em profundidade, sem aparência digital plástica. Azul-noturno #142B49 e sombra azul #101B29, âmbar #D3A15B e marfim #E8DFCF nos realces. Contraste contido com detalhe nas sombras e nos claros. A luz é orgânica e suave, nunca neon ou laser; sem explosão branca. Centro arejado e base com contraste moderado para não competir com o elenco. Uma cena contínua de ponta a ponta, sem bordas, grade, colagem, títulos, letras, números, legendas, marca-d'água. Sem pessoas, rostos, mãos, bebê, manjedoura, casa, estábulo, árvore de Natal, cruz, anjos, arquitetura, estrelas protagonistas, planetas ou fogos. Um instante estático: movimento, projeção sobre palco e sincronismo serão feitos na edição e na luz real.
+Composição Q01: visão íntima de uma pequena crista de papel escuro que nasce no quadrante inferior esquerdo e corre em diagonal suave até o meio direito. Um fio estreito de luz dourada repousa nessa dobra, com um halo âmbar baixo e delicado, sugerindo que o calor do nascimento permanece depois que a imagem do bebê se dissolve. Grande área de azul profundo respirável acima e à direita, relevo apenas sugerido, sem paisagem literal. Nenhum núcleo circular, objeto ou símbolo. O fio é pequeno e o brilho é de abertura da música, não de clímax. A imagem de referência serve SOMENTE ao contraste de noite azul e calor âmbar: não reproduzir ou redesenhar o bebê, o estábulo, a lanterna ou a paisagem. Esta base limpa recebe, na edição, a transição a partir do bebê já existente.
+```
+
+- **Arquivo/versão/feedback:** [cópia leve](Brilha-Tua-Luz/estudo-v01/Brilha-Tua-Luz-Q01.jpg); original local `entregas/Brilha-Tua-Luz/estudo-v01/Brilha-Tua-Luz-Q01.png`, PNG 1672 × 941, 2317434 bytes. Fio dourado contido e dobras azul-noturnas com espaço superior amplo; nenhuma pessoa, arquitetura ou texto. [Prompt efetivamente enviado e referências](Brilha-Tua-Luz/estudo-v01/prompts-efetivos.md). Aprovação artística/LED pendente.
+
+### Brilha-Tua-Luz-Q02 · A luz ocupa o ambiente
+
+- **Situação e origem:** estudo v01, autorizado para geração pelo usuário em 28/11/2026; aprovação artística pendente.
+- **Função/gatilho:** Três planos largos de papel e luz suave distribuída pelas dobras. Entrada interna a definir com o master; GO geral após a fala coletiva.
+- **Imagem-base/composição:** Campo mais amplo, mesma crista e fio; laterais reveladas sem ocupar o centro.
+- **Luz/atmosfera:** Âmbar mais distribuído, sombras e claros com textura; sem clarão.
+- **Continuidade/movimento:** Q01 é referência de material/geometria; progressão por máscaras/parallax a construir.
+- **Evitar:** pessoas, bebê redesenhado, casa/estábulo, símbolos novos, neon, portal, fogos, branco estourado ou texto.
+- **Referências previstas:** piloto Q01 desta rodada, depois de gerado e inspecionado; Q03 também Q02.
+- **Tempo:** a definir com master/ensaio; sem onda, batida ou segundos inventados.
+- **Prompt preparado:**
+
+```text
+Uma única imagem-base horizontal 16:9, alvo 3840×2160 na maior resolução nativa disponível, para o telão do musical HESED, Cena 8, Brilha Tua Luz. Estudo de ambientação abstrata de luz que apoia pessoas reais no palco. Linguagem cinematográfica reverente, acabamento pictórico delicado e materialidade tátil de papel algodão azul-noturno, fibras finas, dobras largas suaves em profundidade, sem aparência digital plástica. Azul-noturno #142B49 e sombra azul #101B29, âmbar #D3A15B e marfim #E8DFCF nos realces. Contraste contido com detalhe nas sombras e nos claros. A luz é orgânica e suave, nunca neon ou laser; sem explosão branca. Centro arejado e base com contraste moderado para não competir com o elenco. Uma cena contínua de ponta a ponta, sem bordas, grade, colagem, títulos, letras, números, legendas, marca-d'água. Sem pessoas, rostos, mãos, bebê, manjedoura, casa, estábulo, árvore de Natal, cruz, anjos, arquitetura, estrelas protagonistas, planetas ou fogos. Um instante estático: movimento, projeção sobre palco e sincronismo serão feitos na edição e na luz real.
+Composição Q02: usar a imagem Q01 fornecida como referência do mesmo material, crista diagonal e fio dourado. Abrir o campo para mostrar três planos largos de papel azul em profundidade. A mesma luz agora banha discretamente as dobras laterais em âmbar, com dois ou três percursos orgânicos finos se ramificando pela textura do papel, sem parecer circuito eletrônico. O caminho original continua reconhecível do canto inferior esquerdo ao meio direito. Distribuição luminosa mais ampla que Q01, intensidade moderada, centro com respiro e espaço negativo suficiente acima. Sem alterar a materialidade, inventar outro cenário ou adicionar objetos/personagens. Um estado de ambientação iluminada, sem cena dentro da cena.
+```
+
+- **Arquivo/versão/feedback:** [cópia leve](Brilha-Tua-Luz/estudo-v01/Brilha-Tua-Luz-Q02.jpg); original local `entregas/Brilha-Tua-Luz/estudo-v01/Brilha-Tua-Luz-Q02.png`, PNG 1672 × 941, 2202093 bytes. Piloto Q01 usado como referência: diagonal e matéria mantêm relação visual, com luz nas dobras adicionais. As bases não têm registro geométrico pixel a pixel. [Prompt efetivamente enviado e referências](Brilha-Tua-Luz/estudo-v01/prompts-efetivos.md). Aprovação artística/LED pendente.
+
+### Brilha-Tua-Luz-Q03 · A luz chega até nós
+
+- **Situação e origem:** estudo v01, autorizado para geração pelo usuário em 28/11/2026; aprovação artística pendente.
+- **Função/gatilho:** Dobras de papel azul com percursos âmbar próximos das laterais inferiores. Entrada interna a definir com o master; GO geral após a fala coletiva.
+- **Imagem-base/composição:** Mais espaço em profundidade; centro inferior moderado para o elenco real.
+- **Luz/atmosfera:** Expansão suave nas bordas, preservando azul e guardando o branco máximo para a Cena 9.
+- **Continuidade/movimento:** Q01/Q02 como referências; saída futura para o quadro comum já existente, sem substituí-lo.
+- **Evitar:** pessoas, bebê redesenhado, casa/estábulo, símbolos novos, neon, portal, fogos, branco estourado ou texto.
+- **Referências previstas:** piloto Q01 desta rodada, depois de gerado e inspecionado; Q03 também Q02.
+- **Tempo:** a definir com master/ensaio; sem onda, batida ou segundos inventados.
+- **Prompt preparado:**
+
+```text
+Uma única imagem-base horizontal 16:9, alvo 3840×2160 na maior resolução nativa disponível, para o telão do musical HESED, Cena 8, Brilha Tua Luz. Estudo de ambientação abstrata de luz que apoia pessoas reais no palco. Linguagem cinematográfica reverente, acabamento pictórico delicado e materialidade tátil de papel algodão azul-noturno, fibras finas, dobras largas suaves em profundidade, sem aparência digital plástica. Azul-noturno #142B49 e sombra azul #101B29, âmbar #D3A15B e marfim #E8DFCF nos realces. Contraste contido com detalhe nas sombras e nos claros. A luz é orgânica e suave, nunca neon ou laser; sem explosão branca. Centro arejado e base com contraste moderado para não competir com o elenco. Uma cena contínua de ponta a ponta, sem bordas, grade, colagem, títulos, letras, números, legendas, marca-d'água. Sem pessoas, rostos, mãos, bebê, manjedoura, casa, estábulo, árvore de Natal, cruz, anjos, arquitetura, estrelas protagonistas, planetas ou fogos. Um instante estático: movimento, projeção sobre palco e sincronismo serão feitos na edição e na luz real.
+Composição Q03: preservar os mesmos três planos de papel azul, a crista diagonal e a luz das imagens Q01/Q02 de referência. Vista mais ampla em que pequenos percursos dourados se aproximam suavemente do primeiro plano pelas duas laterais inferiores. Alguns pontos âmbar esparsos e discretos nas fibras sugerem luz compartilhada, sem desenhar pessoas, plateia, cidade ou fileiras de lâmpadas. O centro inferior permanece azul com detalhe e contraste moderado para apoiar a presença do elenco real; a luz se distribui principalmente nas laterais e nas cristas do relevo, sem preencher tudo com ouro. Céu abstrato superior azul profundo, sem estrelas, fogo de artifício, raios ou portal. É uma expansão acolhedora antes do final do espetáculo; guardar o grande brilho branco/dourado para a Cena 9. Manter margem e matéria azul nas bordas para futura passagem ao quadro comum da MM-16, que será reutilizado em edição, sem recriá-lo aqui.
+```
+
+- **Arquivo/versão/feedback:** [cópia leve](Brilha-Tua-Luz/estudo-v01/Brilha-Tua-Luz-Q03.jpg); original local `entregas/Brilha-Tua-Luz/estudo-v01/Brilha-Tua-Luz-Q03.png`, PNG 1672 × 941, 2089131 bytes. Q01/Q02 usados como referência: luz aproxima-se pelas laterais inferiores, centro inferior mais contido. Expansão discreta, sem branco integral nem fogos. [Prompt efetivamente enviado e referências](Brilha-Tua-Luz/estudo-v01/prompts-efetivos.md). Aprovação artística/LED pendente.
+
+**Geração Q01 · 28/11:** ImageGen integrado; referência visual MM06-Q04 composição v01 usada só para noite/âmbar. Resultado salvo em entregas/Brilha-Tua-Luz/estudo-v01/Brilha-Tua-Luz-Q01.png. Inspeção: fio delicado sobre dobras azuis, espaço respirável e ausência de personagens/texto; piloto selecionado tecnicamente para orientar Q02/Q03, sem aprovação artística.
+
+
+**Geração Q02 · 28/11:** ImageGen integrado; piloto Q01 anexado como referência. Salvo em entregas/Brilha-Tua-Luz/estudo-v01/Brilha-Tua-Luz-Q02.png. Inspeção: material azul, diagonal principal e espaço superior preservados visualmente; luz distribuída em dobras adicionais. Sem pessoas/texto/clarão. Registro não comprova igualdade geométrica pixel a pixel nem transição pronta.
+
+
+**Geração Q03 e fechamento da rodada · 28/11:** três PNGs criados e inspecionados, 1672 × 941, 1672 × 941, 1672 × 941. Sem ampliação para simular 4K. Q03 preserva o motivo e abre luz nas bordas inferiores, sem personagens nem texto. Os arquivos completos, SHA-256, referências e prompts reais estão no [registro](Brilha-Tua-Luz/estudo-v01/registro-geracao.json). As cópias JPEG são apenas consulta. Estudo para revisão da direção, sem animação, áudio, MP4 ou sincronismo nesta entrega. Pequenas mudanças de dobras impedem tratar os três arquivos como frames geometricamente registrados; na animação, preferir derivar máscaras/luz do piloto e testar as passagens. A saída exata para a matriz comum da MM-16 depende de recuperar aquele PNG existente. P-08/P-18 continuam abertas.
