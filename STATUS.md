@@ -1,5 +1,7 @@
 # Status da produção
 
+**Brilha Tua Luz · Cena 8 · 28/11/2026 · Codex:** [três bases de estudo v01](storyboards/Brilha-Tua-Luz/estudo-v01/README.md) geradas e inspecionadas para Victor; seleção artística, master, montagem e LED pendentes.
+
 **Contagem de produção · 24/11/2026.** São **19 peças de telão**, incluindo **9 músicas**. Os retornos da casa e as partes A–D do filme final já estão incluídos. [Conferir os 19 nomes na ordem do palco](guias/cena-a-cena/inventario-do-telao.md).
 
 Para registrar o andamento, use a **cena e a deixa** do [Roteiro de montagem do telão](guias/cena-a-cena/pdf/HESED-roteiro-de-montagem.pdf). Anote a versão disponível, o próximo ajuste e o sinal que ainda precisa ser ensaiado.
@@ -41,7 +43,7 @@ Cada pessoa atualiza **a própria linha** quando muda de etapa. Na dúvida sobre
 | --- | --- | --- | --- |
 | Quebrando as Correntes | 1 | Victor | Pelo título |
 | Santo pra Sempre · gerações louvando | 7 | Victor | MM-17 proposto |
-| Brilha Tua Luz | 8 | Victor | Pelo título |
+| Brilha Tua Luz | 8 | Victor | Pelo título · [três bases de estudo v01](storyboards/Brilha-Tua-Luz/estudo-v01/README.md), 28/11; sem aprovação artística |
 
 ## Fila das nove cenas
 
@@ -56,7 +58,7 @@ Escolha sua ficha. [Victor · cenas 1, 2 e 6 a 9](equipe/victor.md) · [Isaac ·
 | [Cena 5](guias/cena-a-cena/cena-05.md) · Da visão de Mari a Ó Noite Santa | Isaac | Voltar à cozinha após o mundinho. Mostrar o último céu a Victor. | A registrar |
 | [Cena 6](guias/cena-a-cena/cena-06.md) · Caminho até o abrigo | Victor | Segurar o Q06 vazio na abertura da Cena 7 e acionar MM13-Q06 rev. 11 na fala da multidão (D-62). | [Marcadores de revisão v05](projetos/AI-Filmmaker/mm12-cena06-v05/marcadores.md) |
 | [Cena 7](guias/cena-a-cena/cena-07.md) · Anúncio e gerações | Victor | Revisar os grupos geracionais nas animações individuais Q01–Q03; alinhar entrada/retomada da v16 e saída ao master P-02; ensaiar o retorno à cozinha/luz. | [Storyboard e animações individuais v01](storyboards/MM-17/README.md); v16 autorizada neste uso (D-61); MM-17 continua ID proposto |
-| [Cena 8](guias/cena-a-cena/cena-08.md) · Recapitulação e Brilha Tua Luz | Victor | Marcar a cortina após Brilha Tua Luz para a troca antes da MM-16. | A registrar |
+| [Cena 8](guias/cena-a-cena/cena-08.md) · Recapitulação e Brilha Tua Luz | Victor | Revisar o estudo de Brilha Tua Luz; recuperar o quadro comum com MM-16; marcar a cortina para a troca de cenário/figurino. | [Três bases de estudo v01](storyboards/Brilha-Tua-Luz/estudo-v01/README.md); master, montagem e LED pendentes |
 | [Cena 9](guias/cena-a-cena/cena-09.md) · Filme final | Victor | GO ao fim da troca de figurino e cenário. Ensaiar o acendimento de Natal e a saída em preto. | [Integral v01 aprovada](docs/producao-victor/mm16-integral-v01.md) e [191 marcadores](entregas/MM16/integral-v01/MM16-Maravilhosa-Graca-Integral-v01-marcadores.md) |
 
 ## Marcos

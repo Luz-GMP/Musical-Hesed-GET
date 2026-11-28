@@ -47,3 +47,7 @@ As detentas contam a própria história de novo, agora entendendo a liberdade qu
 - **Como aplicar.** Proposta: no terceiro quadro, levar a luz até quem está no palco. Mostrar os três quadros juntos à direção. Reservar o grande efeito das luzes de Natal para o final do espetáculo.
 
 [Consultar as falas completas no roteiro](https://github.com/Luz-GMP/Musical-Hesed-GET/blob/b54e712049ef708785d3a916b811d52798a4310b/docs/roteiro.md#cena-8-resumo-da-história) · [Seguir para a Cena 9](cena-09.md)
+
+## Estudo visual disponível · Brilha Tua Luz · 28/11/2026
+
+[Três bases individuais v01 para revisão de Victor/direção](../../storyboards/Brilha-Tua-Luz/estudo-v01/README.md): fio de luz herdado do nascimento → luz no ambiente abstrato → luz próxima do primeiro plano. O bebê existente será reutilizado na entrada; as bases não desenham elenco virtual. Estudo sem master, animação ou tempos musicais fixados. O quadro comum da MM-16 está documentado, mas ausente neste checkout; recuperar o original para conferir a saída. As deixas e a cortina da tabela acima permanecem como referência de operação.
