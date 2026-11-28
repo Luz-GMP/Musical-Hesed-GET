@@ -603,7 +603,7 @@ As oito placas foram geradas em **1672×941** e exportadas em **3840×2160**, PN
 
 #### Estudo adicional · MM-10-Q12 · 28/11/2026
 
-Pedido local de Isaac, executado por Codex; proposta sem aprovação. Alternativa de estrela pequena de quatro pontas, preservando o disco atual. Q12 acompanha a fala de João 1 e entrega ao mundinho MM-11, arquivo ainda não identificado (P-10). A escolha disco/estrela depende de Isaac/direção e não será registrada como decisão aprovada.
+Pedido local de Isaac, executado por Codex; proposta sem aprovação. Alternativa de estrela pequena de quatro pontas, preservando o disco atual. Q12 acompanha a fala de João 1 e entrega à MM-11. Por D-65 (28/11), seguir sem o “mundinho” até identificá-lo; P-10 fica como acompanhamento e não bloqueia Q12, MM-11 ou Cena 5. A escolha disco/estrela depende de Isaac/direção e não será registrada como decisão aprovada.
 
 Referências na ordem: storyboards/_gravura-ensaio/MM-10/MM10-Q12-gravura.png, _isaac/bases/MM05_Q03_gravura.png. Fontes documentais: as mesmas da rodada MM-06 registrada abaixo, mais o contrato e quadros vizinhos desta peça.
 

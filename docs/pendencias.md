@@ -17,7 +17,7 @@ Perguntas abertas que travam ou podem travar alguém. Cada uma tem um código fi
 | P-07 | Escolher a sequência de Ó Noite Santa e revisar as imagens geracionais de Santo pra Sempre. | MM-13 e Cena 7 | Isaac (Cena 5), Eduardo (Cena 7) e operação | 🟡 | parcial: D-61 autoriza a v16 somente na adoração dos anjos da Cena 7; alpha visual v02 aguarda revisão das imagens, ID e pontos musicais ainda dependem da direção e do master (P-02) |
 | P-08 | Escolher fundo de Correntes e direção visual de Brilha Tua Luz. | Cenas 1 e 8 | Victor (Correntes e Brilha Tua Luz) | 🟡 | aberta; [estudo de Brilha com três bases](../storyboards/Brilha-Tua-Luz/estudo-v01/README.md), 28/11, aguarda escolha artística; não equivale a vídeo fechado |
 | P-09 | Após Luz do Mundo, retornar cozinha à direita/preto à esquerda, com focos Maria/anjo junto ao teclado e José/anjo junto à bateria. Conferir enquadramento e cues de entrada (D-55). | Victor/MM-03, Isaac e operação | Direção + luz/multimídia | 🟡 | parcial: orientação recebida; ensaio pendente |
-| P-10 | Feedback pede vídeo do “mundinho” durante Luz do Mundo. Identificar arquivo e versão, sem presumir que resolve a divergência abstrato/figurativo do briefing. | Isaac/MM-11 | Direção | 🟡 | aberta |
+| P-10 | Identificar futuramente o arquivo e o conteúdo chamados de “mundinho”. Desconsiderado por ora (D-65, 28/11): sua ausência não bloqueia MM-10, MM-11 ou Cena 5. Não define substituto nem resolve a divergência abstrato/figurativo. | Isaac/MM-11 | Direção | 🟡 | acompanhamento sem bloqueio |
 | P-11 | Qual o calendário: datas de alpha, ensaio técnico, congelamento e estreia? | Todos | Coordenação | 🔴 | aberta |
 | P-12 | Definir o player e validar no telão o playback, o GO, a sustentação de loops ou preto e a sincronização com luz. REAPER com MTC para LumiKit SHOW é a proposta de bancada. [Timecodes e operação](../guias/timecodes-e-operacao.md) | Todos | Operação técnica | 🟡 | aberta |
 | P-13 | Definir destino compartilhado/backup e administrador da mídia. Os arquivos pesados conciliados estão locais e indexados; manifesto no GitHub não é cópia dos binários. | Todos | Coordenação | 🔴 | aberta |
@@ -25,7 +25,7 @@ Perguntas abertas que travam ou podem travar alguém. Cada uma tem um código fi
 | P-15 | Consolidar os novos cues das nove cenas, retornos da casa, troca MM13/MM12 e coordenação MM14/MM15. Feedback D-55 recebido; conferir variantes, masters e operação em ensaio. | Todos e operação | Direção / roteiro técnico | 🟡 | parcial, ver plano16/11 |
 | P-16 | Identificar a prancha/versão exata de “MM16 Q07 em diante” e o roteiro detalhado da Cena9; não substituir por MM16D sem confirmação. | MM-16 | Victor + produção | 🔴 | aberta |
 | P-17 | Ensaiar o Q06 vazio e disparar a variante aprovada v09 na fala da multidão. | MM-12 / Cena 7 | Eduardo e operação | 🟡 | ensaio pendente |
-| P-18 | Confirmar arquivos de estrelas, mundinho, gerações e Brilha, além das deixas de coro e do final. | Cenas 1/3/5/7/8/9 | Produção e operação com o editor de cada peça | 🟡 | aberta |
+| P-18 | Confirmar arquivos de estrelas, gerações e Brilha, além das deixas de coro e do final. A parcela “mundinho” fica suspensa por D-65 e não bloqueia a Cena 5; identificação futura em P-10. | Cenas 1/3/5/7/8/9 | Produção e operação com o editor de cada peça | 🟡 | aberta |
 
 ## Como adicionar uma pendência
 

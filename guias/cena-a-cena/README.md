@@ -52,7 +52,7 @@ Na virada 2 → 3, Victor indica a Isaac a cozinha V03-01. Na 5 → 6, Isaac ind
 - [Há Muito Tempo Atrás · Crianças Diante do Trono · Cena 3](cena-03.md) — A paisagem combina com a criação. O palco completa a passagem da luz.
 - [Nasceu em Belém · Marcus Salles · Cena 3](cena-03.md) — O acervo conversa com a letra. A escolha de palco é o céu estrelado.
 - [Maravilhosa Graça · Julia Vitória · Cena 4](cena-04.md) — A Páscoa atende à ideia de sacrifício e perdão. A seleção da MM-08 ainda falta.
-- [Luz do Mundo · Fernandinho · Cena 5](cena-05.md) — A MM-10 prepara a letra. A imagem da própria canção ainda precisa ser identificada.
+- [Luz do Mundo · Fernandinho · Cena 5](cena-05.md) — A MM-10 prepara a letra. Seguir MM-11 sem o “mundinho” por ora (D-65); sua identificação não bloqueia a montagem.
 - [Ó Noite Santa · Pedras Vivas · Cena 5](cena-05.md) — Noite e estrela funcionam na Cena 5. A menção aos anjos não exige a revelação da Cena 7.
 - [Santo pra Sempre · Intérprete do espetáculo a confirmar · Cena 7](cena-07.md) — Gerações e anjos têm lugar na letra. Eles cumprem funções diferentes na cena.
 - [Brilha Tua Luz · Aline Barros e Isaías Saad · Cena 8](cena-08.md) — Vídeo em aberto. A letra permite propor uma direção concreta.

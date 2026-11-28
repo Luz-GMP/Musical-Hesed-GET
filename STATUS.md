@@ -1,5 +1,7 @@
 # Status da produção
 
+**Cena 5 · MM-10/MM-11 · 28/11/2026 · Codex:** “mundinho” desconsiderado temporariamente por pedido do usuário ([D-65](docs/decisoes.md)); identificar depois, sem bloquear a montagem ou a continuidade. A música e a volta à cozinha permanecem.
+
 **Brilha Tua Luz · Cena 8 · 28/11/2026 · Codex:** [três bases de estudo v01](storyboards/Brilha-Tua-Luz/estudo-v01/README.md) geradas e inspecionadas para Victor; seleção artística, master, montagem e LED pendentes.
 
 **Contagem de produção · 24/11/2026.** São **19 peças de telão**, incluindo **9 músicas**. Os retornos da casa e as partes A–D do filme final já estão incluídos. [Conferir os 19 nomes na ordem do palco](guias/cena-a-cena/inventario-do-telao.md).
@@ -31,8 +33,8 @@ Cada pessoa atualiza **a própria linha** quando muda de etapa. Na dúvida sobre
 | MM-07 | Nasceu em Belém (playback) | 3 | Isaac | ⬜ | - | Mapear a faixa | MM-06 (frame final) |
 | MM-08 | Maravilhosa Graça / Goel (arquivo) | 4 | Isaac | ⬜ | - | Localizar material bruto de Goel | P-03 |
 | MM-09 | Profetas (loop) | 5 | Isaac | 🎨 | novo estudo v03 | Revisar [nova proposta](<storyboards/MM-09/STB MM09.jpg>): anúncio, espera e crença/dúvida; versões antigas excluídas (D-27) | - |
-| MM-10 | Cristo eterno / universo | 5 | Isaac | 🎨 | [Q12 estrela · estudo 28/11](storyboards/estudos-2026-11-28/README.md) | Isaac/direção comparam disco e estrela com a fala real e o mundinho (P-10); disco preservado | Aprovação da direção (estilo gravura) |
-| MM-11 | Luz do Mundo (playback) | 5 | Isaac | ⬜ | - | Mapear a faixa | P-02 (audio master) |
+| MM-10 | Cristo eterno / universo | 5 | Isaac | 🎨 | [Q12 estrela · estudo 28/11](storyboards/estudos-2026-11-28/README.md) | Isaac/direção comparam disco e estrela com a fala real; disco preservado; sem depender do mundinho (D-65) | Aprovação da direção (estilo gravura) |
+| MM-11 | Luz do Mundo (playback) | 5 | Isaac | ⬜ | - | Mapear a faixa e seguir a montagem sem o mundinho (D-65); nenhum novo aceite | P-02 (audio master); P-10 apenas acompanhamento, sem bloqueio |
 | MM-12 | Viagem a Belém e chegada ao abrigo | 6–7 | Victor | 🔗 | v05 · oito pilhas 2.5D em revisão | [Revisar Etapa 2](storyboards/MM-12/pacote-2p5d-codex-v05/etapa-2-revisao.md), conferir o céu de Isaac e ensaiar a passagem para a Cena 7 | P-01, P-12, P-13 e P-17 |
 | MM-13 | Noite, estrela e pastores | 5 | Isaac | ⬜ | referências da MM-13 | Preparar Ó Noite Santa na Cena 5 e indicar o último céu a Victor. A imagem de anjos da revisão 11 fica na Cena 7. | Luz a validar no ensaio |
 | MM-14 | Recapitulação na casa | 8 | Victor | 🎨 | Panorâmica noturna iluminada da casa | Sustentar a casa vazia para as seis ações feitas pelas atrizes. Em seguida, retomar o nascimento e passar aos atos da MM-15. | Deixas com o elenco |
@@ -57,7 +59,7 @@ Escolha sua ficha. [Victor · cenas 1, 2 e 6 a 9](equipe/victor.md) · [Isaac ·
 | [Cena 2](guias/cena-a-cena/cena-02.md) · Chegada à mesa | Victor | Identificar a cozinha V03-01 para Isaac. | A registrar |
 | [Cena 3](guias/cena-a-cena/cena-03.md) · Criação, queda e Belém | Isaac | Voltar à cozinha após o jardim. Passar do bebê para as estrelas na deixa de Belém. | A registrar |
 | [Cena 4](guias/cena-a-cena/cena-04.md) · Graça e Páscoa | Isaac | Marcar a entrada dos cortes de Goel na fala do perdão e devolver a imagem à conversa. | A registrar |
-| [Cena 5](guias/cena-a-cena/cena-05.md) · Da visão de Mari a Ó Noite Santa | Isaac | Voltar à cozinha após o mundinho. Mostrar o último céu a Victor. | A registrar |
+| [Cena 5](guias/cena-a-cena/cena-05.md) · Da visão de Mari a Ó Noite Santa | Isaac | Voltar à cozinha após Luz do Mundo; seguir sem o mundinho (D-65). Mostrar o último céu a Victor. | A registrar |
 | [Cena 6](guias/cena-a-cena/cena-06.md) · Caminho até o abrigo | Victor | Segurar o Q06 vazio na abertura da Cena 7 e acionar MM13-Q06 rev. 11 na fala da multidão (D-62). | [Marcadores de revisão v05](projetos/AI-Filmmaker/mm12-cena06-v05/marcadores.md) |
 | [Cena 7](guias/cena-a-cena/cena-07.md) · Anúncio e gerações | Victor | Revisar os grupos geracionais nas animações individuais Q01–Q03; alinhar entrada/retomada da v16 e saída ao master P-02; ensaiar o retorno à cozinha/luz. | [Storyboard e animações individuais v01](storyboards/MM-17/README.md); v16 autorizada neste uso (D-61); MM-17 continua ID proposto |
 | [Cena 8](guias/cena-a-cena/cena-08.md) · Recapitulação e Brilha Tua Luz | Victor | Revisar o estudo de Brilha Tua Luz; recuperar o quadro comum com MM-16; marcar a cortina para a troca de cenário/figurino. | [Três bases de estudo v01](storyboards/Brilha-Tua-Luz/estudo-v01/README.md); master, montagem e LED pendentes |

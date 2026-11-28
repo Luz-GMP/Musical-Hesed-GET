@@ -52,7 +52,7 @@ Casa em cozinha direita/preto esquerda. Durante **Maravilhosa Graça desta cena*
 | --- | --- | --- | --- |
 | Profetas / imaginação de Mari | MM-09, entrada com referência “as visões da raven” | Efeito ainda não detalhado | Isaac; não implica usar trecho da série ou mudar o tom bíblico. |
 | Explicação de Cristo eterno | MM-10/universo conforme roteiro de origem | Fala | Isaac; omitido no feedback não significa retirado. |
-| Luz do Mundo | Vídeo do “mundinho” | Luz toda branca | Isaac/MM-11; identificar arquivo e versão (P-10/P-18). |
+| Luz do Mundo | MM-11 sem o vídeo “mundinho” por ora (D-65); substituto visual não definido | Luz toda branca | Isaac/MM-11; seguir montagem e passagem da MM-10. P-10 apenas acompanhamento, sem bloqueio. |
 | Fim da música | Retorno cozinha/preto; **agora** entram personagens | Maria/anjo embaixo junto ao teclado; depois José/anjo junto à bateria, com focos | Atualiza a entrada antiga durante a música. Não converter posições dos instrumentos sem planta. |
 | Noite Santa | **MM-13**, antes de MM-12 | Luz leve, considerando figurino roxo escuro | Isaac/Eduardo: rever a seleção e a costura; cor/cue definitivo ainda pendentes. |
 
@@ -97,7 +97,7 @@ Master musical, roteiro detalhado, plano do filme, cues e ensaio pendentes. Não
 
 - MM01→MM02→mesmo exterior/palco: guia e estado em [produção de Victor](producao-victor/README.md).
 - MM04→MM05 e MM06→MM07: preservar os mundos e os frames de passagem de origem.
-- MM09→MM10→MM11: manter continuidade; “mundinho” não identifica sozinho o arquivo.
+- MM09→MM10→MM11: manter continuidade e seguir sem o “mundinho” por ora (D-65). Identificação futura em P-10, sem bloqueio.
 - MM13 em Noite Santa→MM12/estábulo→anjos/gerações: atualizar a operação e confirmar responsáveis das novas unidades.
 - MM14→MM15: recapitulação integrada sem apagar os trabalhos remotos existentes.
 - [Pendências](pendencias.md): masters, P-01/P-12 (operação LED), P-04 (Goel), P-13 (backup compartilhado), P-16/Q07, P-17/anjos e P-18/materiais/cues. O feedback atual não é a transcrição da reunião antiga P-14.
