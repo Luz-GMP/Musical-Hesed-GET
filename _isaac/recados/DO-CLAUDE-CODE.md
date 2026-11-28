@@ -266,3 +266,33 @@ Motor novo: `_isaac/scripts/mm13_mm04.py` + `.sh` (reusa `gen.py`: parallax por 
 
 ### Git
 Branch `isaac/ensaios-2026-11-27-28` (fora da `main`): só notas, roteiros, scripts, bases, placas e gravuras de storyboard. Vídeos, áudios, caches e `_isaac/out` ficam locais/Drive. No PC novo: `git checkout isaac/ensaios-2026-11-27-28`, reinstalar Python libs, trazer mídia do Drive.
+
+---
+
+## 28/11/2026 (noite) · MM-06 em gravura (v02) e MM-04 v02 com a base nova · ENSAIO
+
+**Entradas (geradas pelo ChatGPT/Codex, em `_isaac/bases/`, 1672×941, sem aprovação da direção):** `MM06_Q01..Q04_gravura.png` (cruz, milagre, menino no templo, bebê na manjedoura), `MM04_Q01_base.png` (jardim, base única), `MM10_Q12_estrela_gravura.png` (alternativa ao disco; **não usada em vídeo**, decisão pendente). Prompts e registro: `storyboards/estudos-2026-11-28/` e `_isaac/recados/PROMPTS-GPT-PENDENTES-28-11.md`.
+
+**Saídas (locais, fora do Git) em `_isaac/out/ENSAIO_2026-11-28/`:** 1920×1080, 30 fps, H.264, sem áudio (D-54), selo ENSAIO.
+| Arquivo | Duração | Notas |
+| --- | --- | --- |
+| `HESED_C03_MM-06_flashback-gravura_ENSAIO_v02.mp4` | 64,4 s (1932 quadros) | Q01 cruz 0–14,8 · Q02 milagre 14,8–29,6 · Q03 templo 29,6–44,4 · Q04 bebê 44,4–64,4. Três "rebobinares" de 2,2 s em 14,8–17,0, 29,6–31,8 e 44,4–46,6 (fita, riscos verticais, fantasma que recua, dessaturação). Termina no bebê. |
+| `HESED_C03_MM-06_bebe_loop_ENSAIO_v02.mp4` | 20 s | Loop do Q04 (câmera periódica, luz pulsante, brasas). |
+| `MM-06_ultimo-quadro-bebe-gravura_para-Eduardo.png` | 1920×1080 | Q04 limpo, sem grão nem selo. É o PNG pedido para a Cena 8. |
+| `HESED_C03_MM-04_jardim_ENSAIO_v02.mp4` | 55 s (1650 quadros) | Uma base só: Q01 aberto → Q02 reenquadrado na árvore (zoom ~1,3) → Q03 reenquadrado no rio/colinas → Q04 volta ao Q01. Fusões de 3 s. |
+| `HESED_C03_MM-04_jardim_loop_ENSAIO_v02.mp4` | 20 s | Loop do Q01. |
+
+**Motor novo:** `_isaac/scripts/mm06_mm04_v02.py` + `.sh` (reusa `gen.py`, `mm13_mm04.py`). `bash _isaac/scripts/mm06_mm04_v02.sh <mm06|mm04v2> <main|loop> <saida.mp4>`; `python _isaac/scripts/mm06_mm04_v02.py mm06 lastframe <png>`. Primeira execução baixa o Depth Anything V2 small (cache em `_isaac/work/depth/`).
+
+**Verificado:** ffprobe (resolução, fps, nº de quadros, duração) nos 5 vídeos. Emenda dos loops medida nos quadros crus, antes do H.264: 1,57 (MM-06) e 1,51 (MM-04), igual ao passo normal entre quadros. Fluxo de diferença em todos os quadros: os saltos grandes caem só dentro dos rebobinares planejados; fora deles o máximo é 4,0 (MM-06) e 2,7 (MM-04), contra mediana ~1,6 e ~1,2, sem cortes secos. Folha de quadros do arquivo final do MM-06 conferida visualmente (4 cenas + 3 rebobinares + último quadro).
+
+**Não verificado:** ninguém assistiu em movimento. Não testado no LED. Sem áudio, então sem sincronia com a fala.
+
+**Pontos de gosto / decisões:**
+1. O rebobinar no pico (meio da transição) fica bem "quebrado", com blocos e riscos. Se parecer forte demais, reduzir `amp` e o número de riscos em `rewind()`.
+2. O MM-06-Q04 novo (centralizado, Maria e José laterais) é **alternativa** à composição Q04 v01 de 27/11 (sob a lanterna, ligada ao interior MM12-Q06). Mostrar as duas à direção antes de decidir; o PNG para o Eduardo é do novo.
+3. Menino e bebê têm halo dourado no desenho do GPT; avaliar se a direção aceita.
+4. Cruz: figura pequena e distante, sem sangue, mas com detalhe do corpo. Avaliar com a direção.
+5. MM-04: a base tem só 1672 px de largura; no zoom ~1,3 do Q02/Q03 fica macia. Pedir versão maior se a direção aprovar.
+6. **Estilo gravura segue sem aprovação.** MM-04 está em realista; MM-06 em gravura. Decidir o estilo de ambos juntos.
+7. MM-10 Q12: disco atual × estrela, decisão pendente do Isaac com a direção (não renderizei vídeo com a estrela).
