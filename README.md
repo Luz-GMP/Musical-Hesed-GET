@@ -6,6 +6,8 @@
 
 **Responsáveis atuais.** Victor fecha as Cenas 1, 2 e 6 a 9, dando continuidade ao trabalho de Eduardo. Isaac fecha as Cenas 3 a 5.
 
+**Arquivos finais e montagens integrais.** [Abra o índice de entregas finais na ordem do espetáculo](entregas-finais/README.md).
+
 ## Abra sua fila de execução
 
 [Victor · cenas 1, 2 e 6 a 9](equipe/victor.md) · [Isaac · cenas 3, 4 e 5](equipe/isaac.md) · [Eduardo · material de origem](equipe/eduardo.md)
