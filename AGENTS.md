@@ -6,6 +6,8 @@
 
 **Marcadores obrigatórios em cada vídeo.** Antes de editar, siga o [guia de timecodes e operação](guias/timecodes-e-operacao.md). Marque início, saída e eventos de sincronismo na sequência final, ou na configuração de montagem se a edição for por código. Entregue a tabela de marcadores junto ao MP4 da mesma versão e confira os tempos no arquivo exportado. Registre na ficha a deixa real de palco e os pontos ainda a definir.
 
+**Entregas finais.** Ao fechar uma peça ou compilar a montagem integral, registre a versão, o acesso à mídia e os marcadores no [índice de entregas finais](entregas-finais/README.md), na ordem do espetáculo.
+
 Filas de execução dos responsáveis: [Victor · cenas 1, 2 e 6 a 9](equipe/victor.md) · [Isaac · cenas 3, 4 e 5](equipe/isaac.md) · [Eduardo · material de origem](equipe/eduardo.md)
 
 **Distribuição atual · 24/11/2026.** Victor fecha as Cenas 1, 2 e 6 a 9. Isaac fecha as Cenas 3 a 5. Eduardo preparou bases das Cenas 6 a 8.

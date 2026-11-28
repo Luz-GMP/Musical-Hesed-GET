@@ -13,13 +13,13 @@ O nascimento acontece num lugar simples. Mari conta o anúncio aos pastores. O m
 | Quando entra | Palco, som e luz | Imagem, material e saída |
 | --- | --- | --- |
 | “Maria deu à luz ali mesmo…” | Maria e José estão com a manjedoura. A narração menciona primeiro um anjo. | Continue com o mesmo estábulo vazio, MM12-Q06, inclusive nessa primeira menção. Deixe preparada a variante que mantém o prédio no lugar. |
-| “Uma multidão de anjos apareceu” | A fala de Mari revela a multidão. | Agora chame o estábulo com anjos, MM13-Q06 v09, imagem aprovada (p. 91 do storyboard). O outro Q06, na p. 121, mostra anjos no campo. |
+| “Uma multidão de anjos apareceu” | A fala de Mari revela a multidão. | Agora chame o estábulo com anjos, MM13-Q06 rev. 11, imagem aprovada. O outro Q06, na p. 121, mostra anjos no campo. |
 | Mari fala das gerações que esperaram o Redentor | Começa **Santo pra Sempre**. Maria, José e a manjedoura ficam junto à caixa de som do lado da bateria. | Abra com `MM-17-Q01` (os que esperaram). No trecho de adoração dos anjos, insira `MM13-Q06 v16` por um momento e retorne às gerações com `MM-17-Q02` (as que louvam hoje) e `MM-17-Q03` (as que virão). A direção autorizou a v16 para esse uso (D-61); posição e tempo exatos ainda serão medidos no master (P-02). Teste 20–45 s por grupo, ajustando ao master; defina a luz após ver o vídeo. |
 | Termina Santo pra Sempre | A manjedoura sai. O elenco volta à conversa. | Volte à cozinha noturna à direita, com preto à esquerda. Deixe essa imagem até o pedido de recapitulação da próxima cena. |
 
 **Antes de entregar.** Apresente as animações individuais Q01–Q03 e o insert v16; recolha a seleção das imagens geracionais. Mantenha a v16 na adoração dos anjos conforme D-61; alinhe sua entrada, a retomada Q02 e a saída ao master (P-02), e confirme a luz no ensaio.
 
-**Animações 2.5D individuais v01:** [Q01, Q02, Q03 e suas tabelas de marcadores](../../storyboards/MM-17/animacoes-individuais-v01/README.md) · [camadas e marcador da v16](../../storyboards/MM-13/estabulo-anjos-v16/layers-v01/LEIA-ME-2p5d.md). Cada arquivo tem 6 s apenas para demonstrar o movimento; não são tempos musicais. A direção autorizou a v16 somente na adoração dos anjos (D-61), sem substituir a v09 da fala. A seleção geracional e a sincronização permanecem pendentes.
+**Animações 2.5D individuais v01:** [Q01, Q02, Q03 e suas tabelas de marcadores](../../storyboards/MM-17/animacoes-individuais-v01/README.md) · [camadas e marcador da v16](../../storyboards/MM-13/estabulo-anjos-v16/layers-v01/LEIA-ME-2p5d.md). Cada arquivo tem 6 s apenas para demonstrar o movimento; não são tempos musicais. A direção autorizou a v16 somente na adoração dos anjos (D-61), entre as imagens das gerações. A seleção geracional e a sincronização permanecem pendentes.
 
 ## Como preparar e passar adiante
 
@@ -39,7 +39,7 @@ O nascimento acontece num lugar simples. Mari conta o anúncio aos pastores. O m
 
 **Anjos e criação em louvor.** Há um trecho cantado sobre a adoração dos anjos. A sugestão da produção tem relação com essa parte.
 
-- **O que aparece hoje.** A `MM13-Q06 v09` atende à fala da multidão. A `MM13-Q06 v16` tem abertura do céu e anjos em adoração; D-61 autoriza seu uso apenas nesse trecho de *Santo pra Sempre*.
+- **O que aparece hoje.** A `MM13-Q06 rev. 11` atende à fala da multidão. A `MM13-Q06 v16` tem abertura do céu e anjos em adoração; D-61 autoriza seu uso apenas nesse trecho de *Santo pra Sempre*.
 - **Como aplicar.** Intercalar a v16 brevemente entre os quadros geracionais, sem deixar a música toda apenas com anjos. Definir sua duração e saída ao ouvir o master.
 
 **O povo responde.** O convite inclui pessoas perdoadas e livres. A celebração se torna coletiva.

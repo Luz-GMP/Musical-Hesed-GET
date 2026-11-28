@@ -1,5 +1,7 @@
 # Briefings dos quadros · HESED
 
+**MM-06-Q04 · quadro do nascimento · composição v01 (27/11/2026).** Bebê e manjedoura da V12 em primeiro plano sob a lanterna, sobre os seis planos do interior MM12-Q06 V06. Mureta atrás da estrebaria, porteira solidária ao batente e feno junto à janela. Montagem com os PNGs existentes de 1672 × 941. O neutro e o parallax foram conferidos. Isaac avalia a sustentação durante o diálogo e a passagem para a estrela da MM-07. Victor retoma o quadro confirmado na Cena 8, com texto em camada própria para a fala coletiva. [Composição e provas](MM-06/q04-composicao-v01/README.md) · [Fontes](MM-06/retomada-2026-11-27.md)
+
 Para montar e ensaiar, siga o [Roteiro de montagem do telão](../guias/cena-a-cena/pdf/HESED-roteiro-de-montagem.pdf). Leia cada deixa na ordem do palco: fala ou ação, entrada da música, imagem a sustentar e sinal de saída.
 
 **Distribuição vigente · 19/11/2026.** Victor fecha as Cenas 1, 2 e 9. Isaac fecha as Cenas 3, 4 e 5. Eduardo (Dudu) fecha as Cenas 6, 7 e 8. Cada pessoa prepara e entrega suas cenas diretamente à operação. A MM-16 é integralmente de Victor. As músicas em ajuste por Isaac seguem a partir das versões existentes. [Guia de execução por pessoa](../guias/cena-a-cena/quem-faz-as-musicas.md)
