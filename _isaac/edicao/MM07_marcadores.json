@@ -1,0 +1,273 @@
+{
+ "versao": "provisorio-v01",
+ "fps": 30,
+ "duracao": 336.2,
+ "aviso": "Tempos de voz por transcrição automática (±0,3 s) e batidas por librosa. CONFERIR A OUVIDO. Editar este arquivo é a forma de corrigir.",
+ "secoes": [
+  {
+   "nome": "entrada",
+   "t0": 0,
+   "t1": 8
+  },
+  {
+   "nome": "intro",
+   "t0": 8,
+   "t1": 36
+  },
+  {
+   "nome": "estrofe1",
+   "t0": 36,
+   "t1": 94
+  },
+  {
+   "nome": "refrao1",
+   "t0": 94,
+   "t1": 136
+  },
+  {
+   "nome": "estrofe2",
+   "t0": 136,
+   "t1": 185
+  },
+  {
+   "nome": "refrao2",
+   "t0": 185,
+   "t1": 227
+  },
+  {
+   "nome": "ponte1",
+   "t0": 227,
+   "t1": 247
+  },
+  {
+   "nome": "ponte2",
+   "t0": 247,
+   "t1": 267
+  },
+  {
+   "nome": "refrao_final",
+   "t0": 267,
+   "t1": 322
+  },
+  {
+   "nome": "fechamento",
+   "t0": 322,
+   "t1": 336.2
+  }
+ ],
+ "acertos_nasceu": [
+  {
+   "t": 95.945,
+   "t_voz": 95.96,
+   "secao": "refrao1"
+  },
+  {
+   "t": 103.82,
+   "t_voz": 103.82,
+   "secao": "refrao1"
+  },
+  {
+   "t": 107.137,
+   "t_voz": 107.3,
+   "secao": "refrao1"
+  },
+  {
+   "t": 112.18,
+   "t_voz": 112.18,
+   "secao": "refrao1"
+  },
+  {
+   "t": 117.5,
+   "t_voz": 117.5,
+   "secao": "refrao1"
+  },
+  {
+   "t": 123.8,
+   "t_voz": 123.8,
+   "secao": "refrao1"
+  },
+  {
+   "t": 127.199,
+   "t_voz": 127.18,
+   "secao": "refrao1"
+  },
+  {
+   "t": 132.16,
+   "t_voz": 132.16,
+   "secao": "refrao1"
+  },
+  {
+   "t": 187.08,
+   "t_voz": 187.08,
+   "secao": "refrao2"
+  },
+  {
+   "t": 193.887,
+   "t_voz": 193.84,
+   "secao": "refrao2"
+  },
+  {
+   "t": 197.92,
+   "t_voz": 197.92,
+   "secao": "refrao2"
+  },
+  {
+   "t": 202.176,
+   "t_voz": 202.14,
+   "secao": "refrao2"
+  },
+  {
+   "t": 207.656,
+   "t_voz": 207.58,
+   "secao": "refrao2"
+  },
+  {
+   "t": 213.879,
+   "t_voz": 213.84,
+   "secao": "refrao2"
+  },
+  {
+   "t": 218.78,
+   "t_voz": 218.78,
+   "secao": "refrao2"
+  },
+  {
+   "t": 222.44,
+   "t_voz": 222.44,
+   "secao": "refrao2"
+  },
+  {
+   "t": 269.653,
+   "t_voz": 269.58,
+   "secao": "refrao_final"
+  },
+  {
+   "t": 276.387,
+   "t_voz": 276.38,
+   "secao": "refrao_final"
+  },
+  {
+   "t": 279.34,
+   "t_voz": 279.34,
+   "secao": "refrao_final"
+  },
+  {
+   "t": 286.14,
+   "t_voz": 286.14,
+   "secao": "refrao_final"
+  },
+  {
+   "t": 289.92,
+   "t_voz": 289.92,
+   "secao": "refrao_final"
+  },
+  {
+   "t": 294.64,
+   "t_voz": 294.64,
+   "secao": "refrao_final"
+  },
+  {
+   "t": 298.02,
+   "t_voz": 298.02,
+   "secao": "refrao_final"
+  },
+  {
+   "t": 306.3,
+   "t_voz": 306.3,
+   "secao": "refrao_final"
+  },
+  {
+   "t": 310.172,
+   "t_voz": 310.02,
+   "secao": "refrao_final"
+  },
+  {
+   "t": 314.74,
+   "t_voz": 314.74,
+   "secao": "refrao_final"
+  }
+ ],
+ "belem": [
+  {
+   "t": 114.16,
+   "secao": "refrao1"
+  },
+  {
+   "t": 134.16,
+   "secao": "refrao1"
+  },
+  {
+   "t": 204.02,
+   "secao": "refrao2"
+  },
+  {
+   "t": 224.16,
+   "secao": "refrao2"
+  },
+  {
+   "t": 296.66,
+   "secao": "refrao_final"
+  },
+  {
+   "t": 316.7,
+   "secao": "refrao_final"
+  }
+ ],
+ "titulos": [
+  {
+   "t": 229.3,
+   "palavra": "MARAVILHOSO",
+   "secao": "ponte1",
+   "estimado": false
+  },
+  {
+   "t": 233.6,
+   "palavra": "CONSELHEIRO",
+   "secao": "ponte1",
+   "estimado": true
+  },
+  {
+   "t": 238.0,
+   "palavra": "PRÍNCIPE DA PAZ",
+   "secao": "ponte1",
+   "estimado": true
+  },
+  {
+   "t": 242.1,
+   "palavra": "EMANUEL",
+   "secao": "ponte1",
+   "estimado": true
+  },
+  {
+   "t": 249.3,
+   "palavra": "MARAVILHOSO",
+   "secao": "ponte2",
+   "estimado": false
+  },
+  {
+   "t": 253.6,
+   "palavra": "CONSELHEIRO",
+   "secao": "ponte2",
+   "estimado": false
+  },
+  {
+   "t": 258.0,
+   "palavra": "PRÍNCIPE DA PAZ",
+   "secao": "ponte2",
+   "estimado": false
+  },
+  {
+   "t": 262.1,
+   "palavra": "EMANUEL",
+   "secao": "ponte2",
+   "estimado": true
+  }
+ ],
+ "feliz_natal": {
+  "t": 329.4
+ },
+ "impact_frames": [
+  95.945,
+  262.1
+ ]
+}

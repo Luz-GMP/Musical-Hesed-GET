@@ -1,0 +1,24 @@
+var R="C:/Users/Isaac/Desktop/Projs/GET/HERNES/Musical-Hesed-GET/_isaac/";
+function T(n,fn){try{var r=fn();writeLn("OK  "+n+" -> "+r);}catch(e){writeLn("ERR "+n+": "+e);}}
+var p=app.project;
+var f=p.importFile(new ImportOptions(File(R+"bases/MM05_Q06_gravura.png")));
+var lid=p.importFile(new ImportOptions(File(R+"artcraft_b/a/lid_F1.png")));
+var pre=p.items.addComp("Q06",1670,942,1,20,30);
+var comp=p.items.addComp("Main",1920,1080,1,6,30);
+var L=pre.layers.add(f);
+var L2=pre.layers.add(lid);
+T("parent",function(){L2.parent=L;return "x"});
+T("anchor",function(){L2.anchorPoint.setValue([47,10]);return "x"});
+T("keyframes",function(){L2.scale.setValueAtTime(0,[100,1]);L2.scale.setValueAtTime(0.1,[100,100]);return L2.scale.numKeys});
+T("expr",function(){L.position.expression="value+[Math.sin(time*2*Math.PI/5)*3,0]";return L.position.expression});
+var P=comp.layers.add(pre);
+T("startTime",function(){P.startTime=1;return P.startTime});
+T("effects",function(){var e=P.property("Effects").addProperty("ADBE Gaussian Blur 2");return e.name});
+T("fx linear wipe",function(){var e=P.property("Effects").addProperty("ADBE Linear Wipe");return e.name+" n="+e.numProperties});
+T("fx fractal",function(){var s=comp.layers.addSolid([0.5,0.5,0.5],"grain",1920,1080,1);var e=s.property("Effects").addProperty("ADBE Fractal Noise");s.blendingMode=BlendingMode.OVERLAY;return e.name+" n="+e.numProperties});
+T("fx invert",function(){var a=comp.layers.addSolid([1,1,1],"adj",1920,1080,1);a.adjustmentLayer=true;var e=a.property("Effects").addProperty("ADBE Invert");return e.name});
+T("null",function(){var n=comp.layers.addNull();return n.name});
+T("camera",function(){return typeof comp.layers.addCamera});
+T("trackMatte",function(){return typeof P.trackMatteType});
+T("matte consts",function(){return typeof TrackMatteType+" "+(TrackMatteType&&TrackMatteType.ALPHA)});
+p.save(File(R+"artcraft_b/t2.ecproj"));

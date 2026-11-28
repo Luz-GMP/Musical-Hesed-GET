@@ -1,0 +1,15 @@
+{
+  "versao": "cena-v02 · 27/11/2026 · PROVISÓRIO",
+  "faixa": "_isaac/audio/MM07_nasceu-em-belem_master.wav",
+  "recorte_previa": {"t0": 94.9, "t1": 116.4},
+  "metodo": "faster-whisper (small e large-v3, int8, cpu) sobre o trecho 86-122 s e sobre o canal central extraído (L/R em fase); início de cada palavra conferido por janelas recortadas (a palavra some da transcrição quando a janela começa depois do início) e pelo espectrograma do canal central. Tempos absolutos da faixa, em segundos.",
+  "palavras": [
+    {"id": "NASCEU_1", "palavra": "NASCEU", "t_inicio": 96.50, "t_fim": 98.9, "incerteza_s": 0.10, "nota": "início entre 96,4 e 96,6 pelas janelas; vogal final sustentada até ~98,9"},
+    {"id": "MENINO", "palavra": "MENINO", "t_inicio": 102.90, "t_fim": 103.7, "incerteza_s": 0.15, "nota": "large-v3 102,86-102,90; small 103,12-103,16; janela a partir de 103,15 já não reconhece"},
+    {"id": "NASCEU_2", "palavra": "NASCEU", "t_inicio": 106.55, "t_fim": 108.7, "incerteza_s": 0.10, "nota": "início entre 106,5 e 106,7 pelas janelas; sustentada até ~108,7"},
+    {"id": "SALVADOR", "palavra": "SALVADOR", "t_inicio": 111.10, "t_fim": 111.8, "incerteza_s": 0.15, "nota": "os dois modelos 111,10-111,14; janela a partir de 111,15 ainda reconhece (início pode ser até ~111,2)"},
+    {"id": "BELEM", "palavra": "BELÉM", "t_inicio": 114.05, "t_fim": 115.3, "incerteza_s": 0.20, "nota": "large-v3 114,00, small 114,12-114,20; janelas curtas não reconheceram (INCERTO); vogal sustentada até ~115,3"},
+    {"id": "NASCEU_3", "palavra": "NASCEU", "t_inicio": 116.45, "t_fim": null, "incerteza_s": 0.15, "nota": "fora do recorte: o recorte termina aqui (repetição do refrão)"}
+  ],
+  "aviso": "Só palavras-chave, sem a letra. Conferir a ouvido antes de fechar."
+}

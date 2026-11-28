@@ -1,0 +1,1975 @@
+{
+ "versao": "v02 · 27/11/2026 · PRÉVIA (ENSAIO) · tempos provisórios, conferir a ouvido",
+ "faixa": "_isaac/audio/MM07_nasceu-em-belem_master.wav (áudio extraído de vídeo 640×360; NÃO é o master definitivo, P-02 aberta)",
+ "duracao_s": 336.155,
+ "fps": 30,
+ "bpm_detectado": 95.7,
+ "aviso": "Só palavras-chave, sem a letra. Estilo gravura e lista de palavras NÃO aprovados pela direção. Tempos = início da palavra na voz, tempo absoluto da faixa = tempo no MP4 da prévia (o MP4 começa em 0,000 da faixa).",
+ "secoes": [
+  {
+   "id": "entrada",
+   "nome": "Entrada · último bebê do MM-06 → virar a página → céu",
+   "t0": 0.0,
+   "t1": 3.75
+  },
+  {
+   "id": "introducao",
+   "nome": "Introdução instrumental calma",
+   "t0": 3.75,
+   "t1": 37.17
+  },
+  {
+   "id": "estrofe1",
+   "nome": "Estrofe 1 (banda cheia em 37,17; voz a partir de ~61,0)",
+   "t0": 37.17,
+   "t1": 96.45
+  },
+  {
+   "id": "refrao1",
+   "nome": "Refrão 1 (dobrado: blocos 96,45 e 116,45)",
+   "t0": 96.45,
+   "t1": 136.58
+  },
+  {
+   "id": "respiro",
+   "nome": "\"Oh, oh\" · respiro",
+   "t0": 136.58,
+   "t1": 146.61
+  },
+  {
+   "id": "estrofe2",
+   "nome": "Estrofe 2 (voz ~147,7)",
+   "t0": 146.61,
+   "t1": 186.45
+  },
+  {
+   "id": "refrao2",
+   "nome": "Refrão 2 (dobrado: blocos 186,45 e 206,45)",
+   "t0": 186.45,
+   "t1": 226.58
+  },
+  {
+   "id": "ponte",
+   "nome": "Ponte · títulos de Is 9:6 (1ª vez ~229–245; 2ª vez ~249–266)",
+   "t0": 226.58,
+   "t1": 266.6
+  },
+  {
+   "id": "refrao_final",
+   "nome": "Refrão final · queda da banda (só voz e pouco instrumento)",
+   "t0": 266.6,
+   "t1": 276.6
+  },
+  {
+   "id": "retomada",
+   "nome": "Refrão final · retomada da banda e clímax dourado",
+   "t0": 276.6,
+   "t1": 319.1
+  },
+  {
+   "id": "fechamento",
+   "nome": "Fechamento (\"Jesus nasceu / Feliz Natal\"; a faixa se esvai a partir de ~322)",
+   "t0": 319.1,
+   "t1": 333.2
+  },
+  {
+   "id": "saida",
+   "nome": "Saída · virar a página para a cozinha MM03-Q01 (Cena 4)",
+   "t0": 333.2,
+   "t1": 336.155
+  }
+ ],
+ "palavras": [
+  {
+   "id": "E1_ESPERANCA",
+   "palavra": "ESPERANÇA",
+   "t_inicio": 87.95,
+   "margem_s": 0.15,
+   "incerto": false,
+   "fonte": "modelos+janelas",
+   "nota": "estrofe 1 · palavra de estrofe PROPOSTA (aprovar ou cortar)",
+   "tipo": "estrofe (proposta)"
+  },
+  {
+   "id": "R1B1_NASCEU",
+   "palavra": "NASCEU",
+   "t_inicio": 96.5,
+   "margem_s": 0.1,
+   "incerto": false,
+   "fonte": "v02",
+   "nota": "",
+   "tipo": "refrão"
+  },
+  {
+   "id": "R1B1_MENINO",
+   "palavra": "MENINO",
+   "t_inicio": 102.9,
+   "margem_s": 0.15,
+   "incerto": false,
+   "fonte": "v02",
+   "nota": "",
+   "tipo": "refrão"
+  },
+  {
+   "id": "R1B1_NASCEU2",
+   "palavra": "NASCEU",
+   "t_inicio": 106.55,
+   "margem_s": 0.1,
+   "incerto": false,
+   "fonte": "v02",
+   "nota": "",
+   "tipo": "refrão"
+  },
+  {
+   "id": "R1B1_SALVADOR",
+   "palavra": "SALVADOR",
+   "t_inicio": 111.1,
+   "margem_s": 0.15,
+   "incerto": false,
+   "fonte": "v02",
+   "nota": "",
+   "tipo": "refrão"
+  },
+  {
+   "id": "R1B1_BELEM",
+   "palavra": "BELÉM",
+   "t_inicio": 114.05,
+   "margem_s": 0.2,
+   "incerto": true,
+   "fonte": "v02",
+   "nota": "já era o mais incerto na v02",
+   "tipo": "refrão"
+  },
+  {
+   "id": "R1B2_NASCEU",
+   "palavra": "NASCEU",
+   "t_inicio": 116.5,
+   "margem_s": 0.15,
+   "incerto": false,
+   "fonte": "grade+espectrograma",
+   "nota": "modelos marcam só o início do trecho; método validado: janelas large-v3 confirmam 96,50 e 106,55 (v02) e o tempo forte cai no mesmo ponto",
+   "tipo": "refrão"
+  },
+  {
+   "id": "R1B2_MENINO",
+   "palavra": "MENINO",
+   "t_inicio": 122.95,
+   "margem_s": 0.15,
+   "incerto": false,
+   "fonte": "modelos+janelas",
+   "nota": "large-v3 122,86/122,90; small 123,18; janela ≤123,1",
+   "tipo": "refrão"
+  },
+  {
+   "id": "R1B2_NASCEU2",
+   "palavra": "NASCEU",
+   "t_inicio": 126.5,
+   "margem_s": 0.15,
+   "incerto": false,
+   "fonte": "grade+espectrograma",
+   "nota": "",
+   "tipo": "refrão"
+  },
+  {
+   "id": "R1B2_SALVADOR",
+   "palavra": "SALVADOR",
+   "t_inicio": 131.0,
+   "margem_s": 0.15,
+   "incerto": false,
+   "fonte": "modelos+janelas",
+   "nota": "large-v3 130,96/131,00; janela ≤131,1",
+   "tipo": "refrão"
+  },
+  {
+   "id": "R1B2_BELEM",
+   "palavra": "BELÉM",
+   "t_inicio": 134.0,
+   "margem_s": 0.2,
+   "incerto": true,
+   "fonte": "modelos",
+   "nota": "large-v3 133,98; small 134,15; janelas não reconheceram",
+   "tipo": "refrão"
+  },
+  {
+   "id": "E2_MANJEDOURA",
+   "palavra": "MANJEDOURA",
+   "t_inicio": 166.75,
+   "margem_s": 0.3,
+   "incerto": true,
+   "fonte": "modelos",
+   "nota": "estrofe 2 · PROPOSTA · modelos ouviram mal a palavra; trecho começa 166,42 com uma palavra curta antes",
+   "tipo": "estrofe (proposta)"
+  },
+  {
+   "id": "E2_MESSIAS",
+   "palavra": "MESSIAS",
+   "t_inicio": 184.05,
+   "margem_s": 0.2,
+   "incerto": false,
+   "fonte": "modelos",
+   "nota": "estrofe 2 · PROPOSTA · large-v3 184,06 (central e mono)",
+   "tipo": "estrofe (proposta)"
+  },
+  {
+   "id": "R2B1_NASCEU",
+   "palavra": "NASCEU",
+   "t_inicio": 186.52,
+   "margem_s": 0.15,
+   "incerto": false,
+   "fonte": "grade+espectrograma",
+   "nota": "",
+   "tipo": "refrão"
+  },
+  {
+   "id": "R2B1_MENINO",
+   "palavra": "MENINO",
+   "t_inicio": 192.95,
+   "margem_s": 0.15,
+   "incerto": false,
+   "fonte": "modelos+janelas",
+   "nota": "large-v3 192,86/192,98; janela ≤193,1",
+   "tipo": "refrão"
+  },
+  {
+   "id": "R2B1_NASCEU2",
+   "palavra": "NASCEU",
+   "t_inicio": 196.52,
+   "margem_s": 0.12,
+   "incerto": false,
+   "fonte": "grade+modelos",
+   "nota": "large-v3 196,58/196,62",
+   "tipo": "refrão"
+  },
+  {
+   "id": "R2B1_SALVADOR",
+   "palavra": "SALVADOR",
+   "t_inicio": 201.15,
+   "margem_s": 0.15,
+   "incerto": false,
+   "fonte": "modelos",
+   "nota": "large-v3 201,16/201,18",
+   "tipo": "refrão"
+  },
+  {
+   "id": "R2B1_BELEM",
+   "palavra": "BELÉM",
+   "t_inicio": 203.9,
+   "margem_s": 0.2,
+   "incerto": true,
+   "fonte": "modelos",
+   "nota": "large-v3 203,86/203,88; small 204,0",
+   "tipo": "refrão"
+  },
+  {
+   "id": "R2B2_NASCEU",
+   "palavra": "NASCEU",
+   "t_inicio": 206.52,
+   "margem_s": 0.15,
+   "incerto": false,
+   "fonte": "grade+modelos",
+   "nota": "large-v3 (mono) 206,62",
+   "tipo": "refrão"
+  },
+  {
+   "id": "R2B2_MENINO",
+   "palavra": "MENINO",
+   "t_inicio": 212.92,
+   "margem_s": 0.15,
+   "incerto": false,
+   "fonte": "modelos",
+   "nota": "large-v3 212,90/212,92",
+   "tipo": "refrão"
+  },
+  {
+   "id": "R2B2_NASCEU2",
+   "palavra": "NASCEU",
+   "t_inicio": 216.5,
+   "margem_s": 0.15,
+   "incerto": false,
+   "fonte": "grade+espectrograma",
+   "nota": "",
+   "tipo": "refrão"
+  },
+  {
+   "id": "R2B2_SALVADOR",
+   "palavra": "SALVADOR",
+   "t_inicio": 221.1,
+   "margem_s": 0.15,
+   "incerto": false,
+   "fonte": "modelos+janelas",
+   "nota": "large-v3 221,0/221,2; janela ≤221,3",
+   "tipo": "refrão"
+  },
+  {
+   "id": "R2B2_BELEM",
+   "palavra": "BELÉM",
+   "t_inicio": 224.0,
+   "margem_s": 0.2,
+   "incerto": true,
+   "fonte": "modelos",
+   "nota": "large-v3 224,00/224,02",
+   "tipo": "refrão"
+  },
+  {
+   "id": "P1_MARAVILHOSO",
+   "palavra": "MARAVILHOSO",
+   "t_inicio": 229.2,
+   "margem_s": 0.3,
+   "incerto": true,
+   "fonte": "modelos",
+   "nota": "1ª vez · large-v3 central 229,28, mono 228,28; small 229,28",
+   "tipo": "ponte"
+  },
+  {
+   "id": "P1_CONSELHEIRO",
+   "palavra": "CONSELHEIRO",
+   "t_inicio": 230.7,
+   "margem_s": 0.15,
+   "incerto": false,
+   "fonte": "modelos",
+   "nota": "1ª vez · repetido em ~233,7 (a palavra fica na tela)",
+   "tipo": "ponte"
+  },
+  {
+   "id": "P1_PRINCIPE",
+   "palavra": "PRÍNCIPE DA PAZ",
+   "t_inicio": 235.1,
+   "margem_s": 0.2,
+   "incerto": false,
+   "fonte": "modelos",
+   "nota": "1ª vez · repetido em ~237,7 (fica na tela)",
+   "tipo": "ponte"
+  },
+  {
+   "id": "P1_EMANUEL",
+   "palavra": "EMANUEL",
+   "t_inicio": 241.7,
+   "margem_s": 0.3,
+   "incerto": true,
+   "fonte": "modelos",
+   "nota": "1ª vez · large-v3 241,56; small 242,4; repetido ~242,3",
+   "tipo": "ponte"
+  },
+  {
+   "id": "P2_MARAVILHOSO",
+   "palavra": "MARAVILHOSO",
+   "t_inicio": 248.9,
+   "margem_s": 0.2,
+   "incerto": false,
+   "fonte": "modelos",
+   "nota": "2ª vez",
+   "tipo": "ponte"
+  },
+  {
+   "id": "P2_CONSELHEIRO",
+   "palavra": "CONSELHEIRO",
+   "t_inicio": 253.45,
+   "margem_s": 0.15,
+   "incerto": false,
+   "fonte": "modelos",
+   "nota": "2ª vez",
+   "tipo": "ponte"
+  },
+  {
+   "id": "P2_PRINCIPE",
+   "palavra": "PRÍNCIPE DA PAZ",
+   "t_inicio": 257.9,
+   "margem_s": 0.15,
+   "incerto": false,
+   "fonte": "modelos",
+   "nota": "2ª vez",
+   "tipo": "ponte"
+  },
+  {
+   "id": "P2_EMANUEL",
+   "palavra": "EMANUEL",
+   "t_inicio": 262.4,
+   "margem_s": 0.3,
+   "incerto": true,
+   "fonte": "modelos",
+   "nota": "2ª vez · large-v3 262,36",
+   "tipo": "ponte"
+  },
+  {
+   "id": "RF1_NASCEU",
+   "palavra": "NASCEU",
+   "t_inicio": 269.05,
+   "margem_s": 0.3,
+   "incerto": true,
+   "fonte": "espectrograma+modelos",
+   "nota": "queda da banda; small 269,34; janelas large-v3 não reconheceram",
+   "tipo": "refrão"
+  },
+  {
+   "id": "RF1_MENINO",
+   "palavra": "MENINO",
+   "t_inicio": 275.5,
+   "margem_s": 0.15,
+   "incerto": false,
+   "fonte": "modelos",
+   "nota": "",
+   "tipo": "refrão"
+  },
+  {
+   "id": "RF2_NASCEU",
+   "palavra": "NASCEU",
+   "t_inicio": 279.05,
+   "margem_s": 0.15,
+   "incerto": false,
+   "fonte": "grade+janelas",
+   "nota": "o 'Nasceu' extra do refrão final; janelas large-v3: reconhece até 279,06, some a partir de 279,21",
+   "tipo": "refrão"
+  },
+  {
+   "id": "RF2_MENINO",
+   "palavra": "MENINO",
+   "t_inicio": 285.45,
+   "margem_s": 0.15,
+   "incerto": false,
+   "fonte": "modelos",
+   "nota": "",
+   "tipo": "refrão"
+  },
+  {
+   "id": "RF3_NASCEU",
+   "palavra": "NASCEU",
+   "t_inicio": 289.0,
+   "margem_s": 0.25,
+   "incerto": true,
+   "fonte": "grade+janelas",
+   "nota": "janelas large-v3 ainda reconhecem com início em 288,9; grade 289,07; modelos 288,46-289,1",
+   "tipo": "refrão"
+  },
+  {
+   "id": "RF3_SALVADOR",
+   "palavra": "SALVADOR",
+   "t_inicio": 293.6,
+   "margem_s": 0.15,
+   "incerto": false,
+   "fonte": "modelos",
+   "nota": "",
+   "tipo": "refrão"
+  },
+  {
+   "id": "RF3_BELEM",
+   "palavra": "BELÉM",
+   "t_inicio": 296.5,
+   "margem_s": 0.2,
+   "incerto": true,
+   "fonte": "modelos",
+   "nota": "",
+   "tipo": "refrão"
+  },
+  {
+   "id": "RF4_NASCEU",
+   "palavra": "NASCEU",
+   "t_inicio": 298.6,
+   "margem_s": 0.4,
+   "incerto": true,
+   "fonte": "modelos+espectrograma",
+   "nota": "MUITO INCERTO: modelos 297,6-298,0, grade 299,07, janelas não reconheceram",
+   "tipo": "refrão"
+  },
+  {
+   "id": "RF4_MENINO",
+   "palavra": "MENINO",
+   "t_inicio": 305.35,
+   "margem_s": 0.15,
+   "incerto": false,
+   "fonte": "modelos",
+   "nota": "",
+   "tipo": "refrão"
+  },
+  {
+   "id": "RF5_NASCEU",
+   "palavra": "NASCEU",
+   "t_inicio": 308.3,
+   "margem_s": 0.4,
+   "incerto": true,
+   "fonte": "modelos+espectrograma",
+   "nota": "MUITO INCERTO: large-v3 308,14, small 310,1, grade 309,07, janelas não reconheceram",
+   "tipo": "refrão"
+  },
+  {
+   "id": "RF5_SALVADOR",
+   "palavra": "SALVADOR",
+   "t_inicio": 313.7,
+   "margem_s": 0.15,
+   "incerto": false,
+   "fonte": "modelos",
+   "nota": "",
+   "tipo": "refrão"
+  },
+  {
+   "id": "RF5_BELEM",
+   "palavra": "BELÉM",
+   "t_inicio": 316.47,
+   "margem_s": 0.2,
+   "incerto": true,
+   "fonte": "modelos",
+   "nota": "",
+   "tipo": "refrão"
+  },
+  {
+   "id": "F_JESUS",
+   "palavra": "JESUS",
+   "t_inicio": 326.6,
+   "margem_s": 0.35,
+   "incerto": true,
+   "fonte": "modelos",
+   "nota": "large-v3 326,50 (início do trecho); small 327,4",
+   "tipo": "fechamento"
+  },
+  {
+   "id": "F_FELIZNATAL",
+   "palavra": "FELIZ NATAL",
+   "t_inicio": 328.9,
+   "margem_s": 0.2,
+   "incerto": false,
+   "fonte": "modelos",
+   "nota": "large-v3 328,84/328,78; NATAL ~330,0",
+   "tipo": "fechamento"
+  }
+ ],
+ "cantadas_fora_da_tela": [
+  {
+   "id": "E1_SALVADOR_fim",
+   "palavra": "SALVADOR",
+   "t_aprox": 93.76,
+   "motivo": "fim da estrofe 1, antes do 1º refrão (como na v02)"
+  },
+  {
+   "id": "E2_ESPERANCA",
+   "palavra": "ESPERANÇA",
+   "t_aprox": 177.1,
+   "motivo": "estrofe 2 · candidata não usada (repetiria a da estrofe 1)"
+  },
+  {
+   "id": "E2_JESUS",
+   "palavra": "JESUS",
+   "t_aprox": 181.97,
+   "motivo": "estrofe 2 · candidata não usada (JESUS fica para o fechamento)"
+  },
+  {
+   "id": "P1_CONSELHEIRO_rep",
+   "palavra": "CONSELHEIRO",
+   "t_aprox": 233.7,
+   "motivo": "repetição na 1ª vez da ponte (a palavra já está na tela)"
+  },
+  {
+   "id": "P1_PRINCIPE_rep",
+   "palavra": "PRÍNCIPE DA PAZ",
+   "t_aprox": 237.68,
+   "motivo": "repetição na 1ª vez da ponte (a palavra já está na tela)"
+  },
+  {
+   "id": "P1_EMANUEL_rep",
+   "palavra": "EMANUEL",
+   "t_aprox": 242.3,
+   "motivo": "repetição (a palavra já está na tela)"
+  }
+ ],
+ "impact_frame": null,
+ "cenas": [
+  {
+   "id": "BEBE",
+   "placa": "bebê MM-06 (realista)",
+   "t0": 0,
+   "t1": 2.75,
+   "secao": "entrada",
+   "angulo": "",
+   "movimento": "zoom lento",
+   "entrada": "início",
+   "saida": "virar a página",
+   "palavras": []
+  },
+  {
+   "id": "I1_P06",
+   "placa": "P06 roda dourada (céu com círculos)",
+   "t0": 2.75,
+   "t1": 13.2,
+   "secao": "entrada",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço (push-in), dolly para a frente, giro",
+   "entrada": "virar a página",
+   "saida": "tinta dourada subindo",
+   "palavras": []
+  },
+  {
+   "id": "I2_P02",
+   "placa": "P02 oliveira/galhos (contra-plongée)",
+   "t0": 13.2,
+   "t1": 25.2,
+   "secao": "introducao",
+   "angulo": "âncora num ponto da paisagem",
+   "movimento": "inclina para baixo (tilt)",
+   "entrada": "tinta dourada subindo",
+   "saida": "tinta dourada descendo",
+   "palavras": []
+  },
+  {
+   "id": "I3_P01",
+   "placa": "P01 estrela de perto",
+   "t0": 25.2,
+   "t1": 37.17,
+   "secao": "introducao",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço rápido, dolly para a frente",
+   "entrada": "tinta dourada descendo",
+   "saida": "zoom pela estrela (match de posição)",
+   "palavras": []
+  },
+  {
+   "id": "E1a_P03",
+   "placa": "P03 estrada para Belém",
+   "t0": 37.17,
+   "t1": 41.8,
+   "secao": "estrofe1",
+   "angulo": "âncora na estrela",
+   "movimento": "recuo (pull-out), dolly para a frente",
+   "entrada": "zoom pela estrela (match de posição)",
+   "saida": "fusão invisível (mesma placa, mesma câmera)",
+   "palavras": []
+  },
+  {
+   "id": "E1b_P03",
+   "placa": "P03 estrada para Belém",
+   "t0": 41.8,
+   "t1": 46.42,
+   "secao": "estrofe1",
+   "angulo": "âncora num ponto da paisagem",
+   "movimento": "recuo (pull-out), inclina para baixo (tilt), dolly para a frente",
+   "entrada": "fusão invisível (mesma placa, mesma câmera)",
+   "saida": "chicote horizontal",
+   "palavras": []
+  },
+  {
+   "id": "E2_P07",
+   "placa": "P07 olival",
+   "t0": 46.42,
+   "t1": 56.45,
+   "secao": "estrofe1",
+   "angulo": "âncora na estrela",
+   "movimento": "panorâmica, dolly lateral (paralaxe)",
+   "entrada": "chicote horizontal",
+   "saida": "tinta dourada subindo",
+   "palavras": []
+  },
+  {
+   "id": "E3_P05",
+   "placa": "P05 vista alta das colinas",
+   "t0": 56.45,
+   "t1": 66.48,
+   "secao": "estrofe1",
+   "angulo": "âncora num ponto da paisagem",
+   "movimento": "avanço (push-in), dolly para a frente",
+   "entrada": "tinta dourada subindo",
+   "saida": "tinta dourada descendo",
+   "palavras": []
+  },
+  {
+   "id": "E4_P04",
+   "placa": "P04 Belém de perto (ruas, muros)",
+   "t0": 66.48,
+   "t1": 76.51,
+   "secao": "estrofe1",
+   "angulo": "âncora num ponto da paisagem",
+   "movimento": "inclina para cima (tilt), grua",
+   "entrada": "tinta dourada descendo",
+   "saida": "chicote vertical (sobe)",
+   "palavras": []
+  },
+  {
+   "id": "E5_P06",
+   "placa": "P06 roda dourada (céu com círculos)",
+   "t0": 76.51,
+   "t1": 86.54,
+   "secao": "estrofe1",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço (push-in), inclina para cima (tilt), giro",
+   "entrada": "chicote vertical (sobe)",
+   "saida": "tinta dourada subindo",
+   "palavras": []
+  },
+  {
+   "id": "E6_P08",
+   "placa": "P08 horizonte dourado com Belém",
+   "t0": 86.54,
+   "t1": 91.56,
+   "secao": "estrofe1",
+   "angulo": "âncora num ponto da paisagem",
+   "movimento": "dolly para a frente",
+   "entrada": "tinta dourada subindo",
+   "saida": "tinta dourada subindo",
+   "palavras": [
+    {
+     "id": "E1_ESPERANCA",
+     "palavra": "ESPERANÇA",
+     "t_voz": 87.95,
+     "t_saida": 90.55
+    }
+   ]
+  },
+  {
+   "id": "R1_P03",
+   "placa": "P03 estrada para Belém",
+   "t0": 91.56,
+   "t1": 96.5,
+   "secao": "estrofe1",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço rápido, inclina para cima (tilt), panorâmica, dolly para a frente",
+   "entrada": "tinta dourada subindo",
+   "saida": "zoom pela estrela (match de posição)",
+   "palavras": []
+  },
+  {
+   "id": "R1_P01",
+   "placa": "P01 estrela de perto",
+   "t0": 96.5,
+   "t1": 99.5,
+   "secao": "refrao1",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço (push-in), inclina para baixo (tilt), dolly para a frente",
+   "entrada": "zoom pela estrela (match de posição)",
+   "saida": "tinta dourada subindo",
+   "palavras": [
+    {
+     "id": "R1B1_NASCEU",
+     "palavra": "NASCEU",
+     "t_voz": 96.5,
+     "t_saida": 99.1
+    }
+   ]
+  },
+  {
+   "id": "R1_P02",
+   "placa": "P02 oliveira/galhos (contra-plongée)",
+   "t0": 99.5,
+   "t1": 102.55,
+   "secao": "refrao1",
+   "angulo": "âncora num ponto da paisagem",
+   "movimento": "inclina para baixo (tilt), panorâmica, grua, dolly para a frente",
+   "entrada": "tinta dourada subindo",
+   "saida": "chicote horizontal",
+   "palavras": []
+  },
+  {
+   "id": "R1_P04",
+   "placa": "P04 Belém de perto (ruas, muros)",
+   "t0": 102.55,
+   "t1": 106.55,
+   "secao": "refrao1",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço (push-in), inclina para cima (tilt), panorâmica, grua, giro",
+   "entrada": "chicote horizontal",
+   "saida": "zoom pela estrela com giro",
+   "palavras": [
+    {
+     "id": "R1B1_MENINO",
+     "palavra": "MENINO",
+     "t_voz": 102.9,
+     "t_saida": 105.3
+    }
+   ]
+  },
+  {
+   "id": "R1_P06",
+   "placa": "P06 roda dourada (céu com círculos)",
+   "t0": 106.55,
+   "t1": 110.6,
+   "secao": "refrao1",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço (push-in), inclina para baixo (tilt), giro",
+   "entrada": "zoom pela estrela com giro",
+   "saida": "chicote vertical (desce)",
+   "palavras": [
+    {
+     "id": "R1B1_NASCEU2",
+     "palavra": "NASCEU",
+     "t_voz": 106.55,
+     "t_saida": 109.15
+    }
+   ]
+  },
+  {
+   "id": "R1_P05",
+   "placa": "P05 vista alta das colinas",
+   "t0": 110.6,
+   "t1": 116.5,
+   "secao": "refrao1",
+   "angulo": "âncora num ponto da paisagem",
+   "movimento": "avanço (push-in), inclina para baixo (tilt), panorâmica, dolly lateral (paralaxe)",
+   "entrada": "chicote vertical (desce)",
+   "saida": "tinta dourada subindo",
+   "palavras": [
+    {
+     "id": "R1B1_SALVADOR",
+     "palavra": "SALVADOR",
+     "t_voz": 111.1,
+     "t_saida": 113.7
+    },
+    {
+     "id": "R1B1_BELEM",
+     "palavra": "BELÉM",
+     "t_voz": 114.05,
+     "t_saida": 116.2
+    }
+   ]
+  },
+  {
+   "id": "R1b_P01",
+   "placa": "P01 estrela de perto",
+   "t0": 116.5,
+   "t1": 119.575,
+   "secao": "refrao1",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço (push-in), giro",
+   "entrada": "tinta dourada subindo",
+   "saida": "tinta dourada descendo",
+   "palavras": [
+    {
+     "id": "R1B2_NASCEU",
+     "palavra": "NASCEU",
+     "t_voz": 116.5,
+     "t_saida": 119.1
+    }
+   ]
+  },
+  {
+   "id": "R1b_P07",
+   "placa": "P07 olival",
+   "t0": 119.575,
+   "t1": 122.65,
+   "secao": "refrao1",
+   "angulo": "âncora num ponto da paisagem",
+   "movimento": "panorâmica, dolly lateral (paralaxe)",
+   "entrada": "tinta dourada descendo",
+   "saida": "chicote horizontal",
+   "palavras": []
+  },
+  {
+   "id": "R1b_P03",
+   "placa": "P03 estrada para Belém",
+   "t0": 122.65,
+   "t1": 126.5,
+   "secao": "refrao1",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço rápido, panorâmica, dolly para a frente, giro",
+   "entrada": "chicote horizontal",
+   "saida": "zoom pela estrela com giro",
+   "palavras": [
+    {
+     "id": "R1B2_MENINO",
+     "palavra": "MENINO",
+     "t_voz": 122.95,
+     "t_saida": 125.35
+    }
+   ]
+  },
+  {
+   "id": "R1b_P06",
+   "placa": "P06 roda dourada (céu com círculos)",
+   "t0": 126.5,
+   "t1": 130.6,
+   "secao": "refrao1",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço (push-in), inclina para baixo (tilt), giro",
+   "entrada": "zoom pela estrela com giro",
+   "saida": "chicote vertical (desce)",
+   "palavras": [
+    {
+     "id": "R1B2_NASCEU2",
+     "palavra": "NASCEU",
+     "t_voz": 126.5,
+     "t_saida": 129.1
+    }
+   ]
+  },
+  {
+   "id": "R1b_P04",
+   "placa": "P04 Belém de perto (ruas, muros)",
+   "t0": 130.6,
+   "t1": 139.08,
+   "secao": "refrao1",
+   "angulo": "âncora num ponto da paisagem",
+   "movimento": "avanço (push-in), inclina para baixo (tilt), grua",
+   "entrada": "chicote vertical (desce)",
+   "saida": "tinta dourada subindo",
+   "palavras": [
+    {
+     "id": "R1B2_SALVADOR",
+     "palavra": "SALVADOR",
+     "t_voz": 131.0,
+     "t_saida": 133.6
+    },
+    {
+     "id": "R1B2_BELEM",
+     "palavra": "BELÉM",
+     "t_voz": 134.0,
+     "t_saida": 136.3
+    }
+   ]
+  },
+  {
+   "id": "O_P02",
+   "placa": "P02 oliveira/galhos (contra-plongée)",
+   "t0": 139.08,
+   "t1": 146.61,
+   "secao": "respiro",
+   "angulo": "âncora num ponto da paisagem",
+   "movimento": "inclina para cima (tilt)",
+   "entrada": "tinta dourada subindo",
+   "saida": "tinta dourada descendo",
+   "palavras": []
+  },
+  {
+   "id": "S1_P03",
+   "placa": "P03 estrada para Belém",
+   "t0": 146.61,
+   "t1": 156.64,
+   "secao": "estrofe2",
+   "angulo": "âncora num ponto da paisagem",
+   "movimento": "dolly lateral (paralaxe), grua",
+   "entrada": "tinta dourada descendo",
+   "saida": "tinta dourada subindo",
+   "palavras": []
+  },
+  {
+   "id": "S2_P07",
+   "placa": "P07 olival",
+   "t0": 156.64,
+   "t1": 166.25,
+   "secao": "estrofe2",
+   "angulo": "âncora num ponto da paisagem",
+   "movimento": "dolly lateral (paralaxe)",
+   "entrada": "tinta dourada subindo",
+   "saida": "tinta dourada descendo",
+   "palavras": []
+  },
+  {
+   "id": "S3_P04",
+   "placa": "P04 Belém de perto (ruas, muros)",
+   "t0": 166.25,
+   "t1": 176.75,
+   "secao": "estrofe2",
+   "angulo": "âncora num ponto da paisagem",
+   "movimento": "avanço (push-in), inclina para baixo (tilt), dolly para a frente",
+   "entrada": "tinta dourada descendo",
+   "saida": "tinta dourada subindo",
+   "palavras": [
+    {
+     "id": "E2_MANJEDOURA",
+     "palavra": "MANJEDOURA",
+     "t_voz": 166.75,
+     "t_saida": 169.55
+    }
+   ]
+  },
+  {
+   "id": "S4_P08",
+   "placa": "P08 horizonte dourado com Belém",
+   "t0": 176.75,
+   "t1": 181.6,
+   "secao": "estrofe2",
+   "angulo": "âncora num ponto da paisagem",
+   "movimento": "deriva lenta",
+   "entrada": "tinta dourada subindo",
+   "saida": "tinta dourada descendo",
+   "palavras": []
+  },
+  {
+   "id": "S5_P01",
+   "placa": "P01 estrela de perto",
+   "t0": 181.6,
+   "t1": 186.52,
+   "secao": "estrofe2",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço rápido",
+   "entrada": "tinta dourada descendo",
+   "saida": "zoom pela estrela (match de posição)",
+   "palavras": [
+    {
+     "id": "E2_MESSIAS",
+     "palavra": "MESSIAS",
+     "t_voz": 184.05,
+     "t_saida": 186.22
+    }
+   ]
+  },
+  {
+   "id": "Q1_P05",
+   "placa": "P05 vista alta das colinas",
+   "t0": 186.52,
+   "t1": 192.6,
+   "secao": "refrao2",
+   "angulo": "âncora na estrela",
+   "movimento": "recuo (pull-out), inclina para baixo (tilt), panorâmica, dolly para a frente",
+   "entrada": "zoom pela estrela (match de posição)",
+   "saida": "chicote horizontal",
+   "palavras": [
+    {
+     "id": "R2B1_NASCEU",
+     "palavra": "NASCEU",
+     "t_voz": 186.52,
+     "t_saida": 189.12
+    }
+   ]
+  },
+  {
+   "id": "Q2a_P02",
+   "placa": "P02 oliveira/galhos (contra-plongée)",
+   "t0": 192.6,
+   "t1": 194.62,
+   "secao": "refrao2",
+   "angulo": "âncora num ponto da paisagem",
+   "movimento": "panorâmica",
+   "entrada": "chicote horizontal",
+   "saida": "fusão invisível (mesma placa, mesma câmera)",
+   "palavras": [
+    {
+     "id": "R2B1_MENINO",
+     "palavra": "MENINO",
+     "t_voz": 192.95,
+     "t_saida": 195.35
+    }
+   ]
+  },
+  {
+   "id": "Q2b_P02",
+   "placa": "P02 oliveira/galhos (contra-plongée)",
+   "t0": 194.62,
+   "t1": 196.52,
+   "secao": "refrao2",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço (push-in), inclina para cima (tilt), panorâmica",
+   "entrada": "fusão invisível (mesma placa, mesma câmera)",
+   "saida": "zoom pela estrela com giro",
+   "palavras": []
+  },
+  {
+   "id": "Q3_P06",
+   "placa": "P06 roda dourada (céu com círculos)",
+   "t0": 196.52,
+   "t1": 200.75,
+   "secao": "refrao2",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço (push-in), inclina para baixo (tilt), giro",
+   "entrada": "zoom pela estrela com giro",
+   "saida": "chicote vertical (desce)",
+   "palavras": [
+    {
+     "id": "R2B1_NASCEU2",
+     "palavra": "NASCEU",
+     "t_voz": 196.52,
+     "t_saida": 199.12
+    }
+   ]
+  },
+  {
+   "id": "Q4_P03",
+   "placa": "P03 estrada para Belém",
+   "t0": 200.75,
+   "t1": 205.42,
+   "secao": "refrao2",
+   "angulo": "âncora num ponto da paisagem",
+   "movimento": "inclina para baixo (tilt), dolly para a frente",
+   "entrada": "chicote vertical (desce)",
+   "saida": "fusão invisível (mesma placa, mesma câmera)",
+   "palavras": [
+    {
+     "id": "R2B1_SALVADOR",
+     "palavra": "SALVADOR",
+     "t_voz": 201.15,
+     "t_saida": 203.6
+    },
+    {
+     "id": "R2B1_BELEM",
+     "palavra": "BELÉM",
+     "t_voz": 203.9,
+     "t_saida": 206.2
+    }
+   ]
+  },
+  {
+   "id": "Q4b_P03",
+   "placa": "P03 estrada para Belém",
+   "t0": 205.42,
+   "t1": 206.52,
+   "secao": "refrao2",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço (push-in), inclina para cima (tilt)",
+   "entrada": "fusão invisível (mesma placa, mesma câmera)",
+   "saida": "zoom pela estrela (match de posição)",
+   "palavras": []
+  },
+  {
+   "id": "Q5_P08",
+   "placa": "P08 horizonte dourado com Belém",
+   "t0": 206.52,
+   "t1": 212.57,
+   "secao": "refrao2",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço (push-in), panorâmica",
+   "entrada": "zoom pela estrela (match de posição)",
+   "saida": "chicote horizontal",
+   "palavras": [
+    {
+     "id": "R2B2_NASCEU",
+     "palavra": "NASCEU",
+     "t_voz": 206.52,
+     "t_saida": 209.12
+    }
+   ]
+  },
+  {
+   "id": "Q6_P04",
+   "placa": "P04 Belém de perto (ruas, muros)",
+   "t0": 212.57,
+   "t1": 214.6,
+   "secao": "refrao2",
+   "angulo": "âncora num ponto da paisagem",
+   "movimento": "panorâmica, grua",
+   "entrada": "chicote horizontal",
+   "saida": "fusão invisível (mesma placa, mesma câmera)",
+   "palavras": [
+    {
+     "id": "R2B2_MENINO",
+     "palavra": "MENINO",
+     "t_voz": 212.92,
+     "t_saida": 215.32
+    }
+   ]
+  },
+  {
+   "id": "Q6b_P04",
+   "placa": "P04 Belém de perto (ruas, muros)",
+   "t0": 214.6,
+   "t1": 216.5,
+   "secao": "refrao2",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço (push-in), inclina para cima (tilt), panorâmica, giro",
+   "entrada": "fusão invisível (mesma placa, mesma câmera)",
+   "saida": "zoom pela estrela com giro",
+   "palavras": []
+  },
+  {
+   "id": "Q7_P01",
+   "placa": "P01 estrela de perto",
+   "t0": 216.5,
+   "t1": 220.7,
+   "secao": "refrao2",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço (push-in), inclina para baixo (tilt), giro",
+   "entrada": "zoom pela estrela com giro",
+   "saida": "chicote vertical (desce)",
+   "palavras": [
+    {
+     "id": "R2B2_NASCEU2",
+     "palavra": "NASCEU",
+     "t_voz": 216.5,
+     "t_saida": 219.1
+    }
+   ]
+  },
+  {
+   "id": "Q8_P05",
+   "placa": "P05 vista alta das colinas",
+   "t0": 220.7,
+   "t1": 226.58,
+   "secao": "refrao2",
+   "angulo": "âncora num ponto da paisagem",
+   "movimento": "avanço (push-in), inclina para baixo (tilt), panorâmica, dolly lateral (paralaxe)",
+   "entrada": "chicote vertical (desce)",
+   "saida": "tinta dourada subindo",
+   "palavras": [
+    {
+     "id": "R2B2_SALVADOR",
+     "palavra": "SALVADOR",
+     "t_voz": 221.1,
+     "t_saida": 223.7
+    },
+    {
+     "id": "R2B2_BELEM",
+     "palavra": "BELÉM",
+     "t_voz": 224.0,
+     "t_saida": 226.3
+    }
+   ]
+  },
+  {
+   "id": "PO1_P02",
+   "placa": "P02 oliveira/galhos (contra-plongée)",
+   "t0": 226.58,
+   "t1": 235.1,
+   "secao": "ponte",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço rápido",
+   "entrada": "tinta dourada subindo",
+   "saida": "zoom pela estrela (match de posição)",
+   "palavras": [
+    {
+     "id": "P1_MARAVILHOSO",
+     "palavra": "MARAVILHOSO",
+     "t_voz": 229.2,
+     "t_saida": 230.4
+    },
+    {
+     "id": "P1_CONSELHEIRO",
+     "palavra": "CONSELHEIRO",
+     "t_voz": 230.7,
+     "t_saida": 234.8
+    }
+   ]
+  },
+  {
+   "id": "PO2_P06",
+   "placa": "P06 roda dourada (céu com círculos)",
+   "t0": 235.1,
+   "t1": 241.7,
+   "secao": "ponte",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço rápido",
+   "entrada": "zoom pela estrela (match de posição)",
+   "saida": "zoom pela estrela (match de posição)",
+   "palavras": [
+    {
+     "id": "P1_PRINCIPE",
+     "palavra": "PRÍNCIPE DA PAZ",
+     "t_voz": 235.1,
+     "t_saida": 240.6
+    }
+   ]
+  },
+  {
+   "id": "PO3_P01",
+   "placa": "P01 estrela de perto",
+   "t0": 241.7,
+   "t1": 248.9,
+   "secao": "ponte",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço rápido",
+   "entrada": "zoom pela estrela (match de posição)",
+   "saida": "zoom pela estrela (match de posição)",
+   "palavras": [
+    {
+     "id": "P1_EMANUEL",
+     "palavra": "EMANUEL",
+     "t_voz": 241.7,
+     "t_saida": 246.7
+    }
+   ]
+  },
+  {
+   "id": "PO4_P07",
+   "placa": "P07 olival",
+   "t0": 248.9,
+   "t1": 253.45,
+   "secao": "ponte",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço rápido",
+   "entrada": "zoom pela estrela (match de posição)",
+   "saida": "zoom pela estrela (match de posição)",
+   "palavras": [
+    {
+     "id": "P2_MARAVILHOSO",
+     "palavra": "MARAVILHOSO",
+     "t_voz": 248.9,
+     "t_saida": 252.5
+    }
+   ]
+  },
+  {
+   "id": "PO5_P05",
+   "placa": "P05 vista alta das colinas",
+   "t0": 253.45,
+   "t1": 257.9,
+   "secao": "ponte",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço rápido",
+   "entrada": "zoom pela estrela (match de posição)",
+   "saida": "zoom pela estrela (match de posição)",
+   "palavras": [
+    {
+     "id": "P2_CONSELHEIRO",
+     "palavra": "CONSELHEIRO",
+     "t_voz": 253.45,
+     "t_saida": 257.6
+    }
+   ]
+  },
+  {
+   "id": "PO6_P08",
+   "placa": "P08 horizonte dourado com Belém",
+   "t0": 257.9,
+   "t1": 262.4,
+   "secao": "ponte",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço rápido",
+   "entrada": "zoom pela estrela (match de posição)",
+   "saida": "zoom pela estrela com giro",
+   "palavras": [
+    {
+     "id": "P2_PRINCIPE",
+     "palavra": "PRÍNCIPE DA PAZ",
+     "t_voz": 257.9,
+     "t_saida": 262.1
+    }
+   ]
+  },
+  {
+   "id": "PO7_P01",
+   "placa": "P01 estrela de perto",
+   "t0": 262.4,
+   "t1": 268.1,
+   "secao": "ponte",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço (push-in), giro",
+   "entrada": "zoom pela estrela com giro",
+   "saida": "tinta dourada subindo",
+   "palavras": [
+    {
+     "id": "P2_EMANUEL",
+     "palavra": "EMANUEL",
+     "t_voz": 262.4,
+     "t_saida": 267.4
+    }
+   ]
+  },
+  {
+   "id": "F1_P05",
+   "placa": "P05 vista alta das colinas",
+   "t0": 268.1,
+   "t1": 276.6,
+   "secao": "refrao_final",
+   "angulo": "âncora num ponto da paisagem",
+   "movimento": "deriva lenta",
+   "entrada": "tinta dourada subindo",
+   "saida": "tinta dourada subindo",
+   "palavras": [
+    {
+     "id": "RF1_NASCEU",
+     "palavra": "NASCEU",
+     "t_voz": 269.05,
+     "t_saida": 271.65
+    },
+    {
+     "id": "RF1_MENINO",
+     "palavra": "MENINO",
+     "t_voz": 275.5,
+     "t_saida": 276.52
+    }
+   ]
+  },
+  {
+   "id": "F2_P04",
+   "placa": "P04 Belém de perto (ruas, muros)",
+   "t0": 276.6,
+   "t1": 279.05,
+   "secao": "retomada",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço (push-in)",
+   "entrada": "tinta dourada subindo",
+   "saida": "zoom pela estrela (match de posição)",
+   "palavras": []
+  },
+  {
+   "id": "F3_P08",
+   "placa": "P08 horizonte dourado com Belém",
+   "t0": 279.05,
+   "t1": 285.15,
+   "secao": "retomada",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço (push-in), panorâmica",
+   "entrada": "zoom pela estrela (match de posição)",
+   "saida": "chicote horizontal",
+   "palavras": [
+    {
+     "id": "RF2_NASCEU",
+     "palavra": "NASCEU",
+     "t_voz": 279.05,
+     "t_saida": 281.65
+    }
+   ]
+  },
+  {
+   "id": "F4_P07",
+   "placa": "P07 olival",
+   "t0": 285.15,
+   "t1": 287.3,
+   "secao": "retomada",
+   "angulo": "âncora num ponto da paisagem",
+   "movimento": "panorâmica, dolly lateral (paralaxe)",
+   "entrada": "chicote horizontal",
+   "saida": "fusão invisível (mesma placa, mesma câmera)",
+   "palavras": [
+    {
+     "id": "RF2_MENINO",
+     "palavra": "MENINO",
+     "t_voz": 285.45,
+     "t_saida": 287.85
+    }
+   ]
+  },
+  {
+   "id": "F4b_P07",
+   "placa": "P07 olival",
+   "t0": 287.3,
+   "t1": 289.0,
+   "secao": "retomada",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço (push-in), inclina para cima (tilt), panorâmica, giro",
+   "entrada": "fusão invisível (mesma placa, mesma câmera)",
+   "saida": "zoom pela estrela com giro",
+   "palavras": []
+  },
+  {
+   "id": "F5_P06",
+   "placa": "P06 roda dourada (céu com círculos)",
+   "t0": 289.0,
+   "t1": 293.2,
+   "secao": "retomada",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço (push-in), inclina para baixo (tilt), giro",
+   "entrada": "zoom pela estrela com giro",
+   "saida": "chicote vertical (desce)",
+   "palavras": [
+    {
+     "id": "RF3_NASCEU",
+     "palavra": "NASCEU",
+     "t_voz": 289.0,
+     "t_saida": 291.6
+    }
+   ]
+  },
+  {
+   "id": "F6_P03",
+   "placa": "P03 estrada para Belém",
+   "t0": 293.2,
+   "t1": 296.9,
+   "secao": "retomada",
+   "angulo": "âncora num ponto da paisagem",
+   "movimento": "inclina para baixo (tilt), dolly para a frente",
+   "entrada": "chicote vertical (desce)",
+   "saida": "fusão invisível (mesma placa, mesma câmera)",
+   "palavras": [
+    {
+     "id": "RF3_SALVADOR",
+     "palavra": "SALVADOR",
+     "t_voz": 293.6,
+     "t_saida": 296.2
+    },
+    {
+     "id": "RF3_BELEM",
+     "palavra": "BELÉM",
+     "t_voz": 296.5,
+     "t_saida": 298.3
+    }
+   ]
+  },
+  {
+   "id": "F6b_P03",
+   "placa": "P03 estrada para Belém",
+   "t0": 296.9,
+   "t1": 298.6,
+   "secao": "retomada",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço (push-in), inclina para cima (tilt)",
+   "entrada": "fusão invisível (mesma placa, mesma câmera)",
+   "saida": "zoom pela estrela (match de posição)",
+   "palavras": []
+  },
+  {
+   "id": "F7_P01",
+   "placa": "P01 estrela de perto",
+   "t0": 298.6,
+   "t1": 305.05,
+   "secao": "retomada",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço (push-in), panorâmica",
+   "entrada": "zoom pela estrela (match de posição)",
+   "saida": "chicote horizontal",
+   "palavras": [
+    {
+     "id": "RF4_NASCEU",
+     "palavra": "NASCEU",
+     "t_voz": 298.6,
+     "t_saida": 301.2
+    }
+   ]
+  },
+  {
+   "id": "F8_P02",
+   "placa": "P02 oliveira/galhos (contra-plongée)",
+   "t0": 305.05,
+   "t1": 306.6,
+   "secao": "retomada",
+   "angulo": "âncora num ponto da paisagem",
+   "movimento": "panorâmica",
+   "entrada": "chicote horizontal",
+   "saida": "fusão invisível (mesma placa, mesma câmera)",
+   "palavras": [
+    {
+     "id": "RF4_MENINO",
+     "palavra": "MENINO",
+     "t_voz": 305.35,
+     "t_saida": 307.75
+    }
+   ]
+  },
+  {
+   "id": "F8b_P02",
+   "placa": "P02 oliveira/galhos (contra-plongée)",
+   "t0": 306.6,
+   "t1": 308.3,
+   "secao": "retomada",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço (push-in), inclina para cima (tilt), panorâmica, giro",
+   "entrada": "fusão invisível (mesma placa, mesma câmera)",
+   "saida": "zoom pela estrela com giro",
+   "palavras": []
+  },
+  {
+   "id": "F9_P05",
+   "placa": "P05 vista alta das colinas",
+   "t0": 308.3,
+   "t1": 313.3,
+   "secao": "retomada",
+   "angulo": "âncora na estrela",
+   "movimento": "avanço (push-in), inclina para baixo (tilt), giro",
+   "entrada": "zoom pela estrela com giro",
+   "saida": "chicote vertical (desce)",
+   "palavras": [
+    {
+     "id": "RF5_NASCEU",
+     "palavra": "NASCEU",
+     "t_voz": 308.3,
+     "t_saida": 310.9
+    }
+   ]
+  },
+  {
+   "id": "F10_P04",
+   "placa": "P04 Belém de perto (ruas, muros)",
+   "t0": 313.3,
+   "t1": 319.1,
+   "secao": "retomada",
+   "angulo": "âncora num ponto da paisagem",
+   "movimento": "avanço (push-in), inclina para baixo (tilt), grua",
+   "entrada": "chicote vertical (desce)",
+   "saida": "tinta dourada descendo",
+   "palavras": [
+    {
+     "id": "RF5_SALVADOR",
+     "palavra": "SALVADOR",
+     "t_voz": 313.7,
+     "t_saida": 316.17
+    },
+    {
+     "id": "RF5_BELEM",
+     "palavra": "BELÉM",
+     "t_voz": 316.47,
+     "t_saida": 318.77
+    }
+   ]
+  },
+  {
+   "id": "FC_P08",
+   "placa": "P08 horizonte dourado com Belém",
+   "t0": 319.1,
+   "t1": 334.35,
+   "secao": "fechamento",
+   "angulo": "âncora num ponto da paisagem",
+   "movimento": "recuo (pull-out), panorâmica, grua",
+   "entrada": "tinta dourada descendo",
+   "saida": "virar a página",
+   "palavras": [
+    {
+     "id": "F_JESUS",
+     "palavra": "JESUS",
+     "t_voz": 326.6,
+     "t_saida": 328.6
+    },
+    {
+     "id": "F_FELIZNATAL",
+     "palavra": "FELIZ NATAL",
+     "t_voz": 328.9,
+     "t_saida": 333.45
+    }
+   ]
+  },
+  {
+   "id": "COZINHA",
+   "placa": "cozinha MM03-Q01 (realista)",
+   "t0": 334.35,
+   "t1": 336.155,
+   "secao": "saida",
+   "angulo": "",
+   "movimento": "zoom lento",
+   "entrada": "virar a página",
+   "saida": "fim",
+   "palavras": []
+  }
+ ],
+ "transicoes": [
+  {
+   "tipo": "pagina",
+   "t": 2.75,
+   "de": "BEBE",
+   "para": "I1_P06"
+  },
+  {
+   "tipo": "tinta",
+   "t": 13.2,
+   "de": "I1_P06",
+   "para": "I2_P02"
+  },
+  {
+   "tipo": "tinta_desce",
+   "t": 25.2,
+   "de": "I2_P02",
+   "para": "I3_P01"
+  },
+  {
+   "tipo": "estrela",
+   "t": 37.17,
+   "de": "I3_P01",
+   "para": "E1a_P03"
+  },
+  {
+   "tipo": "xf_lento",
+   "t": 41.8,
+   "de": "E1a_P03",
+   "para": "E1b_P03"
+  },
+  {
+   "tipo": "chicote_h",
+   "t": 46.42,
+   "de": "E1b_P03",
+   "para": "E2_P07"
+  },
+  {
+   "tipo": "tinta",
+   "t": 56.45,
+   "de": "E2_P07",
+   "para": "E3_P05"
+  },
+  {
+   "tipo": "tinta_desce",
+   "t": 66.48,
+   "de": "E3_P05",
+   "para": "E4_P04"
+  },
+  {
+   "tipo": "chicote_v_sobe",
+   "t": 76.51,
+   "de": "E4_P04",
+   "para": "E5_P06"
+  },
+  {
+   "tipo": "tinta",
+   "t": 86.54,
+   "de": "E5_P06",
+   "para": "E6_P08"
+  },
+  {
+   "tipo": "tinta",
+   "t": 91.56,
+   "de": "E6_P08",
+   "para": "R1_P03"
+  },
+  {
+   "tipo": "estrela",
+   "t": 96.5,
+   "de": "R1_P03",
+   "para": "R1_P01"
+  },
+  {
+   "tipo": "tinta",
+   "t": 99.5,
+   "de": "R1_P01",
+   "para": "R1_P02"
+  },
+  {
+   "tipo": "chicote_h",
+   "t": 102.55,
+   "de": "R1_P02",
+   "para": "R1_P04"
+  },
+  {
+   "tipo": "estrela_giro",
+   "t": 106.55,
+   "de": "R1_P04",
+   "para": "R1_P06"
+  },
+  {
+   "tipo": "chicote_v",
+   "t": 110.6,
+   "de": "R1_P06",
+   "para": "R1_P05"
+  },
+  {
+   "tipo": "tinta",
+   "t": 116.55,
+   "de": "R1_P05",
+   "para": "R1b_P01"
+  },
+  {
+   "tipo": "tinta_desce",
+   "t": 119.575,
+   "de": "R1b_P01",
+   "para": "R1b_P07"
+  },
+  {
+   "tipo": "chicote_h",
+   "t": 122.65,
+   "de": "R1b_P07",
+   "para": "R1b_P03"
+  },
+  {
+   "tipo": "estrela_giro",
+   "t": 126.5,
+   "de": "R1b_P03",
+   "para": "R1b_P06"
+  },
+  {
+   "tipo": "chicote_v",
+   "t": 130.6,
+   "de": "R1b_P06",
+   "para": "R1b_P04"
+  },
+  {
+   "tipo": "tinta",
+   "t": 139.08,
+   "de": "R1b_P04",
+   "para": "O_P02"
+  },
+  {
+   "tipo": "tinta_desce",
+   "t": 146.61,
+   "de": "O_P02",
+   "para": "S1_P03"
+  },
+  {
+   "tipo": "tinta",
+   "t": 156.64,
+   "de": "S1_P03",
+   "para": "S2_P07"
+  },
+  {
+   "tipo": "tinta_desce",
+   "t": 166.25,
+   "de": "S2_P07",
+   "para": "S3_P04"
+  },
+  {
+   "tipo": "tinta",
+   "t": 176.75,
+   "de": "S3_P04",
+   "para": "S4_P08"
+  },
+  {
+   "tipo": "tinta_desce",
+   "t": 181.6,
+   "de": "S4_P08",
+   "para": "S5_P01"
+  },
+  {
+   "tipo": "estrela",
+   "t": 186.52,
+   "de": "S5_P01",
+   "para": "Q1_P05"
+  },
+  {
+   "tipo": "chicote_h",
+   "t": 192.6,
+   "de": "Q1_P05",
+   "para": "Q2a_P02"
+  },
+  {
+   "tipo": "xf_lento",
+   "t": 194.62,
+   "de": "Q2a_P02",
+   "para": "Q2b_P02"
+  },
+  {
+   "tipo": "estrela_giro",
+   "t": 196.52,
+   "de": "Q2b_P02",
+   "para": "Q3_P06"
+  },
+  {
+   "tipo": "chicote_v",
+   "t": 200.75,
+   "de": "Q3_P06",
+   "para": "Q4_P03"
+  },
+  {
+   "tipo": "xf_lento",
+   "t": 205.42,
+   "de": "Q4_P03",
+   "para": "Q4b_P03"
+  },
+  {
+   "tipo": "estrela",
+   "t": 206.52,
+   "de": "Q4b_P03",
+   "para": "Q5_P08"
+  },
+  {
+   "tipo": "chicote_h",
+   "t": 212.57,
+   "de": "Q5_P08",
+   "para": "Q6_P04"
+  },
+  {
+   "tipo": "xf_lento",
+   "t": 214.6,
+   "de": "Q6_P04",
+   "para": "Q6b_P04"
+  },
+  {
+   "tipo": "estrela_giro",
+   "t": 216.5,
+   "de": "Q6b_P04",
+   "para": "Q7_P01"
+  },
+  {
+   "tipo": "chicote_v",
+   "t": 220.7,
+   "de": "Q7_P01",
+   "para": "Q8_P05"
+  },
+  {
+   "tipo": "tinta",
+   "t": 226.58,
+   "de": "Q8_P05",
+   "para": "PO1_P02"
+  },
+  {
+   "tipo": "estrela",
+   "t": 235.1,
+   "de": "PO1_P02",
+   "para": "PO2_P06"
+  },
+  {
+   "tipo": "estrela",
+   "t": 241.7,
+   "de": "PO2_P06",
+   "para": "PO3_P01"
+  },
+  {
+   "tipo": "estrela",
+   "t": 248.9,
+   "de": "PO3_P01",
+   "para": "PO4_P07"
+  },
+  {
+   "tipo": "estrela",
+   "t": 253.45,
+   "de": "PO4_P07",
+   "para": "PO5_P05"
+  },
+  {
+   "tipo": "estrela",
+   "t": 257.9,
+   "de": "PO5_P05",
+   "para": "PO6_P08"
+  },
+  {
+   "tipo": "estrela_giro",
+   "t": 262.4,
+   "de": "PO6_P08",
+   "para": "PO7_P01"
+  },
+  {
+   "tipo": "tinta",
+   "t": 268.1,
+   "de": "PO7_P01",
+   "para": "F1_P05"
+  },
+  {
+   "tipo": "tinta",
+   "t": 276.6,
+   "de": "F1_P05",
+   "para": "F2_P04"
+  },
+  {
+   "tipo": "estrela",
+   "t": 279.05,
+   "de": "F2_P04",
+   "para": "F3_P08"
+  },
+  {
+   "tipo": "chicote_h",
+   "t": 285.15,
+   "de": "F3_P08",
+   "para": "F4_P07"
+  },
+  {
+   "tipo": "xf_lento",
+   "t": 287.3,
+   "de": "F4_P07",
+   "para": "F4b_P07"
+  },
+  {
+   "tipo": "estrela_giro",
+   "t": 289.0,
+   "de": "F4b_P07",
+   "para": "F5_P06"
+  },
+  {
+   "tipo": "chicote_v",
+   "t": 293.2,
+   "de": "F5_P06",
+   "para": "F6_P03"
+  },
+  {
+   "tipo": "xf_lento",
+   "t": 296.9,
+   "de": "F6_P03",
+   "para": "F6b_P03"
+  },
+  {
+   "tipo": "estrela",
+   "t": 298.6,
+   "de": "F6b_P03",
+   "para": "F7_P01"
+  },
+  {
+   "tipo": "chicote_h",
+   "t": 305.05,
+   "de": "F7_P01",
+   "para": "F8_P02"
+  },
+  {
+   "tipo": "xf_lento",
+   "t": 306.6,
+   "de": "F8_P02",
+   "para": "F8b_P02"
+  },
+  {
+   "tipo": "estrela_giro",
+   "t": 308.3,
+   "de": "F8b_P02",
+   "para": "F9_P05"
+  },
+  {
+   "tipo": "chicote_v",
+   "t": 313.3,
+   "de": "F9_P05",
+   "para": "F10_P04"
+  },
+  {
+   "tipo": "tinta_desce",
+   "t": 319.1,
+   "de": "F10_P04",
+   "para": "FC_P08"
+  },
+  {
+   "tipo": "pagina",
+   "t": 334.35,
+   "de": "FC_P08",
+   "para": "COZINHA"
+  }
+ ]
+}
