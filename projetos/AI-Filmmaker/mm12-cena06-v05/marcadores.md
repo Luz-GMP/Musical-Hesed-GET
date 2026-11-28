@@ -16,7 +16,7 @@ Configuração de montagem da composição `hesed-mm12-cena06-v05` (1920 × 1080
 | SINCRONISMO 07 | `00:01:21.000` | 2430 | `MM12-Q08` · Saída para os arredores *(ponte)* | **2.5D (4 camadas)** | Saída da viela deixando Belém ao fundo rumo ao campo noturno. |
 | SINCRONISMO 08 | `00:01:34.000` | 2820 | `MM12-Q06` · Um abrigo simples | **2.5D real (5 camadas)** | “…onde os animais ficavam.” / “Sim. E foi ali que Jesus nasceu.” Chegada em desaceleração 2.5D. |
 | SINCRONISMO 09 | `00:01:44.000` | 3120 | `MM12-Q06` · **Repouso neutro 1,00** | **2.5D real travado (`1,00 / 0,0`)** | Todas as 5 camadas estabilizam em escala `1,00` e posição neutra para abrir a Cena 7 sem salto. |
-| SAÍDA | `00:01:52.000` | 3360 (limite) | Entrega para Cena 7 (hold contínuo) | Hold estável `MM12-Q06` | Manter `MM12-Q06` vazio na abertura da Cena 7 e na primeira menção a um anjo; chamar `MM13-Q06 v09` somente em “uma multidão de anjos apareceu” (D-61). |
+| SAÍDA | `00:01:52.000` | 3360 (limite) | Entrega para Cena 7 (hold contínuo) | Hold estável `MM12-Q06` | Manter `MM12-Q06` vazio na abertura da Cena 7 e na primeira menção a um anjo; chamar `MM13-Q06 rev. 11` somente em “uma multidão de anjos apareceu” (D-62). |
 
 O quadro 3359, em `00:01:51.967`, é o último quadro útil a 30 fps. A posição 3360 representa o limite de duração da composição. O GO da multidão é manual na Cena 7.
 

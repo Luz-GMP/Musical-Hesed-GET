@@ -21,7 +21,7 @@
       com o mesmo eixo de camera para manter o plano-sequencia pronto para revisao e render.
     - Q03 -> Q04 ocorre dentro do MESMO bloco continuo (anoitecer sem corte).
     - Q06 desacelera suavemente ate repouso 100% neutro (scale=1.00, tx=0, ty=0) a partir de 01:44.000
-      para abrir a Cena 7 sem salto e receber MM13-Q06 v09 na fala da multidao (D-61).
+      para abrir a Cena 7 sem salto e receber MM13-Q06 rev. 11 na fala da multidao (D-62).
   */
   const SEGMENTS = [
     {

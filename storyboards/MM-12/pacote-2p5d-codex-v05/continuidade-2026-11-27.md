@@ -1,12 +1,12 @@
 # Retomada da Cena 6 em outro dispositivo · MM-12 v05
 
-**27/11/2026 · Victor · Viagem a Belém e chegada ao abrigo.** O registro de execução de 26/11 documenta a aprovação do piloto Q01/Q06 e a conclusão das oito bases. A montagem de revisão está em andamento. As deixas de palco, o corte para a v09 e o teste no LED ainda dependem de ensaio.
+**27/11/2026 · Victor · Viagem a Belém e chegada ao abrigo.** O registro de execução de 26/11 documenta a aprovação do piloto Q01/Q06 e a conclusão das oito bases. A montagem de revisão está em andamento. As deixas de palco, o corte para a revisão 11 e o teste no LED ainda dependem de ensaio.
 
 ## Etapa 2 · prévia para revisão de Victor
 
 O commit `e585df0` publicou os 70 PNGs de retomada. A Etapa 2 acrescenta 23 planos e as provas de empilhamento ao [pacote usado pela montagem](../../../entregas/MM12/pacote-2p5d-v05/recriacao-por-camadas/). Consulte o [registro da Etapa 2](etapa-2-revisao.md) e o [manifesto de dimensões e hashes](manifesto-etapa-2.csv).
 
-Depois de atualizar a `main`, execute `./projetos/AI-Filmmaker/mm12-cena06-v05/preparar.ps1` e abra a [prévia da montagem](../../../projetos/AI-Filmmaker/mm12-cena06-v05/cena/preview.html). O script deve indicar oito pilhas 2.5D completas. A prévia de 01:52 usa offsets de montagem e é silenciosa. O botão **Manter o abrigo vazio** simula a sustentação da Cena 7. O botão **GO em “uma multidão de anjos apareceu”** testa a imagem aprovada da D-61 fora do relógio da MM-12.
+Depois de atualizar a `main`, execute `./projetos/AI-Filmmaker/mm12-cena06-v05/preparar.ps1` e abra a [prévia da montagem](../../../projetos/AI-Filmmaker/mm12-cena06-v05/cena/preview.html). O script deve indicar oito pilhas 2.5D completas. A prévia de 01:52 usa offsets de montagem e é silenciosa. O botão **Manter o abrigo vazio** simula a sustentação da Cena 7. O botão **GO em “uma multidão de anjos apareceu”** testa a revisão 11 aprovada na D-62 fora do relógio da MM-12.
 
 ## Registro da retomada antes da Etapa 2
 
@@ -29,7 +29,7 @@ Depois de atualizar a `main`, execute `./projetos/AI-Filmmaker/mm12-cena06-v05/p
    ```powershell
    Import-Csv 'storyboards/MM-12/pacote-2p5d-codex-v05/manifesto-midia-v05.csv' | Where-Object { # Retomada da Cena 6 em outro dispositivo · MM-12 v05
 
-**27/11/2026 · Victor · Viagem a Belém e chegada ao abrigo.** O registro de execução de 26/11 documenta a aprovação do piloto Q01/Q06 e a conclusão das oito bases. A montagem de revisão está em andamento. As deixas de palco, o corte para a v09 e o teste no LED ainda dependem de ensaio.
+**27/11/2026 · Victor · Viagem a Belém e chegada ao abrigo.** O registro de execução de 26/11 documenta a aprovação do piloto Q01/Q06 e a conclusão das oito bases. A montagem de revisão está em andamento. As deixas de palco, o corte para a revisão 11 e o teste no LED ainda dependem de ensaio.
 
 ## O que está pronto
 
@@ -62,7 +62,7 @@ Depois de atualizar a `main`, execute `./projetos/AI-Filmmaker/mm12-cena06-v05/p
 
 > Leia AGENTS.md, CLAUDE.md, ANTIGRAVITY.md, a skill local ai-filmmaker, o guia de construção e os briefings da MM-12 incluindo Q07 e Q08. Abra a montagem v05 e preserve as oito bases. Complete Q02 L02–L04, Q07, Q03/Q04, Q05 e Q08 seguindo os nomes do pacote. Gere cada plano individualmente, com reconstrução das áreas ocultas, canvas integral 1672 × 941, L01 opaco e alpha real nas demais camadas. Preserve a mesma geometria e registro entre os planos de Q03/Q04. Produza as provas neutra e deslocada, registre hashes e rode preparar.ps1 novamente. Confira a montagem no modo 2.5D para os oito quadros antes de preparar a exportação. Preserve o plano-sequência e as deixas de palco.
 
-Receba o céu final de Isaac (*Ó Noite Santa*, Cena 5). Segure o Q06 vazio a escala 1,00 e posição neutra na abertura da Cena 7. A operação chama MM13-Q06 v09 em “uma multidão de anjos apareceu” (D-61). Use os [marcadores da montagem](../../../projetos/AI-Filmmaker/mm12-cena06-v05/marcadores.md) como offsets de revisão. Confira no MP4 da mesma versão depois de exportar, conforme D-60. Compare telhado, mureta, luz e perfil da serra no corte com a v09.
+Receba o céu final de Isaac (*Ó Noite Santa*, Cena 5). Segure o Q06 vazio a escala 1,00 e posição neutra na abertura da Cena 7. A operação chama MM13-Q06 rev. 11 em “uma multidão de anjos apareceu” (D-62). Use os [marcadores da montagem](../../../projetos/AI-Filmmaker/mm12-cena06-v05/marcadores.md) como offsets de revisão. Confira no MP4 da mesma versão depois de exportar, conforme D-60. Compare telhado, mureta, luz e perfil da serra no corte com a revisão 11.
 
 [Prompts das bases](prompts-quadros-v05.md) · [Prompts e mapa de camadas](prompts-camadas-2p5d.md) · [Registro de produção](registro-execucao-v05.md) · [Ficha da Cena 6](../../../guias/cena-a-cena/cena-06.md)
 
@@ -81,6 +81,6 @@ Receba o céu final de Isaac (*Ó Noite Santa*, Cena 5). Segure o Q06 vazio a es
 
 > Leia AGENTS.md, CLAUDE.md, ANTIGRAVITY.md, a skill local ai-filmmaker, o guia de construção e os briefings da MM-12 incluindo Q07 e Q08. Abra a montagem v05 e preserve as oito bases. Complete Q02 L02–L04, Q07, Q03/Q04, Q05 e Q08 seguindo os nomes do pacote. Gere cada plano individualmente, com reconstrução das áreas ocultas, canvas integral 1672 × 941, L01 opaco e alpha real nas demais camadas. Preserve a mesma geometria e registro entre os planos de Q03/Q04. Produza as provas neutra e deslocada, registre hashes e rode preparar.ps1 novamente. Confira a montagem no modo 2.5D para os oito quadros antes de preparar a exportação. Preserve o plano-sequência e as deixas de palco.
 
-Receba o céu final de Isaac (*Ó Noite Santa*, Cena 5). Segure o Q06 vazio a escala 1,00 e posição neutra na abertura da Cena 7. A operação chama MM13-Q06 v09 em “uma multidão de anjos apareceu” (D-61). Use os [marcadores da montagem](../../../projetos/AI-Filmmaker/mm12-cena06-v05/marcadores.md) como offsets de revisão. Confira no MP4 da mesma versão depois de exportar, conforme D-60. Compare telhado, mureta, luz e perfil da serra no corte com a v09.
+Receba o céu final de Isaac (*Ó Noite Santa*, Cena 5). Segure o Q06 vazio a escala 1,00 e posição neutra na abertura da Cena 7. A operação chama MM13-Q06 rev. 11 em “uma multidão de anjos apareceu” (D-62). Use os [marcadores da montagem](../../../projetos/AI-Filmmaker/mm12-cena06-v05/marcadores.md) como offsets de revisão. Confira no MP4 da mesma versão depois de exportar, conforme D-60. Compare telhado, mureta, luz e perfil da serra no corte com a revisão 11.
 
 [Prompts das bases](prompts-quadros-v05.md) · [Prompts e mapa de camadas](prompts-camadas-2p5d.md) · [Registro de produção](registro-execucao-v05.md) · [Ficha da Cena 6](../../../guias/cena-a-cena/cena-06.md)

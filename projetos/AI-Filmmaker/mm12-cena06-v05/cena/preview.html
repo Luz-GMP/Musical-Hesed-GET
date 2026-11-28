@@ -40,7 +40,7 @@
   <div class="viewer">
     <div class="frame">
       <canvas id="stage" width="1920" height="1080"></canvas>
-      <img id="sceneSeven" class="scene-seven" src="../../../../storyboards/MM-13/estabulo-anjos-v09/MM13-Q06.png" alt="O abrigo com uma multidão de anjos" hidden>
+      <img id="sceneSeven" class="scene-seven" src="../../../../storyboards/MM-13/estabulo-anjos-revisao-11/MM13-Q06.png" alt="O abrigo com uma multidão de anjos" hidden>
       <div class="hud" id="hud">Carregando ativos 2.5D…</div>
     </div>
   </div>
@@ -133,12 +133,12 @@
     angelsBtn.onclick = () => {
       pauseAt(currentTime);
       sceneSeven.hidden = false;
-      hud.textContent = 'Cena 7 · MM13-Q06 v09';
-      sceneSevenStatus.textContent = 'Variante v09 em exibição na fala da multidão.';
+      hud.textContent = 'Cena 7 · MM13-Q06 rev. 11';
+      sceneSevenStatus.textContent = 'Variante Revisão 11 em exibição na fala da multidão.';
     };
     sceneSeven.addEventListener('load', updateAngelsButton);
     sceneSeven.addEventListener('error', () => {
-      angelsBtn.title = 'Imagem MM13-Q06 v09 ausente';
+      angelsBtn.title = 'Imagem MM13-Q06 rev. 11 ausente';
     });
     playBtn.onclick = () => {
       playing = !playing;
