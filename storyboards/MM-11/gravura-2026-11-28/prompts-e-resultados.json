@@ -1,0 +1,918 @@
+{
+  "peca": "Cena 5 · MM-11 · Luz do Mundo · Isaac",
+  "versao": "estudo v01 · 28/11/2026",
+  "ferramenta": "image_gen integrado",
+  "fontes": [
+    "storyboards/guia-de-construcao.md",
+    "storyboards/briefings-dos-quadros.md",
+    "docs/alinhamento-das-fontes.md",
+    "docs/fontes/HESED_Biblia_de_Producao_v0_1.md §§3/5/6",
+    "docs/roteiro.md Cena 5",
+    "docs/briefing.md MM-11",
+    "docs/decisoes.md D-63/D-65",
+    "guias/cena-a-cena/cena-05.md",
+    "guias/cena-a-cena/pdf/HESED-roteiro-de-montagem.pdf p.6",
+    "equipe/isaac.md",
+    "_isaac\\recados\\PROMPTS-GPT-MM11-MUSICA.md"
+  ],
+  "aviso": "Estudos solicitados; conceito não aprovado, tempos provisórios; sem MP4, master confirmado ou aceite LED. Nomes locais explicitamente pedidos pelo usuário via arquivo. Não substitui mundinho por decisão.",
+  "imagens": [
+    {
+      "numero": 1,
+      "id": "MM-11-Q01",
+      "camada": "ref",
+      "arquivo": "_isaac/bases/MM11M_Q01_ref.png",
+      "referencias": [
+        "storyboards/_gravura-ensaio/MM-10/MM10-Q12-gravura.png",
+        "_isaac/bases/MM05_Q03_gravura.png"
+      ],
+      "prompt": "Gravura em metal colorida no estilo de Gustave Doré, no mesmo acabamento da imagem de referência de estilo anexada: hachuras finas e cruzadas, contorno firme, textura de papel, luz dourada brilhante, sombras em azul-noturno profundo. Imagem horizontal 16:9, na maior resolução possível. Paleta: azul-noturno #142B49, sombra azul #101B29, âmbar/dourado #D3A15B, marfim #E8DFCF, e a luz principal em marfim luminoso #F6EBD2; vermelho só como acento pontual. Sem texto, números, legenda, moldura, borda, marca-d'água, estilo fotográfico, 3D ou desenho animado. Um único instante parado; o movimento será feito na edição.\n\nMomento: antes de tudo, a Palavra. Mesma curva da Terra e mesmo céu estrelado da imagem 1, mas visto um pouco mais de longe: a curva da Terra ocupa a metade de baixo do quadro, escura, em azul-noturno com nuvens apenas sugeridas; o horizonte sobe do canto esquerdo (a 58% da altura) até o centro (a 48%) e desce ao canto direito. Logo acima do horizonte, no centro, uma luz pequena e serena (estrela de quatro pontas de raios finos, ou o mesmo disco da imagem 1 bem menor), marfim luminoso com halo âmbar contido. Céu azul-noturno profundo com poucas estrelas e véus de névoa clara nos dois cantos de cima. Silêncio, imensidão.\n\nTerço inferior do quadro calmo, escuro e com pouco detalhe (ali fica o palco). Faixa horizontal entre 20% e 36% da altura sem fonte de luz forte atrás (ali entram palavras na edição); a luz principal fica perto do horizonte ou para o lado. Pessoas, se houver, pequenas, de costas ou em silhueta, sem rosto detalhado, sem nudez. Tom reverente, silencioso.\n\nNão incluir: pessoas, figura de Cristo, planetas extras, satélites, cidades acesas, texto.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-f132041c-f21f-45cb-b4f1-1ce4ac6382d9.png",
+      "sha256": "0e68cfc22295dc553c8ab82ca5f26551092957898f1f71d592580e50be202280",
+      "bytes": 2993885,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel."
+    },
+    {
+      "numero": 2,
+      "id": "MM-11-Q01",
+      "camada": "fundo",
+      "arquivo": "_isaac/bases/MM11M_Q01_fundo.png",
+      "referencias": [
+        "_isaac/bases/MM11M_Q01_ref.png"
+      ],
+      "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Remova a Terra inteira e os véus de névoa dos cantos. No lugar da Terra continue o céu estrelado escuro até a borda de baixo, como se a Terra não existisse, sem buraco nem mancha. Mantenha a luz pequena exatamente onde está.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-19c7811a-17b8-4b2c-baa4-2197246f91bf.png",
+      "sha256": "459f98f139d38eafae9090bf9562edc7dd989942781e8335081845763b98db6b",
+      "bytes": 2306079,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel."
+    },
+    {
+      "numero": 3,
+      "id": "MM-11-Q01",
+      "camada": "meio",
+      "arquivo": "_isaac/bases/MM11M_Q01_meio.png",
+      "referencias": [
+        "_isaac/bases/MM11M_Q01_ref.png"
+      ],
+      "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Mantenha só a Terra (toda a curva, com a linha brilhante da atmosfera no horizonte). Todo o resto da imagem vira verde chapado puro #00FF00, uniforme, sem degradê, sem textura, sem sombra projetada, sem brilho ou reflexo verde no elemento. O elemento fica totalmente preenchido e opaco, sem deixar o verde aparecer entre as hachuras. Contorno limpo, sem fios finos soltos.\n\nExtração rigorosa: apague a estrela central inteira, a ponta vertical e todo brilho acima da curva da Terra. Verde puro em TODO pixel acima do horizonte. Preserve somente a superfície da Terra e o arco fino da atmosfera, sem astro ou raios. Não mover a curva nem redesenhar as nuvens.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-a35656e5-c763-4edf-8f0f-ce13aa92f5b2.png",
+      "sha256": "ddca888ac163325a412465f15b8c600b282c47c966eb40b636d8332a03b0f7ea",
+      "bytes": 1745231,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel.",
+      "historico": [
+        {
+          "numero": 3,
+          "id": "MM-11-Q01",
+          "camada": "meio",
+          "arquivo": "_isaac/bases/MM11M_Q01_meio.png",
+          "referencias": [
+            "_isaac/bases/MM11M_Q01_ref.png"
+          ],
+          "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Mantenha só a Terra (toda a curva, com a linha brilhante da atmosfera no horizonte). Todo o resto da imagem vira verde chapado puro #00FF00, uniforme, sem degradê, sem textura, sem sombra projetada, sem brilho ou reflexo verde no elemento. O elemento fica totalmente preenchido e opaco, sem deixar o verde aparecer entre as hachuras. Contorno limpo, sem fios finos soltos.",
+          "situacao": "gerado; estudo v01, sem aprovação",
+          "dimensoes": [
+            1672,
+            941
+          ],
+          "formato": "PNG",
+          "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-cbe199df-4d28-4cb4-a428-ff61dc8b4b45.png",
+          "sha256": "59787ff89cba0f3b150b463d67e19dc3e6c694564ecc1aeb57afe785f7a0cdf7",
+          "bytes": 1785180,
+          "feedback": "Inspeção individual no chat; conferência de recorte/alinhamento pendente.",
+          "arquivo_anterior": "_isaac\\work\\mm11-geracoes-anteriores\\MM11M_Q01_meio.png"
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "id": "MM-11-Q01",
+      "camada": "frente",
+      "arquivo": "_isaac/bases/MM11M_Q01_frente.png",
+      "referencias": [
+        "_isaac/bases/MM11M_Q01_ref.png"
+      ],
+      "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Mantenha só os véus de névoa clara dos dois cantos de cima, mais leves e transparentes. Todo o resto da imagem vira preto puro #000000, sem textura, sem céu, sem paisagem. Só a luz descrita, no mesmo lugar.\n\nExtração rigorosa: preserve APENAS as duas manchas de névoa clara nos cantos superiores esquerdo e direito. Exclua completamente estrela central, halo central, raios, horizonte, Terra e estrelas. Região central e metade inferior inteiramente preto puro. Não desenhar luz nova no centro.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-d9080c07-db7f-4ec9-9d16-519481f009be.png",
+      "sha256": "79fb632f934e059062f293755c26912d1ac4b0c35340a1e4ec5d90a311990b30",
+      "bytes": 434996,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel. Luz/elemento pequeno com poucos pontos ou pouca área para SIFT em parte dos casos: não declarar alinhamento automático validado.",
+      "historico": [
+        {
+          "numero": 4,
+          "id": "MM-11-Q01",
+          "camada": "frente",
+          "arquivo": "_isaac/bases/MM11M_Q01_frente.png",
+          "referencias": [
+            "_isaac/bases/MM11M_Q01_ref.png"
+          ],
+          "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Mantenha só os véus de névoa clara dos dois cantos de cima, mais leves e transparentes. Todo o resto da imagem vira preto puro #000000, sem textura, sem céu, sem paisagem. Só a luz descrita, no mesmo lugar.",
+          "situacao": "gerado; estudo v01, sem aprovação",
+          "dimensoes": [
+            1672,
+            941
+          ],
+          "formato": "PNG",
+          "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-57ef8bad-92e2-4de1-b4a7-16780e81438f.png",
+          "sha256": "2a90827e6825fdf229b5baecfbf42be464cb306f8056e14fbbdbb631261cf8cb",
+          "bytes": 754102,
+          "feedback": "Inspeção individual no chat; conferência de recorte/alinhamento pendente.",
+          "arquivo_anterior": "_isaac\\work\\mm11-geracoes-anteriores\\MM11M_Q01_frente.png"
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "id": "MM-11-Q06",
+      "camada": "ref",
+      "arquivo": "_isaac/bases/MM11M_Q06_ref.png",
+      "referencias": [
+        "_isaac/bases/MM11M_Q01_ref.png",
+        "_isaac/bases/MM05_Q03_gravura.png"
+      ],
+      "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Momento: a luz encheu o mundo. Mesma curva da Terra e mesmo céu, mas agora a luz cresceu e está logo acima do horizonte, no centro (a 44% da altura), em marfim luminoso com raios largos e suaves; a face da Terra inteira está iluminada em dourado e marfim, nuvens com contorno de luz, oceanos refletindo; o céu passa do azul-noturno no alto a um âmbar claro perto do horizonte; partículas douradas pequenas flutuam no ar nos cantos de cima. Plenitude sem branco estourado. Não colocar a luz mais alta que 40% da altura. Terço inferior do quadro calmo, escuro e com pouco detalhe (ali fica o palco). Faixa horizontal entre 20% e 36% da altura sem fonte de luz forte atrás (ali entram palavras na edição); a luz principal fica perto do horizonte ou para o lado. Pessoas, se houver, pequenas, de costas ou em silhueta, sem rosto detalhado, sem nudez. Tom reverente, silencioso.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-295d7322-be94-4603-b2a9-448bc717d77f.png",
+      "sha256": "c1a4446cb840568811d83ab7cb0923e2bd1f28e580783f2088ea5c085158da56",
+      "bytes": 3022681,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel."
+    },
+    {
+      "numero": 6,
+      "id": "MM-11-Q06",
+      "camada": "fundo",
+      "arquivo": "_isaac/bases/MM11M_Q06_fundo.png",
+      "referencias": [
+        "_isaac/bases/MM11M_Q06_ref.png"
+      ],
+      "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Remova a Terra e as partículas douradas. No lugar da Terra continue o céu e a luz até a borda de baixo (céu âmbar claro descendo para azul), sem buraco.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-7b8ff467-35ba-45f3-8857-b755a20d682a.png",
+      "sha256": "95edb121666c583fee73a53bc6fbcdb295219004c496fa50c0e16526326dfc23",
+      "bytes": 2759063,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel."
+    },
+    {
+      "numero": 7,
+      "id": "MM-11-Q06",
+      "camada": "meio",
+      "arquivo": "_isaac/bases/MM11M_Q06_meio.png",
+      "referencias": [
+        "_isaac/bases/MM11M_Q06_ref.png"
+      ],
+      "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Mantenha só a Terra iluminada, com a linha brilhante da atmosfera. Todo o resto da imagem vira verde chapado puro #00FF00, uniforme, sem degradê, sem textura, sem sombra projetada, sem brilho ou reflexo verde no elemento. O elemento fica totalmente preenchido e opaco, sem deixar o verde aparecer entre as hachuras. Contorno limpo, sem fios finos soltos.\n\nExtração rigorosa: exclua o disco solar inteiro, inclusive sua metade acima da linha do horizonte. Verde puro em TODO pixel acima da curva da Terra. Preserve apenas a Terra iluminada e arco fino da atmosfera; nenhum astro, círculo ou raio no céu. Não alterar horizonte ou nuvens.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-5c9af378-b0c4-4777-b07e-9ad15737060a.png",
+      "sha256": "accd00d9f2c2cac63e076eacb7cf9d7c1ab7ab499a2abc6beef53b494c5e8fdc",
+      "bytes": 1893266,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel.",
+      "historico": [
+        {
+          "numero": 7,
+          "id": "MM-11-Q06",
+          "camada": "meio",
+          "arquivo": "_isaac/bases/MM11M_Q06_meio.png",
+          "referencias": [
+            "_isaac/bases/MM11M_Q06_ref.png"
+          ],
+          "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Mantenha só a Terra iluminada, com a linha brilhante da atmosfera. Todo o resto da imagem vira verde chapado puro #00FF00, uniforme, sem degradê, sem textura, sem sombra projetada, sem brilho ou reflexo verde no elemento. O elemento fica totalmente preenchido e opaco, sem deixar o verde aparecer entre as hachuras. Contorno limpo, sem fios finos soltos.",
+          "situacao": "gerado; estudo v01, sem aprovação",
+          "dimensoes": [
+            1672,
+            941
+          ],
+          "formato": "PNG",
+          "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-0c98c1c4-2858-4542-a03b-07e33c0bcf10.png",
+          "sha256": "6679b17eeed092faf20853b4a8fbb37d5acf1d1bfd992de51dbbdb75f1e4b7a6",
+          "bytes": 1869695,
+          "feedback": "Inspeção individual no chat; conferência de recorte/alinhamento pendente.",
+          "arquivo_anterior": "_isaac\\work\\mm11-geracoes-anteriores\\MM11M_Q06_meio.png"
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "id": "MM-11-Q06",
+      "camada": "frente",
+      "arquivo": "_isaac/bases/MM11M_Q06_frente.png",
+      "referencias": [
+        "_isaac/bases/MM11M_Q06_ref.png"
+      ],
+      "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Mantenha só as partículas douradas e acrescente véus de luz suaves nos cantos de cima, sem tocar o terço de baixo. Todo o resto da imagem vira preto puro #000000, sem textura, sem céu, sem paisagem. Só a luz descrita, no mesmo lugar.\n\nIMPORTANTE: exclua totalmente o sol/disco central, seus raios e todo o horizonte; não manter luz no centro. Somente pequenas partículas e véus leves dos cantos superiores sobre preto puro.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-512c085a-a28c-4d5f-8056-d8dd99a2b4e3.png",
+      "sha256": "7810c4ed17ebc6e9fb8f9b0e545865c34664c4e5c267d03887c85bd53a811142",
+      "bytes": 518294,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel. Luz/elemento pequeno com poucos pontos ou pouca área para SIFT em parte dos casos: não declarar alinhamento automático validado."
+    },
+    {
+      "numero": 9,
+      "id": "MM-11-Q03",
+      "camada": "ref",
+      "arquivo": "_isaac/bases/MM11M_Q03_ref.png",
+      "referencias": [
+        "_isaac/bases/MM05_Q03_gravura.png"
+      ],
+      "prompt": "Gravura em metal colorida no estilo de Gustave Doré, no mesmo acabamento da imagem de referência de estilo anexada: hachuras finas e cruzadas, contorno firme, textura de papel, luz dourada brilhante, sombras em azul-noturno profundo. Imagem horizontal 16:9, na maior resolução possível. Paleta: azul-noturno #142B49, sombra azul #101B29, âmbar/dourado #D3A15B, marfim #E8DFCF, e a luz principal em marfim luminoso #F6EBD2; vermelho só como acento pontual. Sem texto, números, legenda, moldura, borda, marca-d'água, estilo fotográfico, 3D ou desenho animado. Um único instante parado; o movimento será feito na edição.\n\nMomento: o mundo em trevas, esperando a luz. Grande plano geral de um vale ao nível de um mirante, de noite. Ao fundo, montes baixos sob um céu pesado de nuvens escuras em azul-noturno, uma pequena abertura nas nuvens no alto, no centro. No plano médio (entre 40% e 62% da altura), colinas suaves com três pequenas aldeias de casas de pedra e telhado plano, todas apagadas, em silhueta azul-noturno com contorno frio. Nas laterais, no primeiro plano, oliveiras e arbustos em silhueta escura subindo pelas bordas esquerda e direita (não no centro). Do alto, pela abertura das nuvens, um feixe estreito de luz marfim desce até a aldeia do centro. Escuro, mas com detalhe em tudo (nunca preto chapado).\n\nTerço inferior do quadro calmo, escuro e com pouco detalhe (ali fica o palco). Faixa horizontal entre 20% e 36% da altura sem fonte de luz forte atrás (ali entram palavras na edição); a luz principal fica perto do horizonte ou para o lado. Pessoas, se houver, pequenas, de costas ou em silhueta, sem rosto detalhado, sem nudez. Tom reverente, silencioso.\n\nNão incluir: pessoas, animais, fogo, tochas, lua cheia, texto.\n\n",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-2c7c5d88-28a8-438d-b548-bfcc26136c9c.png",
+      "sha256": "95b0bcf3f09ed1cf5bd14b498910c551ad5ba0f30436158296bb78e3f7ecc598",
+      "bytes": 3831447,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel."
+    },
+    {
+      "numero": 10,
+      "id": "MM-11-Q03",
+      "camada": "fundo",
+      "arquivo": "_isaac/bases/MM11M_Q03_fundo.png",
+      "referencias": [
+        "_isaac/bases/MM11M_Q03_ref.png"
+      ],
+      "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Remova as colinas com as aldeias, as oliveiras e arbustos das laterais e o feixe de luz. No lugar deles continue o vale escuro e os montes do fundo até a borda de baixo (terreno escuro e liso), sem buraco. Mantenha o céu pesado e a pequena abertura nas nuvens.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1671,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-89524809-1136-4f9d-91e3-01b9bacda88d.png",
+      "sha256": "65d17750ae254c7a23141955a28da0220827ee003011ddfa53d22ea50702504c",
+      "bytes": 2965703,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel. Largura nativa varia 1–2 px; o motor aplica cover comum. Em dimensões diferentes, o alinhamento automático não roda; conferir visualmente nas passagens."
+    },
+    {
+      "numero": 11,
+      "id": "MM-11-Q03",
+      "camada": "meio",
+      "arquivo": "_isaac/bases/MM11M_Q03_meio.png",
+      "referencias": [
+        "_isaac/bases/MM11M_Q03_ref.png"
+      ],
+      "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Mantenha só as colinas do plano médio com as três aldeias apagadas, até a borda de baixo. Todo o resto da imagem vira verde chapado puro #00FF00, uniforme, sem degradê, sem textura, sem sombra projetada, sem brilho ou reflexo verde no elemento. O elemento fica totalmente preenchido e opaco, sem deixar o verde aparecer entre as hachuras. Contorno limpo, sem fios finos soltos.\n\nUse a composição completa anexada, COM AS ALDEIAS. Preserve obrigatoriamente os três grupos de casas de pedra: esquerda em x~15% y~50%, centro em x~52% y~55%, direita em x~85% y~52%. Não exclua as casas. Remova céu, vegetação lateral e feixe do alto. Preserve todo o solo das colinas até a borda INFERIOR, contínuo e opaco, sem faixa verde embaixo. Verde somente acima da linha dos montes.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-6c41ac41-f23b-42b4-98d1-4ffe2e2ce383.png",
+      "sha256": "fcba5ecc76abde6e15ca1e9f2f6f5e07a0e464e859c4594e1f1bb4b412111161",
+      "bytes": 2256895,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel.",
+      "historico": [
+        {
+          "numero": 11,
+          "id": "MM-11-Q03",
+          "camada": "meio",
+          "arquivo": "_isaac/bases/MM11M_Q03_meio.png",
+          "referencias": [
+            "_isaac/bases/MM11M_Q03_ref.png"
+          ],
+          "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Mantenha só as colinas do plano médio com as três aldeias apagadas, até a borda de baixo. Todo o resto da imagem vira verde chapado puro #00FF00, uniforme, sem degradê, sem textura, sem sombra projetada, sem brilho ou reflexo verde no elemento. O elemento fica totalmente preenchido e opaco, sem deixar o verde aparecer entre as hachuras. Contorno limpo, sem fios finos soltos.",
+          "situacao": "gerado; estudo v01, sem aprovação",
+          "dimensoes": [
+            1671,
+            941
+          ],
+          "formato": "PNG",
+          "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-6bf38f4a-2f98-4b0a-89f0-703d043b1abb.png",
+          "sha256": "f73080c1ef73f1fc3fc7f9d552b45ddce612dc68661413995be68cce565c460b",
+          "bytes": 1717561,
+          "feedback": "Inspeção individual no chat; conferência de recorte/alinhamento pendente.",
+          "arquivo_anterior": "_isaac\\work\\mm11-geracoes-anteriores\\MM11M_Q03_meio.png"
+        }
+      ]
+    },
+    {
+      "numero": 12,
+      "id": "MM-11-Q03",
+      "camada": "frente",
+      "arquivo": "_isaac/bases/MM11M_Q03_frente.png",
+      "referencias": [
+        "_isaac/bases/MM11M_Q03_ref.png"
+      ],
+      "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Mantenha só as oliveiras e os arbustos das bordas esquerda e direita, em silhueta cheia (folhagem em massas, sem galhos finos soltos). Todo o resto da imagem vira verde chapado puro #00FF00, uniforme, sem degradê, sem textura, sem sombra projetada, sem brilho ou reflexo verde no elemento. O elemento fica totalmente preenchido e opaco, sem deixar o verde aparecer entre as hachuras. Contorno limpo, sem fios finos soltos.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-661d7bb0-06b2-4b01-a64b-43052d461846.png",
+      "sha256": "a94b5983a0c93a095ad833454500ce127c49ee5e4612cf783f9e226eae2b1f49",
+      "bytes": 1956778,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel."
+    },
+    {
+      "numero": 13,
+      "id": "MM-11-Q03",
+      "camada": "luz",
+      "arquivo": "_isaac/bases/MM11M_Q03_luz.png",
+      "referencias": [
+        "_isaac/bases/MM11M_Q03_ref.png"
+      ],
+      "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Mantenha só o feixe de luz marfim que desce da abertura das nuvens até a aldeia do centro, com um brilho suave onde ele toca as casas. Todo o resto da imagem vira preto puro #000000, sem textura, sem céu, sem paisagem. Só a luz descrita, no mesmo lugar.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-df442ad9-9c5d-4fd0-b304-19c9128e26db.png",
+      "sha256": "ec4e3e7c68ec337a1bcb5167a1b296c90b8e34ecd5f2ef728339f0a9fe9212b3",
+      "bytes": 523159,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel. Luz/elemento pequeno com poucos pontos ou pouca área para SIFT em parte dos casos: não declarar alinhamento automático validado."
+    },
+    {
+      "numero": 14,
+      "id": "MM-11-Q04",
+      "camada": "ref",
+      "arquivo": "_isaac/bases/MM11M_Q04_ref.png",
+      "referencias": [
+        "_isaac/bases/MM11M_Q03_ref.png",
+        "_isaac/bases/MM05_Q03_gravura.png"
+      ],
+      "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Momento: a luz se espalha. O mesmo vale, as mesmas aldeias, as mesmas oliveiras, mas agora é madrugada: as nuvens se abrem, o céu clareia em azul para âmbar perto do horizonte, e todas as janelas, portas e lamparinas das três aldeias estão acesas em âmbar e marfim, com reflexo suave nas paredes. Sem feixe de luz do alto. Terço inferior do quadro calmo, escuro e com pouco detalhe (ali fica o palco). Faixa horizontal entre 20% e 36% da altura sem fonte de luz forte atrás (ali entram palavras na edição); a luz principal fica perto do horizonte ou para o lado. Pessoas, se houver, pequenas, de costas ou em silhueta, sem rosto detalhado, sem nudez. Tom reverente, silencioso.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1671,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-66333f8e-1731-43ac-8c70-46ea820e94d5.png",
+      "sha256": "ad06ae5cc2fbabc9eae05ecc4ada5f8ddab5d62c97a6c1615abf05570bef541f",
+      "bytes": 3466940,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel. Largura nativa varia 1–2 px; o motor aplica cover comum. Em dimensões diferentes, o alinhamento automático não roda; conferir visualmente nas passagens."
+    },
+    {
+      "numero": 15,
+      "id": "MM-11-Q04",
+      "camada": "fundo",
+      "arquivo": "_isaac/bases/MM11M_Q04_fundo.png",
+      "referencias": [
+        "_isaac/bases/MM11M_Q04_ref.png"
+      ],
+      "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Remova as colinas com as aldeias e as oliveiras das laterais. No lugar deles continue o vale e os montes do fundo até a borda de baixo, sem buraco. Mantenha o céu de madrugada.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1671,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-0afec005-78c8-4fa5-880e-c9c292f9e341.png",
+      "sha256": "c9e9a28f3860a2a6a3f60cc0dadd674d63fd07d7b75116082eab036c7c3cf247",
+      "bytes": 3000978,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel. Largura nativa varia 1–2 px; o motor aplica cover comum. Em dimensões diferentes, o alinhamento automático não roda; conferir visualmente nas passagens."
+    },
+    {
+      "numero": 16,
+      "id": "MM-11-Q04",
+      "camada": "luz",
+      "arquivo": "_isaac/bases/MM11M_Q04_luz.png",
+      "referencias": [
+        "_isaac/bases/MM11M_Q04_ref.png"
+      ],
+      "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Mantenha só as janelas, portas e lamparinas acesas das aldeias, como pontos e manchas de luz âmbar e marfim com um brilho suave em volta, exatamente onde estão. Todo o resto da imagem vira preto puro #000000, sem textura, sem céu, sem paisagem. Só a luz descrita, no mesmo lugar.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-f24aaceb-35ba-43bf-96cb-4a4a1dfd31e1.png",
+      "sha256": "1eb9cd6f29f59dafc57bb51e4373287189ff33f73a2b48be4d8f82ab2899c923",
+      "bytes": 353724,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel. Luz/elemento pequeno com poucos pontos ou pouca área para SIFT em parte dos casos: não declarar alinhamento automático validado."
+    },
+    {
+      "numero": 17,
+      "id": "MM-11-Q08",
+      "camada": "ref",
+      "arquivo": "_isaac/bases/MM11M_Q08_ref.png",
+      "referencias": [
+        "_isaac/bases/MM11M_Q03_ref.png",
+        "_isaac/bases/MM05_Q03_gravura.png"
+      ],
+      "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Momento: manhã plena. O mesmo vale, as mesmas aldeias e oliveiras, agora iluminados pelo sol que nasce à direita, acima dos montes (a 78% da largura e 30% da altura), com raios largos e suaves; casas com paredes de pedra clara tocadas de dourado, telhados com luz, fumaça leve de uma chaminé, céu azul claro com nuvens marfim e douradas. Plenitude, sem branco estourado. Terço inferior do quadro calmo, escuro e com pouco detalhe (ali fica o palco). Faixa horizontal entre 20% e 36% da altura sem fonte de luz forte atrás (ali entram palavras na edição); a luz principal fica perto do horizonte ou para o lado. Pessoas, se houver, pequenas, de costas ou em silhueta, sem rosto detalhado, sem nudez. Tom reverente, silencioso.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1671,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-3be87111-b924-437b-bcee-6180b8654f7e.png",
+      "sha256": "78d638a5d1309bb8dd432a18e405a4bf152669937fd36c9f0b3fb5cd808fe4d4",
+      "bytes": 3840570,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel. Largura nativa varia 1–2 px; o motor aplica cover comum. Em dimensões diferentes, o alinhamento automático não roda; conferir visualmente nas passagens."
+    },
+    {
+      "numero": 18,
+      "id": "MM-11-Q08",
+      "camada": "fundo",
+      "arquivo": "_isaac/bases/MM11M_Q08_fundo.png",
+      "referencias": [
+        "_isaac/bases/MM11M_Q08_ref.png"
+      ],
+      "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Remova as colinas com as aldeias e as oliveiras das laterais. Continue o vale iluminado e os montes do fundo até a borda de baixo, sem buraco. Mantenha o sol e o céu.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1670,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-77f99885-a6c1-4197-bbc3-8a17b8763a36.png",
+      "sha256": "4eac21ad84255ee1f4a8dfc0faa3f055d0e8228d1dd656268e8de6cb4f59c6b5",
+      "bytes": 3444865,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel. Largura nativa varia 1–2 px; o motor aplica cover comum. Em dimensões diferentes, o alinhamento automático não roda; conferir visualmente nas passagens."
+    },
+    {
+      "numero": 19,
+      "id": "MM-11-Q08",
+      "camada": "meio",
+      "arquivo": "_isaac/bases/MM11M_Q08_meio.png",
+      "referencias": [
+        "_isaac/bases/MM11M_Q08_ref.png"
+      ],
+      "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Mantenha só as colinas do plano médio com as três aldeias iluminadas, até a borda de baixo. Todo o resto da imagem vira verde chapado puro #00FF00, uniforme, sem degradê, sem textura, sem sombra projetada, sem brilho ou reflexo verde no elemento. O elemento fica totalmente preenchido e opaco, sem deixar o verde aparecer entre as hachuras. Contorno limpo, sem fios finos soltos.\n\nPreserve obrigatoriamente as três aldeias na esquerda, centro e direita e todo o solo contínuo até a borda inferior. Verde só acima do terreno; sem sol, raios, céu, oliveiras ou arbustos laterais.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1671,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-fa25ebc4-fc34-433e-b05d-6c1f766f7f01.png",
+      "sha256": "3b25486e8977078da7cec280db075452bee0c1d52550423c100964ad39c5d4ed",
+      "bytes": 2228974,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel. Largura nativa varia 1–2 px; o motor aplica cover comum. Em dimensões diferentes, o alinhamento automático não roda; conferir visualmente nas passagens."
+    },
+    {
+      "numero": 20,
+      "id": "MM-11-Q08",
+      "camada": "luz",
+      "arquivo": "_isaac/bases/MM11M_Q08_luz.png",
+      "referencias": [
+        "_isaac/bases/MM11M_Q08_ref.png"
+      ],
+      "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Mantenha só os raios de sol que descem da direita e o brilho em volta do sol. Todo o resto da imagem vira preto puro #000000, sem textura, sem céu, sem paisagem. Só a luz descrita, no mesmo lugar.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1670,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-2f58bf19-bf23-482d-b7c1-e700b688f292.png",
+      "sha256": "e8a04ba12aefcb3d49147b49a2f5a0d7be74b5578d6d51658a9a38a1117fe3f3",
+      "bytes": 672861,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel. Luz/elemento pequeno com poucos pontos ou pouca área para SIFT em parte dos casos: não declarar alinhamento automático validado. Largura nativa varia 1–2 px; o motor aplica cover comum. Em dimensões diferentes, o alinhamento automático não roda; conferir visualmente nas passagens."
+    },
+    {
+      "numero": 21,
+      "id": "MM-11-Q05",
+      "camada": "ref",
+      "arquivo": "_isaac/bases/MM11M_Q05_ref.png",
+      "referencias": [
+        "_isaac/bases/MM05_Q03_gravura.png"
+      ],
+      "prompt": "Gravura em metal colorida no estilo de Gustave Doré, no mesmo acabamento da imagem de referência de estilo anexada: hachuras finas e cruzadas, contorno firme, textura de papel, luz dourada brilhante, sombras em azul-noturno profundo. Imagem horizontal 16:9, na maior resolução possível. Paleta: azul-noturno #142B49, sombra azul #101B29, âmbar/dourado #D3A15B, marfim #E8DFCF, e a luz principal em marfim luminoso #F6EBD2; vermelho só como acento pontual. Sem texto, números, legenda, moldura, borda, marca-d'água, estilo fotográfico, 3D ou desenho animado. Um único instante parado; o movimento será feito na edição.\n\nMomento: as pessoas vão até a luz. Plano geral, fim de tarde virando noite. Um caminho de terra sai do centro do quadro e segue até o horizonte, onde uma luz marfim serena nasce atrás de colinas baixas (luz a 46% da altura, no centro). No plano médio, sobre o caminho (entre 45% e 60% da altura), uma fila de oito a doze pessoas pequenas, de manto, de costas para nós, algumas levando lamparinas acesas, caminhando em direção à luz; nenhuma figura maior que um oitavo da altura do quadro, sem rostos. Nas laterais do primeiro plano, capim alto e arbustos em silhueta escura. Céu azul-noturno em cima clareando para âmbar no horizonte.\n\nTerço inferior do quadro calmo, escuro e com pouco detalhe (ali fica o palco). Faixa horizontal entre 20% e 36% da altura sem fonte de luz forte atrás (ali entram palavras na edição); a luz principal fica perto do horizonte ou para o lado. Pessoas, se houver, pequenas, de costas ou em silhueta, sem rosto detalhado, sem nudez. Tom reverente, silencioso.\n\nNão incluir: rosto, criança em destaque, figura de Cristo, anjos, animais, texto.\n\nATENÇÃO À ESCALA: todas as pessoas ficam somente no plano médio distante, entre 45% e 60% da altura. A figura mais próxima mede no máximo 9% da altura total da imagem, todas as outras menores. Nenhuma figura grande no primeiro plano. A fila inteira é pequena na paisagem. Sem figura humana abaixo de y=60%.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-67dce2e1-7218-4ab6-b756-f777059d7414.png",
+      "sha256": "01e3846e47e5942a25405cf255411655cfb1e6e9f6b5c41c26d8d2b7a471186b",
+      "bytes": 3816197,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel.",
+      "historico": [
+        {
+          "numero": 21,
+          "id": "MM-11-Q05",
+          "camada": "ref",
+          "arquivo": "_isaac/bases/MM11M_Q05_ref.png",
+          "referencias": [
+            "_isaac/bases/MM05_Q03_gravura.png"
+          ],
+          "prompt": "Gravura em metal colorida no estilo de Gustave Doré, no mesmo acabamento da imagem de referência de estilo anexada: hachuras finas e cruzadas, contorno firme, textura de papel, luz dourada brilhante, sombras em azul-noturno profundo. Imagem horizontal 16:9, na maior resolução possível. Paleta: azul-noturno #142B49, sombra azul #101B29, âmbar/dourado #D3A15B, marfim #E8DFCF, e a luz principal em marfim luminoso #F6EBD2; vermelho só como acento pontual. Sem texto, números, legenda, moldura, borda, marca-d'água, estilo fotográfico, 3D ou desenho animado. Um único instante parado; o movimento será feito na edição.\n\nMomento: as pessoas vão até a luz. Plano geral, fim de tarde virando noite. Um caminho de terra sai do centro do quadro e segue até o horizonte, onde uma luz marfim serena nasce atrás de colinas baixas (luz a 46% da altura, no centro). No plano médio, sobre o caminho (entre 45% e 60% da altura), uma fila de oito a doze pessoas pequenas, de manto, de costas para nós, algumas levando lamparinas acesas, caminhando em direção à luz; nenhuma figura maior que um oitavo da altura do quadro, sem rostos. Nas laterais do primeiro plano, capim alto e arbustos em silhueta escura. Céu azul-noturno em cima clareando para âmbar no horizonte.\n\nTerço inferior do quadro calmo, escuro e com pouco detalhe (ali fica o palco). Faixa horizontal entre 20% e 36% da altura sem fonte de luz forte atrás (ali entram palavras na edição); a luz principal fica perto do horizonte ou para o lado. Pessoas, se houver, pequenas, de costas ou em silhueta, sem rosto detalhado, sem nudez. Tom reverente, silencioso.\n\nNão incluir: rosto, criança em destaque, figura de Cristo, anjos, animais, texto.",
+          "situacao": "gerado; estudo v01, sem aprovação",
+          "dimensoes": [
+            1672,
+            941
+          ],
+          "formato": "PNG",
+          "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-27f7a464-3104-4cce-835e-e3e0e24d07a4.png",
+          "sha256": "02ea500f93497b234ca8ee4053491c91593a0a425f56c90216e25367e5c33317",
+          "bytes": 3446325,
+          "feedback": "Inspeção individual no chat; conferência de recorte/alinhamento pendente.",
+          "arquivo_anterior": "_isaac\\work\\mm11-geracoes-anteriores\\MM11M_Q05_ref.png"
+        }
+      ]
+    },
+    {
+      "numero": 22,
+      "id": "MM-11-Q05",
+      "camada": "fundo",
+      "arquivo": "_isaac/bases/MM11M_Q05_fundo.png",
+      "referencias": [
+        "_isaac/bases/MM11M_Q05_ref.png"
+      ],
+      "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Remova as pessoas e o capim alto e os arbustos das laterais. Continue o caminho vazio, o campo e as colinas no lugar deles, sem buraco.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-760afa63-db0e-49ea-8e0e-914b5de90b14.png",
+      "sha256": "eb8f42d1fb4612b0b4fa8706b6fd71c2fd43c3170a3a7f7f0864d27147ae7e07",
+      "bytes": 3609523,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel."
+    },
+    {
+      "numero": 23,
+      "id": "MM-11-Q05",
+      "camada": "meio",
+      "arquivo": "_isaac/bases/MM11M_Q05_meio.png",
+      "referencias": [
+        "_isaac/bases/MM11M_Q05_ref.png"
+      ],
+      "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Mantenha só a fila de pessoas com as lamparinas (com as chamas), no mesmo lugar e tamanho. Todo o resto da imagem vira verde chapado puro #00FF00, uniforme, sem degradê, sem textura, sem sombra projetada, sem brilho ou reflexo verde no elemento. O elemento fica totalmente preenchido e opaco, sem deixar o verde aparecer entre as hachuras. Contorno limpo, sem fios finos soltos.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-3c95a47f-d21c-49f2-b989-5c14e21d1347.png",
+      "sha256": "2eeaf712b2ca0a4b0edd93c01b8f92057d6d8b15a8004a7d2a43eb652b990ea2",
+      "bytes": 1213869,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel. Luz/elemento pequeno com poucos pontos ou pouca área para SIFT em parte dos casos: não declarar alinhamento automático validado."
+    },
+    {
+      "numero": 24,
+      "id": "MM-11-Q05",
+      "camada": "frente",
+      "arquivo": "_isaac/bases/MM11M_Q05_frente.png",
+      "referencias": [
+        "_isaac/bases/MM11M_Q05_ref.png"
+      ],
+      "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Mantenha só o capim alto e os arbustos das laterais, em massas cheias, sem fios finos. Todo o resto da imagem vira verde chapado puro #00FF00, uniforme, sem degradê, sem textura, sem sombra projetada, sem brilho ou reflexo verde no elemento. O elemento fica totalmente preenchido e opaco, sem deixar o verde aparecer entre as hachuras. Contorno limpo, sem fios finos soltos.\n\nPreserve a vegetação original com TODAS AS HACHURAS DOURADAS E AZUIS, contornos e folhas exatamente como na referência. Silhueta cheia significa opacidade interior, NÃO cor preta lisa. Não converter para vetor, ícone ou desenho plano. Extraia capim e arbustos laterais existentes; não invente folhas maiores. Só troque o fundo por verde puro. Interior das folhas tem o traço original sobre azul opaco.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-c2b1131a-7111-40c9-b6f9-75119fa2e592.png",
+      "sha256": "719b583ae503ed5bebe260920289920d4b2b5fd4d1fcf58c84817b3db7d1b4f9",
+      "bytes": 1864373,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel.",
+      "historico": [
+        {
+          "numero": 24,
+          "id": "MM-11-Q05",
+          "camada": "frente",
+          "arquivo": "_isaac/bases/MM11M_Q05_frente.png",
+          "referencias": [
+            "_isaac/bases/MM11M_Q05_ref.png"
+          ],
+          "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Mantenha só o capim alto e os arbustos das laterais, em massas cheias, sem fios finos. Todo o resto da imagem vira verde chapado puro #00FF00, uniforme, sem degradê, sem textura, sem sombra projetada, sem brilho ou reflexo verde no elemento. O elemento fica totalmente preenchido e opaco, sem deixar o verde aparecer entre as hachuras. Contorno limpo, sem fios finos soltos.",
+          "situacao": "gerado; estudo v01, sem aprovação",
+          "dimensoes": [
+            1672,
+            941
+          ],
+          "formato": "PNG",
+          "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-97c4dd5f-7b84-41a8-8956-b289473af833.png",
+          "sha256": "c0fd887f555e5838590dfa31c21c5442dad4ed875fb63721fc69f6467206fab3",
+          "bytes": 1369740,
+          "feedback": "Inspeção individual no chat; conferência de recorte/alinhamento pendente.",
+          "arquivo_anterior": "_isaac\\work\\mm11-geracoes-anteriores\\MM11M_Q05_frente.png"
+        }
+      ]
+    },
+    {
+      "numero": 25,
+      "id": "MM-11-Q07",
+      "camada": "ref",
+      "arquivo": "_isaac/bases/MM11M_Q07_ref.png",
+      "referencias": [
+        "_isaac/bases/MM05_Q03_gravura.png"
+      ],
+      "prompt": "Gravura em metal colorida no estilo de Gustave Doré, no mesmo acabamento da imagem de referência de estilo anexada: hachuras finas e cruzadas, contorno firme, textura de papel, luz dourada brilhante, sombras em azul-noturno profundo. Imagem horizontal 16:9, na maior resolução possível. Paleta: azul-noturno #142B49, sombra azul #101B29, âmbar/dourado #D3A15B, marfim #E8DFCF, e a luz principal em marfim luminoso #F6EBD2; vermelho só como acento pontual. Sem texto, números, legenda, moldura, borda, marca-d'água, estilo fotográfico, 3D ou desenho animado. Um único instante parado; o movimento será feito na edição.\n\nMomento: uma luz pequena que não se apaga. De noite, um parapeito largo de pedra atravessa o quadro na altura de 58% a 62% (abaixo dele, só a parede de pedra escura e calma). Sobre o parapeito, um pouco à esquerda do centro, uma candeia simples de barro acesa, com chama pequena e halo marfim e âmbar, faíscas mínimas subindo. Além do parapeito, ao longe, uma vila sobre colinas com pontinhos de luz nas janelas, e um céu azul-noturno com estrelas. No alto, nos cantos, ramos de oliveira em silhueta escura. Calma, reverência.\n\nTerço inferior do quadro calmo, escuro e com pouco detalhe (ali fica o palco). Faixa horizontal entre 20% e 36% da altura sem fonte de luz forte atrás (ali entram palavras na edição); a luz principal fica perto do horizonte ou para o lado. Pessoas, se houver, pequenas, de costas ou em silhueta, sem rosto detalhado, sem nudez. Tom reverente, silencioso.\n\nNão incluir: mãos, pessoas, velas modernas, lanternas de metal, texto.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-298e66c5-1250-451a-ab63-45bc5c831c05.png",
+      "sha256": "75d0f999c4709ff8d3210cce35966ecb8d45f6ba8235826083aaa525f05e79e7",
+      "bytes": 3906159,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel."
+    },
+    {
+      "numero": 26,
+      "id": "MM-11-Q07",
+      "camada": "fundo",
+      "arquivo": "_isaac/bases/MM11M_Q07_fundo.png",
+      "referencias": [
+        "_isaac/bases/MM11M_Q07_ref.png"
+      ],
+      "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Remova o parapeito com a candeia e os ramos de oliveira. Continue a vila distante, as colinas e o céu estrelado até a borda de baixo (colinas escuras), sem buraco.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-27b33174-66d2-4e68-ad79-a890576313be.png",
+      "sha256": "afc839be15f0cb9a7e79f5b283758b058c9669e37a62945863978a5bc360225f",
+      "bytes": 3346906,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel."
+    },
+    {
+      "numero": 27,
+      "id": "MM-11-Q07",
+      "camada": "meio",
+      "arquivo": "_isaac/bases/MM11M_Q07_meio.png",
+      "referencias": [
+        "_isaac/bases/MM11M_Q07_ref.png"
+      ],
+      "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Mantenha só o parapeito de pedra com a parede abaixo dele e a candeia de barro apagada (sem chama, sem brilho). Todo o resto da imagem vira verde chapado puro #00FF00, uniforme, sem degradê, sem textura, sem sombra projetada, sem brilho ou reflexo verde no elemento. O elemento fica totalmente preenchido e opaco, sem deixar o verde aparecer entre as hachuras. Contorno limpo, sem fios finos soltos.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1671,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-375f9e30-3161-4048-9fa1-b43277d10b5c.png",
+      "sha256": "b1c7d963385d49c3b796e6d3ac05291fbc1d90ad7e3e6e361cada9572ad690be",
+      "bytes": 2393930,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel. Largura nativa varia 1–2 px; o motor aplica cover comum. Em dimensões diferentes, o alinhamento automático não roda; conferir visualmente nas passagens."
+    },
+    {
+      "numero": 28,
+      "id": "MM-11-Q07",
+      "camada": "frente",
+      "arquivo": "_isaac/bases/MM11M_Q07_frente.png",
+      "referencias": [
+        "_isaac/bases/MM11M_Q07_ref.png"
+      ],
+      "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Mantenha só os ramos de oliveira dos cantos de cima, em silhueta cheia. Todo o resto da imagem vira verde chapado puro #00FF00, uniforme, sem degradê, sem textura, sem sombra projetada, sem brilho ou reflexo verde no elemento. O elemento fica totalmente preenchido e opaco, sem deixar o verde aparecer entre as hachuras. Contorno limpo, sem fios finos soltos.\n\nPreserve TODAS as hachuras originais douradas e azuis dentro dos ramos e azeitonas, nos mesmos contornos e posições. Silhueta cheia significa interior opaco, NÃO preenchimento preto liso. Não fazer vetor ou ícone. Extraia exatamente os ramos originais dos cantos superiores, mantendo cada folha. Só troque o fundo por verde puro.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1671,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-5858378c-d20d-4b0d-ae2e-dfc1e817129a.png",
+      "sha256": "6e1ccede634d6ad3d3f512a55f0a00aaf409d7a78da05a79095a75a00a4cbc48",
+      "bytes": 1516825,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel. Largura nativa varia 1–2 px; o motor aplica cover comum. Em dimensões diferentes, o alinhamento automático não roda; conferir visualmente nas passagens.",
+      "historico": [
+        {
+          "numero": 28,
+          "id": "MM-11-Q07",
+          "camada": "frente",
+          "arquivo": "_isaac/bases/MM11M_Q07_frente.png",
+          "referencias": [
+            "_isaac/bases/MM11M_Q07_ref.png"
+          ],
+          "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Mantenha só os ramos de oliveira dos cantos de cima, em silhueta cheia. Todo o resto da imagem vira verde chapado puro #00FF00, uniforme, sem degradê, sem textura, sem sombra projetada, sem brilho ou reflexo verde no elemento. O elemento fica totalmente preenchido e opaco, sem deixar o verde aparecer entre as hachuras. Contorno limpo, sem fios finos soltos.",
+          "situacao": "gerado; estudo v01, sem aprovação",
+          "dimensoes": [
+            1671,
+            941
+          ],
+          "formato": "PNG",
+          "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-e197c5fb-b1ef-4930-9e1a-486fabad2980.png",
+          "sha256": "a23c288d3a90dc0e473195340089918deae5a0ebd4b279c3216fd0d7fe8e5171",
+          "bytes": 1268573,
+          "feedback": "Inspeção individual no chat; conferência de recorte/alinhamento pendente.",
+          "arquivo_anterior": "_isaac\\work\\mm11-geracoes-anteriores\\MM11M_Q07_frente.png"
+        }
+      ]
+    },
+    {
+      "numero": 29,
+      "id": "MM-11-Q07",
+      "camada": "luz",
+      "arquivo": "_isaac/bases/MM11M_Q07_luz.png",
+      "referencias": [
+        "_isaac/bases/MM11M_Q07_ref.png"
+      ],
+      "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Mantenha só a chama da candeia, o halo marfim e âmbar em volta dela e as faíscas, no mesmo lugar. Todo o resto da imagem vira preto puro #000000, sem textura, sem céu, sem paisagem. Só a luz descrita, no mesmo lugar.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-5ccef65a-d4b9-43bd-841c-af7ae713dd06.png",
+      "sha256": "ba6a7fdac02b5abb8fde1af948b50891205ed85769393d3ba44c64ca1f408b3d",
+      "bytes": 515177,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel. Luz/elemento pequeno com poucos pontos ou pouca área para SIFT em parte dos casos: não declarar alinhamento automático validado."
+    },
+    {
+      "numero": 30,
+      "id": "MM-11-Q02",
+      "camada": "ref",
+      "arquivo": "_isaac/bases/MM11M_Q02_ref.png",
+      "referencias": [
+        "_isaac/bases/MM05_Q03_gravura.png"
+      ],
+      "prompt": "Gravura em metal colorida no estilo de Gustave Doré, no mesmo acabamento da imagem de referência de estilo anexada: hachuras finas e cruzadas, contorno firme, textura de papel, luz dourada brilhante, sombras em azul-noturno profundo. Imagem horizontal 16:9, na maior resolução possível. Paleta: azul-noturno #142B49, sombra azul #101B29, âmbar/dourado #D3A15B, marfim #E8DFCF, e a luz principal em marfim luminoso #F6EBD2; vermelho só como acento pontual. Sem texto, números, legenda, moldura, borda, marca-d'água, estilo fotográfico, 3D ou desenho animado. Um único instante parado; o movimento será feito na edição.\n\nMomento: a criação vista do alto. Grande plano geral de um mirante ao amanhecer: cadeias de montes em camadas que se afastam até o horizonte (a 45% da altura), um vale com um rio claro serpenteando entre eles, névoa leve nos vales. Luz do amanhecer vindo da esquerda, baixa, tocando os cumes de dourado. Ramos de árvore em silhueta escura entram pelos cantos superiores esquerdo e direito. Céu azul no alto, âmbar perto do horizonte.\n\nTerço inferior do quadro calmo, escuro e com pouco detalhe (ali fica o palco). Faixa horizontal entre 20% e 36% da altura sem fonte de luz forte atrás (ali entram palavras na edição); a luz principal fica perto do horizonte ou para o lado. Pessoas, se houver, pequenas, de costas ou em silhueta, sem rosto detalhado, sem nudez. Tom reverente, silencioso.\n\nNão incluir: pessoas, animais em destaque, construções, cachoeira grande, texto.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-e8a02312-edb3-4000-8111-d0b25aa86b93.png",
+      "sha256": "87a3b95bf5643379f43fa606d442c122bc76ac6e0cbf6cec1db6c546bee50ab6",
+      "bytes": 3476472,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel."
+    },
+    {
+      "numero": 31,
+      "id": "MM-11-Q02",
+      "camada": "fundo",
+      "arquivo": "_isaac/bases/MM11M_Q02_fundo.png",
+      "referencias": [
+        "_isaac/bases/MM11M_Q02_ref.png"
+      ],
+      "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Remova as cadeias de montes do plano médio e o vale com o rio, e os ramos dos cantos. Continue o céu e os montes mais distantes até a borda de baixo (encostas distantes com névoa), sem buraco.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1672,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-c405be94-7cdd-4ad5-8610-bebb33899d5a.png",
+      "sha256": "40de75a0d72dd9032a9384eb99d4386745764745fd0f11bfd6236300c6e49410",
+      "bytes": 3125139,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel."
+    },
+    {
+      "numero": 32,
+      "id": "MM-11-Q02",
+      "camada": "meio",
+      "arquivo": "_isaac/bases/MM11M_Q02_meio.png",
+      "referencias": [
+        "_isaac/bases/MM11M_Q02_ref.png"
+      ],
+      "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Mantenha só as cadeias de montes do plano médio e o vale com o rio, até a borda de baixo. Todo o resto da imagem vira verde chapado puro #00FF00, uniforme, sem degradê, sem textura, sem sombra projetada, sem brilho ou reflexo verde no elemento. O elemento fica totalmente preenchido e opaco, sem deixar o verde aparecer entre as hachuras. Contorno limpo, sem fios finos soltos.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1671,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-22fe8ff0-9502-4fa9-9aaf-2301accc3a34.png",
+      "sha256": "073b09b339330517ba0240042c763ea9685dd35e1bb49ea340d8c1a56c128eb8",
+      "bytes": 2272192,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel. Largura nativa varia 1–2 px; o motor aplica cover comum. Em dimensões diferentes, o alinhamento automático não roda; conferir visualmente nas passagens."
+    },
+    {
+      "numero": 33,
+      "id": "MM-11-Q02",
+      "camada": "frente",
+      "arquivo": "_isaac/bases/MM11M_Q02_frente.png",
+      "referencias": [
+        "_isaac/bases/MM11M_Q02_ref.png"
+      ],
+      "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Mantenha só os ramos de árvore dos cantos de cima, em silhueta cheia. Todo o resto da imagem vira verde chapado puro #00FF00, uniforme, sem degradê, sem textura, sem sombra projetada, sem brilho ou reflexo verde no elemento. O elemento fica totalmente preenchido e opaco, sem deixar o verde aparecer entre as hachuras. Contorno limpo, sem fios finos soltos.\n\nPreserve TODAS as hachuras originais douradas e azuis dentro dos ramos, nos mesmos contornos e posições. Silhueta cheia significa interior opaco, NÃO preenchimento preto liso. Não fazer vetor ou ícone. Extraia exatamente os ramos originais dos cantos superiores, mantendo as folhas. Só troque o fundo por verde puro.",
+      "situacao": "gerado; estudo v01, sem aprovação",
+      "dimensoes": [
+        1671,
+        941
+      ],
+      "formato": "PNG",
+      "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-e80c4c68-21d7-4ca8-b291-fd2d3a2ad96c.png",
+      "sha256": "70aef8376466329ccdfdba8ba43451f69ce43a250df640d459c17a3ceb0f93a5",
+      "bytes": 1510251,
+      "feedback": "Inspeção individual e folha de recorte do conjunto realizadas; sem verde chapado visível na composição, mantendo hachuras e plano inferior calmo. Estudo sem aprovação artística/LED; geometria generativa não é registro pixel a pixel. Largura nativa varia 1–2 px; o motor aplica cover comum. Em dimensões diferentes, o alinhamento automático não roda; conferir visualmente nas passagens.",
+      "historico": [
+        {
+          "numero": 33,
+          "id": "MM-11-Q02",
+          "camada": "frente",
+          "arquivo": "_isaac/bases/MM11M_Q02_frente.png",
+          "referencias": [
+            "_isaac/bases/MM11M_Q02_ref.png"
+          ],
+          "prompt": "Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Mantenha só os ramos de árvore dos cantos de cima, em silhueta cheia. Todo o resto da imagem vira verde chapado puro #00FF00, uniforme, sem degradê, sem textura, sem sombra projetada, sem brilho ou reflexo verde no elemento. O elemento fica totalmente preenchido e opaco, sem deixar o verde aparecer entre as hachuras. Contorno limpo, sem fios finos soltos.",
+          "situacao": "gerado; estudo v01, sem aprovação",
+          "dimensoes": [
+            1672,
+            941
+          ],
+          "formato": "PNG",
+          "origem_ferramenta": "C:\\Users\\is4c3\\.codex\\generated_images\\01a224a7-2360-7591-a726-9662113fbed9\\exec-2e3ff79e-6dd1-4259-bfd8-cc14946e4553.png",
+          "sha256": "67594e64d107af2c617cc9670de65401f26bc61ddc05aa07192e2f88c383a68d",
+          "bytes": 1292549,
+          "feedback": "Inspeção individual no chat; conferência de recorte/alinhamento pendente.",
+          "arquivo_anterior": "_isaac\\work\\mm11-geracoes-anteriores\\MM11M_Q02_frente.png"
+        }
+      ]
+    }
+  ],
+  "verificacao": {
+    "arquivos": 33,
+    "composicoes": 8,
+    "camadas": 25,
+    "bytes": 76783402,
+    "resolucoes_nativas": [
+      [
+        1670,
+        941
+      ],
+      [
+        1671,
+        941
+      ],
+      [
+        1672,
+        941
+      ]
+    ],
+    "motor": "script local mm11_musica_v01.py preservado; modos explícitos apenas no JSON local; comparação antes/depois confirma tempos preservados",
+    "estado_final": "pasta das imagens: C:\\Users\\is4c3\\Documents\\Musical-Hesed-GET\\_isaac\\bases\nQ01    0.0-  33.3 s  ref:OK fundo:OK meio:OK frente:OK                            -> composição em camadas\n      MM11M_Q01_fundo.png: opaca\n      MM11M_Q01_meio.png: chroma; já alinhada (84 pares)\n      MM11M_Q01_frente.png: screen; sem área para alinhar\nQ02   33.3-  48.6 s  ref:OK fundo:OK meio:OK frente:OK                            -> composição em camadas\n      MM11M_Q02_fundo.png: opaca\n      MM11M_Q02_meio.png: chroma\n      MM11M_Q02_frente.png: chroma\nQ03   48.6-  63.9 s  ref:OK fundo:OK meio:OK frente:OK luz:OK                     -> composição em camadas\n      MM11M_Q03_fundo.png: opaca\n      MM11M_Q03_meio.png: chroma; já alinhada (184 pares)\n      MM11M_Q03_frente.png: chroma; já alinhada (130 pares)\n      MM11M_Q03_luz.png: screen; alinhada (escala 0.9966, desloc centro +3.0,-0.1 px, 12 pares)\nQ04   63.9-  87.0 s  ref:OK fundo:OK meio:OK(Q03) frente:OK(Q03) luz:OK           -> composição em camadas\n      MM11M_Q04_fundo.png: opaca\n      MM11M_Q03_meio.png: chroma\n      MM11M_Q03_frente.png: chroma\n      MM11M_Q04_luz.png: screen\nQ05   87.0- 117.7 s  ref:OK fundo:OK meio:OK frente:OK                            -> composição em camadas\n      MM11M_Q05_fundo.png: opaca\n      MM11M_Q05_meio.png: chroma; sem área para alinhar\n      MM11M_Q05_frente.png: chroma; já alinhada (70 pares)\nQ06  117.7- 148.4 s  ref:OK fundo:OK meio:OK frente:OK                            -> composição em camadas\n      MM11M_Q06_fundo.png: opaca\n      MM11M_Q06_meio.png: chroma; já alinhada (325 pares)\n      MM11M_Q06_frente.png: screen; sem área para alinhar\nQ07  148.4- 171.5 s  ref:OK fundo:OK meio:OK frente:OK luz:OK                     -> composição em camadas\n      MM11M_Q07_fundo.png: opaca\n      MM11M_Q07_meio.png: chroma\n      MM11M_Q07_frente.png: chroma\n      MM11M_Q07_luz.png: screen; poucos pontos (sem alinhamento)\nQ08  171.5- 218.0 s  ref:OK fundo:OK meio:OK frente:OK(Q03) luz:OK                -> composição em camadas\n      MM11M_Q08_fundo.png: opaca\n      MM11M_Q08_meio.png: chroma; já alinhada (306 pares)\n      MM11M_Q03_frente.png: chroma\n      MM11M_Q08_luz.png: screen\n",
+    "recortes": [
+      "Q01",
+      "Q02",
+      "Q03",
+      "Q04",
+      "Q05",
+      "Q06",
+      "Q07",
+      "Q08"
+    ],
+    "stills_s": [
+      20,
+      40,
+      60,
+      75,
+      100,
+      130,
+      160,
+      190,
+      217
+    ],
+    "limites": [
+      "Sem MP4 novo e sem teste em movimento/áudio nesta rodada.",
+      "Sem master confirmado, sincronismo, aprovação artística ou LED.",
+      "Algumas camadas pequenas/luminosas não têm pontos suficientes para alinhamento; algumas diferem 1–2 px na largura nativa.",
+      "Revisar em movimento a continuidade dos planos compartilhados e o feixe de Q03 atrás da cartela; os stills não validam ritmo."
+    ]
+  }
+}

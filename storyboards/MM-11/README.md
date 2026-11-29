@@ -35,3 +35,10 @@ Como preencher: [storyboards/README.md](../README.md).
 
 ## Notas e feedback
 
+## Estudos em gravura e camadas · 28/11/2026
+
+Cena 5 · MM-11 · Luz do Mundo · Isaac. Foram produzidos 33 PNGs de estudo, com ImageGen integrado, seguindo o pedido local `PROMPTS-GPT-MM11-MUSICA.md`: oito composições e 25 camadas. Arquivos em `_isaac/bases/MM11M_Qxx_*.png`, com os nomes explicitamente solicitados para o motor local. Referências aprovadas preservadas; nenhuma imagem-base foi ampliada para simular 4K.
+
+[Registro de prompts, referências reais, dimensões, hashes e revisões](gravura-2026-11-28/prompts-e-resultados.json) · [Resumo da rodada](gravura-2026-11-28/README.md) · [Briefings dos oito quadros](../briefings-dos-quadros.md#mm-11--luz-do-mundo--estudos-locais-em-camadas--28112026).
+
+A entrada continua após Mari dizer que Ele nos trouxe para a luz, recebendo MM-10-Q12. A saída devolve a cozinha noturna à direita/preto à esquerda antes de Maria/anjo e José/anjo. Q03/Q04/Q08 compartilham o vale; Q01/Q06 compartilham a Terra. Conceito e acento marfim luminoso permanecem propostas; D-63 aprova o estilo e D-65 não aprova substituto para o mundinho. Tempos locais provisórios, sem master confirmado, aceite artístico individual ou teste LED. Esta entrega é de imagens; não constitui vídeo final.

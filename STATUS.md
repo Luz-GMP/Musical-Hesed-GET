@@ -1,5 +1,7 @@
 # Status da produção
 
+**MM-11 · 28/11/2026 · Codex:** 33 imagens de estudo geradas (oito composições e 25 camadas), com conferência de recortes e stills; conceito, master, montagem e LED pendentes. [Registro](storyboards/MM-11/gravura-2026-11-28/README.md).
+
 **Cena 5 · MM-10/MM-11 · 28/11/2026 · Codex:** “mundinho” desconsiderado temporariamente por pedido do usuário ([D-65](docs/decisoes.md)); identificar depois, sem bloquear a montagem ou a continuidade. A música e a volta à cozinha permanecem.
 
 **Brilha Tua Luz · Cena 8 · 28/11/2026 · Codex:** [três bases de estudo v01](storyboards/Brilha-Tua-Luz/estudo-v01/README.md) geradas e inspecionadas para Victor; seleção artística, master, montagem e LED pendentes.
@@ -34,7 +36,7 @@ Cada pessoa atualiza **a própria linha** quando muda de etapa. Na dúvida sobre
 | MM-08 | Maravilhosa Graça / Goel (arquivo) | 4 | Isaac | ⬜ | - | Localizar material bruto de Goel | P-03 |
 | MM-09 | Profetas (loop) | 5 | Isaac | 🎨 | novo estudo v03 | Revisar [nova proposta](<storyboards/MM-09/STB MM09.jpg>): anúncio, espera e crença/dúvida; versões antigas excluídas (D-27) | - |
 | MM-10 | Cristo eterno / universo | 5 | Isaac | 🎨 | [Q12 estrela · estudo 28/11](storyboards/estudos-2026-11-28/README.md) | Isaac/direção comparam disco e estrela com a fala real; disco preservado; sem depender do mundinho (D-65) | Aprovação da direção (estilo gravura) |
-| MM-11 | Luz do Mundo (playback) | 5 | Isaac | ⬜ | - | Mapear a faixa e seguir a montagem sem o mundinho (D-65); nenhum novo aceite | P-02 (audio master); P-10 apenas acompanhamento, sem bloqueio |
+| MM-11 | Luz do Mundo (playback) | 5 | Isaac | 🧪 | [33 PNGs de estudo em gravura/camadas](storyboards/MM-11/gravura-2026-11-28/README.md), 28/11; recortes e stills conferidos; arquivos locais, sem MP4 novo | Revisar conceito, transições em movimento e sincronismo no master; seguir sem mundinho (D-65) | P-02 (audio master); P-10 apenas acompanhamento; revisão artística e LED |
 | MM-12 | Viagem a Belém e chegada ao abrigo | 6–7 | Victor | 🔗 | v05 · oito pilhas 2.5D em revisão | [Revisar Etapa 2](storyboards/MM-12/pacote-2p5d-codex-v05/etapa-2-revisao.md), conferir o céu de Isaac e ensaiar a passagem para a Cena 7 | P-01, P-12, P-13 e P-17 |
 | MM-13 | Noite, estrela e pastores | 5 | Isaac | ⬜ | referências da MM-13 | Preparar Ó Noite Santa na Cena 5 e indicar o último céu a Victor. A imagem de anjos da revisão 11 fica na Cena 7. | Luz a validar no ensaio |
 | MM-14 | Recapitulação na casa | 8 | Victor | 🎨 | Panorâmica noturna iluminada da casa | Sustentar a casa vazia para as seis ações feitas pelas atrizes. Em seguida, retomar o nascimento e passar aos atos da MM-15. | Deixas com o elenco |
