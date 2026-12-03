@@ -35,6 +35,8 @@ Como preencher: [storyboards/README.md](../README.md).
 
 ## Notas e feedback
 
+
+
 ## Estudos em gravura e camadas · 28/11/2026
 
 Cena 5 · MM-11 · Luz do Mundo · Isaac. Foram produzidos 33 PNGs de estudo, com ImageGen integrado, seguindo o pedido local `PROMPTS-GPT-MM11-MUSICA.md`: oito composições e 25 camadas. Arquivos em `_isaac/bases/MM11M_Qxx_*.png`, com os nomes explicitamente solicitados para o motor local. Referências aprovadas preservadas; nenhuma imagem-base foi ampliada para simular 4K.
