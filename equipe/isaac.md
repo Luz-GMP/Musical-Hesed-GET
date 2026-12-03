@@ -22,11 +22,11 @@ Abra [Cena 4](../guias/cena-a-cena/cena-04.md) para conferir as falas e imagens.
 
 ### 5. Da visão de Mari a Ó Noite Santa
 
-Entre na imaginação de Mari na MM-09, passe dos profetas ao universo na MM-10 e ao mundinho em Luz do Mundo (MM-11). Volte à cozinha antes dos focos de Maria/anjo e José/anjo. Em Ó Noite Santa (MM-13), experimente campo → estrela → pastores → estrela. Mostre o último céu a Eduardo para a viagem da Cena 6.
+Entre na imaginação de Mari na MM-09, passe dos profetas ao universo na MM-10 e siga para Luz do Mundo (MM-11), sem o “mundinho” por ora (D-65); não aguarde sua identificação para montar. Volte à cozinha antes dos focos de Maria/anjo e José/anjo. Em Ó Noite Santa (MM-13), experimente campo → estrela → pastores → estrela. Mostre o último céu a Eduardo para a viagem da Cena 6.
 
 Abra [Cena 5](../guias/cena-a-cena/cena-05.md) para conferir as falas e imagens. As referências são [MM-09](../storyboards/MM-09/README.md) · [MM-10](../storyboards/MM-10/README.md) · [MM-11](../storyboards/MM-11/README.md) · [MM-13](../storyboards/MM-13/README.md).
 
-- [ ] Registrar versão, link e deixa da cena na [linha de acompanhamento](../STATUS.md#fila-das-nove-cenas). Voltar à cozinha após o mundinho. Mostrar o último céu a Eduardo.
+- [ ] Registrar versão, link e deixa da cena na [linha de acompanhamento](../STATUS.md#fila-das-nove-cenas). Voltar à cozinha após Luz do Mundo; sem depender do mundinho (D-65). Mostrar o último céu a Eduardo.
 
 ## Entregar à operação
 

@@ -1,5 +1,7 @@
 # Storyboard · MM-04 · Criação perfeita (loop)
 
+**Estudos em gravura · 28/11/2026:** [seis paisagens geradas, prompts e arquivos locais](gravura-2026-11-28/README.md), conforme D-63. Usuário confirmou sem pessoas: trechos locais Q06/Q07 usam o jardim. Bases nativas 1672 × 941; revisão individual da direção e teste LED pendentes. A saída vigente continua sendo o retorno à cozinha no fim da música, antes da queda.
+
 **Uso no espetáculo.** [Cena 3](../../guias/cena-a-cena/cena-03.md) reúne a fala de entrada, o que o palco faz e até quando sustentar esta imagem. [Roteiro de montagem do telão](../../guias/cena-a-cena/pdf/HESED-roteiro-de-montagem.pdf), página 4.
 
 **Distribuição vigente · 19/11/2026.** Victor fecha as Cenas 1, 2 e 9. Isaac fecha as Cenas 3, 4 e 5. Eduardo (Dudu) fecha as Cenas 6, 7 e 8. Cada pessoa prepara e entrega suas cenas diretamente à operação. A MM-16 é integralmente de Victor. As músicas em ajuste por Isaac seguem a partir das versões existentes. [Guia de execução por pessoa](../../guias/cena-a-cena/quem-faz-as-musicas.md)
