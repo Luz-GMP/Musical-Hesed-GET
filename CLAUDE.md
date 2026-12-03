@@ -12,6 +12,10 @@ Filas de execução dos responsáveis: [Victor · cenas 1, 2 e 6 a 9](equipe/vic
 
 Para produção audiovisual do HESED, carregue `ai-filmmaker` pela [entrada Claude Code](.claude/skills/ai-filmmaker/SKILL.md), que encaminha ao pacote compartilhado do projeto.
 
+## Cena 5 · atualização de 28/11/2026
+
+**Atualização · 28/11/2026 · D-65:** desconsiderar o vídeo chamado “mundinho” até que seja identificado. A ausência desse arquivo não bloqueia a preparação e a montagem da MM-11, a passagem da MM-10 ou o restante da Cena 5. Luz do Mundo e seu código MM-11 permanecem; a identificação fica apenas como acompanhamento, sem exigência de substituto visual nesta decisão. Consulte [D-65](docs/decisoes.md), [P-10](docs/pendencias.md) e a [ficha da Cena 5](guias/cena-a-cena/cena-05.md).
+
 ## Atualização conciliada em 16/11/2026
 
 Antes de trabalhar em MM-01/MM-02 ou nos gatilhos do espetáculo, ler [produção local de Victor](docs/producao-victor/README.md), [plano das nove cenas](docs/plano-ajustes-2026-11-16.md), [decisões D-52–D-57](docs/decisoes.md) e [STATUS.md](STATUS.md). Esses registros incorporam a abertura interna/teletransporte de MM01, os cinco highlights MM02 aprovados e o feedback posterior da produção. O corredor V13/costas e o exterior V06 têm funções diferentes e são preservados; a vinheta V07 e a abertura V04 ainda são prévias. Não regerar aprovados, inferir aceite técnico LED ou seguir isoladamente descrições antigas de produção não iniciada. Vídeos/áudios/editáveis pesados continuam fora do Git; consultar o manifesto e P-13.

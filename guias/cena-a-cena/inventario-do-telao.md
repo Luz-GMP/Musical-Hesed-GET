@@ -15,7 +15,7 @@
 | [4](cena-04.md) | Maravilhosa Graça · Julia Vitória · cortes de Goel | MM-08 | Música | Isaac |
 | [5](cena-05.md) | A visão dos profetas | MM-09 | Cena | Isaac |
 | [5](cena-05.md) | Cristo eterno · universo | MM-10 | Cena | Isaac |
-| [5](cena-05.md) | Luz do Mundo · mundinho | MM-11 | Música | Isaac |
+| [5](cena-05.md) | Luz do Mundo | MM-11 | Música | Isaac |
 | [5](cena-05.md) | Ó Noite Santa · noite, estrela e pastores | MM-13 | Música | Isaac |
 | [6](cena-06.md) | Viagem a Belém e chegada ao abrigo | MM-12 | Cena | Victor |
 | [7](cena-07.md) | Santo pra Sempre · gerações louvando | MM-17 proposto | Música | Victor |

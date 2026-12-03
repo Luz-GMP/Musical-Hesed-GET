@@ -603,7 +603,7 @@ As oito placas foram geradas em **1672×941** e exportadas em **3840×2160**, PN
 
 #### Estudo adicional · MM-10-Q12 · 28/11/2026
 
-Pedido local de Isaac, executado por Codex; proposta sem aprovação. Alternativa de estrela pequena de quatro pontas, preservando o disco atual. Q12 acompanha a fala de João 1 e entrega ao mundinho MM-11, arquivo ainda não identificado (P-10). A escolha disco/estrela depende de Isaac/direção e não será registrada como decisão aprovada.
+Pedido local de Isaac, executado por Codex; proposta sem aprovação. Alternativa de estrela pequena de quatro pontas, preservando o disco atual. Q12 acompanha a fala de João 1 e entrega à MM-11. Por D-65 (28/11), seguir sem o “mundinho” até identificá-lo; P-10 fica como acompanhamento e não bloqueia Q12, MM-11 ou Cena 5. A escolha disco/estrela depende de Isaac/direção e não será registrada como decisão aprovada.
 
 Referências na ordem: storyboards/_gravura-ensaio/MM-10/MM10-Q12-gravura.png, _isaac/bases/MM05_Q03_gravura.png. Fontes documentais: as mesmas da rodada MM-06 registrada abaixo, mais o contrato e quadros vizinhos desta peça.
 
@@ -2179,3 +2179,136 @@ Composição Q03: preservar os mesmos três planos de papel azul, a crista diago
 
 
 **Geração Q03 e fechamento da rodada · 28/11:** três PNGs criados e inspecionados, 1672 × 941, 1672 × 941, 1672 × 941. Sem ampliação para simular 4K. Q03 preserva o motivo e abre luz nas bordas inferiores, sem personagens nem texto. Os arquivos completos, SHA-256, referências e prompts reais estão no [registro](Brilha-Tua-Luz/estudo-v01/registro-geracao.json). As cópias JPEG são apenas consulta. Estudo para revisão da direção, sem animação, áudio, MP4 ou sincronismo nesta entrega. Pequenas mudanças de dobras impedem tratar os três arquivos como frames geometricamente registrados; na animação, preferir derivar máscaras/luz do piloto e testar as passagens. A saída exata para a matriz comum da MM-16 depende de recuperar aquele PNG existente. P-08/P-18 continuam abertas.
+
+
+## MM-11 · Luz do Mundo · estudos locais em camadas · 28/11/2026
+
+Responsável: Isaac, Cena 5. Proposta visual do plano local, executada a pedido do usuário. D-63 rege o acabamento; D-65 permite seguir sem mundinho e não aprova substituto. Função: transformação simbólica para playback; elenco/dança no palco com luz branca, sem duplicar Maria, José ou anjos. Recebe MM-10-Q12 na fala de Mari “nos trouxe pra Luz”; termina retornando à cozinha à direita/preto à esquerda antes dos focos. Tempos do JSON local são hipóteses de ensaio, não master nem alinhamento confirmado. Divergência abstrato/figurativo continua em P-10; pessoas pequenas apenas em Q05, como estudo solicitado. Sem aprovação artística ou técnica.
+
+Paleta: azul-noturno #142B49, sombra #101B29, âmbar #D3A15B, marfim #E8DFCF, acento proposto marfim luminoso #F6EBD2. Gravura em metal colorida, hachura fina/cruzada e papel. Terço inferior calmo; faixa 20–36% da altura livre de foco forte, exceto sol lateral de Q08 conforme pedido. Movimento e efeitos são da edição, separados dos instantes estáticos. Referências e prompts integrais de cada camada: [registro](MM-11/gravura-2026-11-28/prompts-e-resultados.json). Nenhuma imagem existente foi substituída.
+
+### MM-11-Q01 · O Verbo, antes de tudo
+
+- **Situação/função:** estudo v01, transformação simbólica sob a música; sem pessoas no telão.
+- **Imagem-base, composição, luz e restrições (prompt preparado):**
+
+> Gravura em metal colorida no estilo de Gustave Doré, no mesmo acabamento da imagem de referência de estilo anexada: hachuras finas e cruzadas, contorno firme, textura de papel, luz dourada brilhante, sombras em azul-noturno profundo. Imagem horizontal 16:9, na maior resolução possível. Paleta: azul-noturno #142B49, sombra azul #101B29, âmbar/dourado #D3A15B, marfim #E8DFCF, e a luz principal em marfim luminoso #F6EBD2; vermelho só como acento pontual. Sem texto, números, legenda, moldura, borda, marca-d'água, estilo fotográfico, 3D ou desenho animado. Um único instante parado; o movimento será feito na edição.
+>
+> Momento: antes de tudo, a Palavra. Mesma curva da Terra e mesmo céu estrelado da imagem 1, mas visto um pouco mais de longe: a curva da Terra ocupa a metade de baixo do quadro, escura, em azul-noturno com nuvens apenas sugeridas; o horizonte sobe do canto esquerdo (a 58% da altura) até o centro (a 48%) e desce ao canto direito. Logo acima do horizonte, no centro, uma luz pequena e serena (estrela de quatro pontas de raios finos, ou o mesmo disco da imagem 1 bem menor), marfim luminoso com halo âmbar contido. Céu azul-noturno profundo com poucas estrelas e véus de névoa clara nos dois cantos de cima. Silêncio, imensidão.
+>
+> Terço inferior do quadro calmo, escuro e com pouco detalhe (ali fica o palco). Faixa horizontal entre 20% e 36% da altura sem fonte de luz forte atrás (ali entram palavras na edição); a luz principal fica perto do horizonte ou para o lado. Pessoas, se houver, pequenas, de costas ou em silhueta, sem rosto detalhado, sem nudez. Tom reverente, silencioso.
+>
+> Não incluir: pessoas, figura de Cristo, planetas extras, satélites, cidades acesas, texto.
+
+- **Tempo:** 0–33,3 s, PROVISÓRIO, fonte `_isaac/edicao/MM11_letra_refroes_tempos.json`; conferir no master.
+- **Animação/continuidade:** parallax diferencial por planos; Q01/Q06 preservam Terra/câmera, Q03/Q04/Q08 preservam vale/aldeias/oliveiras; Q07 sustenta chama pequena; Q08 recolhe luz à direita antes da cozinha. Efeitos e sincronismo na edição, não impressos nas bases.
+- **Camadas e referências:** `_isaac/bases/MM11M_Q01_ref.png`, `_isaac/bases/MM11M_Q01_fundo.png`, `_isaac/bases/MM11M_Q01_meio.png`, `_isaac/bases/MM11M_Q01_frente.png`. Referências reais e prompts de cada edição no registro ligado acima.
+- **Resultado:** imagens geradas e inspecionadas, estudo v01. Dimensões nativas 1670–1672 × 941, SHA-256, prompts efetivos, revisões e limites no registro. Folhas de recorte e stills conferidos no motor local; não equivale a teste em movimento ou aprovação. Nomes locais explicitamente solicitados, sem competir com referência oficial.
+
+### MM-11-Q02 · Tudo foi feito por meio dele
+
+- **Situação/função:** estudo v01, transformação simbólica sob a música; sem pessoas no telão.
+- **Imagem-base, composição, luz e restrições (prompt preparado):**
+
+> Gravura em metal colorida no estilo de Gustave Doré, no mesmo acabamento da imagem de referência de estilo anexada: hachuras finas e cruzadas, contorno firme, textura de papel, luz dourada brilhante, sombras em azul-noturno profundo. Imagem horizontal 16:9, na maior resolução possível. Paleta: azul-noturno #142B49, sombra azul #101B29, âmbar/dourado #D3A15B, marfim #E8DFCF, e a luz principal em marfim luminoso #F6EBD2; vermelho só como acento pontual. Sem texto, números, legenda, moldura, borda, marca-d'água, estilo fotográfico, 3D ou desenho animado. Um único instante parado; o movimento será feito na edição.
+>
+> Momento: a criação vista do alto. Grande plano geral de um mirante ao amanhecer: cadeias de montes em camadas que se afastam até o horizonte (a 45% da altura), um vale com um rio claro serpenteando entre eles, névoa leve nos vales. Luz do amanhecer vindo da esquerda, baixa, tocando os cumes de dourado. Ramos de árvore em silhueta escura entram pelos cantos superiores esquerdo e direito. Céu azul no alto, âmbar perto do horizonte.
+>
+> Terço inferior do quadro calmo, escuro e com pouco detalhe (ali fica o palco). Faixa horizontal entre 20% e 36% da altura sem fonte de luz forte atrás (ali entram palavras na edição); a luz principal fica perto do horizonte ou para o lado. Pessoas, se houver, pequenas, de costas ou em silhueta, sem rosto detalhado, sem nudez. Tom reverente, silencioso.
+>
+> Não incluir: pessoas, animais em destaque, construções, cachoeira grande, texto.
+
+- **Tempo:** 33,3–48,6 s, PROVISÓRIO, fonte `_isaac/edicao/MM11_letra_refroes_tempos.json`; conferir no master.
+- **Animação/continuidade:** parallax diferencial por planos; Q01/Q06 preservam Terra/câmera, Q03/Q04/Q08 preservam vale/aldeias/oliveiras; Q07 sustenta chama pequena; Q08 recolhe luz à direita antes da cozinha. Efeitos e sincronismo na edição, não impressos nas bases.
+- **Camadas e referências:** `_isaac/bases/MM11M_Q02_ref.png`, `_isaac/bases/MM11M_Q02_fundo.png`, `_isaac/bases/MM11M_Q02_meio.png`, `_isaac/bases/MM11M_Q02_frente.png`. Referências reais e prompts de cada edição no registro ligado acima.
+- **Resultado:** imagens geradas e inspecionadas, estudo v01. Dimensões nativas 1670–1672 × 941, SHA-256, prompts efetivos, revisões e limites no registro. Folhas de recorte e stills conferidos no motor local; não equivale a teste em movimento ou aprovação. Nomes locais explicitamente solicitados, sem competir com referência oficial.
+
+### MM-11-Q03 · A luz nas trevas
+
+- **Situação/função:** estudo v01, transformação simbólica sob a música; sem pessoas no telão.
+- **Imagem-base, composição, luz e restrições (prompt preparado):**
+
+> Gravura em metal colorida no estilo de Gustave Doré, no mesmo acabamento da imagem de referência de estilo anexada: hachuras finas e cruzadas, contorno firme, textura de papel, luz dourada brilhante, sombras em azul-noturno profundo. Imagem horizontal 16:9, na maior resolução possível. Paleta: azul-noturno #142B49, sombra azul #101B29, âmbar/dourado #D3A15B, marfim #E8DFCF, e a luz principal em marfim luminoso #F6EBD2; vermelho só como acento pontual. Sem texto, números, legenda, moldura, borda, marca-d'água, estilo fotográfico, 3D ou desenho animado. Um único instante parado; o movimento será feito na edição.
+>
+> Momento: o mundo em trevas, esperando a luz. Grande plano geral de um vale ao nível de um mirante, de noite. Ao fundo, montes baixos sob um céu pesado de nuvens escuras em azul-noturno, uma pequena abertura nas nuvens no alto, no centro. No plano médio (entre 40% e 62% da altura), colinas suaves com três pequenas aldeias de casas de pedra e telhado plano, todas apagadas, em silhueta azul-noturno com contorno frio. Nas laterais, no primeiro plano, oliveiras e arbustos em silhueta escura subindo pelas bordas esquerda e direita (não no centro). Do alto, pela abertura das nuvens, um feixe estreito de luz marfim desce até a aldeia do centro. Escuro, mas com detalhe em tudo (nunca preto chapado).
+>
+> Terço inferior do quadro calmo, escuro e com pouco detalhe (ali fica o palco). Faixa horizontal entre 20% e 36% da altura sem fonte de luz forte atrás (ali entram palavras na edição); a luz principal fica perto do horizonte ou para o lado. Pessoas, se houver, pequenas, de costas ou em silhueta, sem rosto detalhado, sem nudez. Tom reverente, silencioso.
+>
+> Não incluir: pessoas, animais, fogo, tochas, lua cheia, texto.
+
+- **Tempo:** 48,6–63,9 s, PROVISÓRIO, fonte `_isaac/edicao/MM11_letra_refroes_tempos.json`; conferir no master.
+- **Animação/continuidade:** parallax diferencial por planos; Q01/Q06 preservam Terra/câmera, Q03/Q04/Q08 preservam vale/aldeias/oliveiras; Q07 sustenta chama pequena; Q08 recolhe luz à direita antes da cozinha. Efeitos e sincronismo na edição, não impressos nas bases.
+- **Camadas e referências:** `_isaac/bases/MM11M_Q03_ref.png`, `_isaac/bases/MM11M_Q03_fundo.png`, `_isaac/bases/MM11M_Q03_meio.png`, `_isaac/bases/MM11M_Q03_frente.png`, `_isaac/bases/MM11M_Q03_luz.png`. Referências reais e prompts de cada edição no registro ligado acima.
+- **Resultado:** imagens geradas e inspecionadas, estudo v01. Dimensões nativas 1670–1672 × 941, SHA-256, prompts efetivos, revisões e limites no registro. Folhas de recorte e stills conferidos no motor local; não equivale a teste em movimento ou aprovação. Nomes locais explicitamente solicitados, sem competir com referência oficial.
+
+### MM-11-Q04 · A luz se espalha
+
+- **Situação/função:** estudo v01, transformação simbólica sob a música; sem pessoas no telão.
+- **Imagem-base, composição, luz e restrições (prompt preparado):**
+
+> Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Momento: a luz se espalha. O mesmo vale, as mesmas aldeias, as mesmas oliveiras, mas agora é madrugada: as nuvens se abrem, o céu clareia em azul para âmbar perto do horizonte, e todas as janelas, portas e lamparinas das três aldeias estão acesas em âmbar e marfim, com reflexo suave nas paredes. Sem feixe de luz do alto. Terço inferior do quadro calmo, escuro e com pouco detalhe (ali fica o palco). Faixa horizontal entre 20% e 36% da altura sem fonte de luz forte atrás (ali entram palavras na edição); a luz principal fica perto do horizonte ou para o lado. Pessoas, se houver, pequenas, de costas ou em silhueta, sem rosto detalhado, sem nudez. Tom reverente, silencioso.
+
+- **Tempo:** 63,9–87 s, PROVISÓRIO, fonte `_isaac/edicao/MM11_letra_refroes_tempos.json`; conferir no master.
+- **Animação/continuidade:** parallax diferencial por planos; Q01/Q06 preservam Terra/câmera, Q03/Q04/Q08 preservam vale/aldeias/oliveiras; Q07 sustenta chama pequena; Q08 recolhe luz à direita antes da cozinha. Efeitos e sincronismo na edição, não impressos nas bases.
+- **Camadas e referências:** `_isaac/bases/MM11M_Q04_ref.png`, `_isaac/bases/MM11M_Q04_fundo.png`, `_isaac/bases/MM11M_Q04_luz.png`. Q04 reutiliza meio/frente do Q03. Referências reais e prompts de cada edição no registro ligado acima.
+- **Resultado:** imagens geradas e inspecionadas, estudo v01. Dimensões nativas 1670–1672 × 941, SHA-256, prompts efetivos, revisões e limites no registro. Folhas de recorte e stills conferidos no motor local; não equivale a teste em movimento ou aprovação. Nomes locais explicitamente solicitados, sem competir com referência oficial.
+
+### MM-11-Q05 · Vida e luz para as pessoas
+
+- **Situação/função:** estudo v01, transformação simbólica sob a música; pessoas pequenas de costas opcionais nesta proposta, sem rostos.
+- **Imagem-base, composição, luz e restrições (prompt preparado):**
+
+> Gravura em metal colorida no estilo de Gustave Doré, no mesmo acabamento da imagem de referência de estilo anexada: hachuras finas e cruzadas, contorno firme, textura de papel, luz dourada brilhante, sombras em azul-noturno profundo. Imagem horizontal 16:9, na maior resolução possível. Paleta: azul-noturno #142B49, sombra azul #101B29, âmbar/dourado #D3A15B, marfim #E8DFCF, e a luz principal em marfim luminoso #F6EBD2; vermelho só como acento pontual. Sem texto, números, legenda, moldura, borda, marca-d'água, estilo fotográfico, 3D ou desenho animado. Um único instante parado; o movimento será feito na edição.
+>
+> Momento: as pessoas vão até a luz. Plano geral, fim de tarde virando noite. Um caminho de terra sai do centro do quadro e segue até o horizonte, onde uma luz marfim serena nasce atrás de colinas baixas (luz a 46% da altura, no centro). No plano médio, sobre o caminho (entre 45% e 60% da altura), uma fila de oito a doze pessoas pequenas, de manto, de costas para nós, algumas levando lamparinas acesas, caminhando em direção à luz; nenhuma figura maior que um oitavo da altura do quadro, sem rostos. Nas laterais do primeiro plano, capim alto e arbustos em silhueta escura. Céu azul-noturno em cima clareando para âmbar no horizonte.
+>
+> Terço inferior do quadro calmo, escuro e com pouco detalhe (ali fica o palco). Faixa horizontal entre 20% e 36% da altura sem fonte de luz forte atrás (ali entram palavras na edição); a luz principal fica perto do horizonte ou para o lado. Pessoas, se houver, pequenas, de costas ou em silhueta, sem rosto detalhado, sem nudez. Tom reverente, silencioso.
+>
+> Não incluir: rosto, criança em destaque, figura de Cristo, anjos, animais, texto.
+
+- **Tempo:** 87–117,7 s, PROVISÓRIO, fonte `_isaac/edicao/MM11_letra_refroes_tempos.json`; conferir no master.
+- **Animação/continuidade:** parallax diferencial por planos; Q01/Q06 preservam Terra/câmera, Q03/Q04/Q08 preservam vale/aldeias/oliveiras; Q07 sustenta chama pequena; Q08 recolhe luz à direita antes da cozinha. Efeitos e sincronismo na edição, não impressos nas bases.
+- **Camadas e referências:** `_isaac/bases/MM11M_Q05_ref.png`, `_isaac/bases/MM11M_Q05_fundo.png`, `_isaac/bases/MM11M_Q05_meio.png`, `_isaac/bases/MM11M_Q05_frente.png`. Referências reais e prompts de cada edição no registro ligado acima.
+- **Resultado:** imagens geradas e inspecionadas, estudo v01. Dimensões nativas 1670–1672 × 941, SHA-256, prompts efetivos, revisões e limites no registro. Folhas de recorte e stills conferidos no motor local; não equivale a teste em movimento ou aprovação. Nomes locais explicitamente solicitados, sem competir com referência oficial.
+
+### MM-11-Q06 · Luz do mundo, refrão
+
+- **Situação/função:** estudo v01, transformação simbólica sob a música; sem pessoas no telão.
+- **Imagem-base, composição, luz e restrições (prompt preparado):**
+
+> Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Momento: a luz encheu o mundo. Mesma curva da Terra e mesmo céu, mas agora a luz cresceu e está logo acima do horizonte, no centro (a 44% da altura), em marfim luminoso com raios largos e suaves; a face da Terra inteira está iluminada em dourado e marfim, nuvens com contorno de luz, oceanos refletindo; o céu passa do azul-noturno no alto a um âmbar claro perto do horizonte; partículas douradas pequenas flutuam no ar nos cantos de cima. Plenitude sem branco estourado. Não colocar a luz mais alta que 40% da altura. Terço inferior do quadro calmo, escuro e com pouco detalhe (ali fica o palco). Faixa horizontal entre 20% e 36% da altura sem fonte de luz forte atrás (ali entram palavras na edição); a luz principal fica perto do horizonte ou para o lado. Pessoas, se houver, pequenas, de costas ou em silhueta, sem rosto detalhado, sem nudez. Tom reverente, silencioso.
+
+- **Tempo:** 117,7–148,4 s, PROVISÓRIO, fonte `_isaac/edicao/MM11_letra_refroes_tempos.json`; conferir no master.
+- **Animação/continuidade:** parallax diferencial por planos; Q01/Q06 preservam Terra/câmera, Q03/Q04/Q08 preservam vale/aldeias/oliveiras; Q07 sustenta chama pequena; Q08 recolhe luz à direita antes da cozinha. Efeitos e sincronismo na edição, não impressos nas bases.
+- **Camadas e referências:** `_isaac/bases/MM11M_Q06_ref.png`, `_isaac/bases/MM11M_Q06_fundo.png`, `_isaac/bases/MM11M_Q06_meio.png`, `_isaac/bases/MM11M_Q06_frente.png`. Referências reais e prompts de cada edição no registro ligado acima.
+- **Resultado:** imagens geradas e inspecionadas, estudo v01. Dimensões nativas 1670–1672 × 941, SHA-256, prompts efetivos, revisões e limites no registro. Folhas de recorte e stills conferidos no motor local; não equivale a teste em movimento ou aprovação. Nomes locais explicitamente solicitados, sem competir com referência oficial.
+
+### MM-11-Q07 · A candeia no parapeito
+
+- **Situação/função:** estudo v01, transformação simbólica sob a música; sem pessoas no telão.
+- **Imagem-base, composição, luz e restrições (prompt preparado):**
+
+> Gravura em metal colorida no estilo de Gustave Doré, no mesmo acabamento da imagem de referência de estilo anexada: hachuras finas e cruzadas, contorno firme, textura de papel, luz dourada brilhante, sombras em azul-noturno profundo. Imagem horizontal 16:9, na maior resolução possível. Paleta: azul-noturno #142B49, sombra azul #101B29, âmbar/dourado #D3A15B, marfim #E8DFCF, e a luz principal em marfim luminoso #F6EBD2; vermelho só como acento pontual. Sem texto, números, legenda, moldura, borda, marca-d'água, estilo fotográfico, 3D ou desenho animado. Um único instante parado; o movimento será feito na edição.
+>
+> Momento: uma luz pequena que não se apaga. De noite, um parapeito largo de pedra atravessa o quadro na altura de 58% a 62% (abaixo dele, só a parede de pedra escura e calma). Sobre o parapeito, um pouco à esquerda do centro, uma candeia simples de barro acesa, com chama pequena e halo marfim e âmbar, faíscas mínimas subindo. Além do parapeito, ao longe, uma vila sobre colinas com pontinhos de luz nas janelas, e um céu azul-noturno com estrelas. No alto, nos cantos, ramos de oliveira em silhueta escura. Calma, reverência.
+>
+> Terço inferior do quadro calmo, escuro e com pouco detalhe (ali fica o palco). Faixa horizontal entre 20% e 36% da altura sem fonte de luz forte atrás (ali entram palavras na edição); a luz principal fica perto do horizonte ou para o lado. Pessoas, se houver, pequenas, de costas ou em silhueta, sem rosto detalhado, sem nudez. Tom reverente, silencioso.
+>
+> Não incluir: mãos, pessoas, velas modernas, lanternas de metal, texto.
+
+- **Tempo:** 148,4–171,5 s, PROVISÓRIO, fonte `_isaac/edicao/MM11_letra_refroes_tempos.json`; conferir no master.
+- **Animação/continuidade:** parallax diferencial por planos; Q01/Q06 preservam Terra/câmera, Q03/Q04/Q08 preservam vale/aldeias/oliveiras; Q07 sustenta chama pequena; Q08 recolhe luz à direita antes da cozinha. Efeitos e sincronismo na edição, não impressos nas bases.
+- **Camadas e referências:** `_isaac/bases/MM11M_Q07_ref.png`, `_isaac/bases/MM11M_Q07_fundo.png`, `_isaac/bases/MM11M_Q07_meio.png`, `_isaac/bases/MM11M_Q07_frente.png`, `_isaac/bases/MM11M_Q07_luz.png`. Referências reais e prompts de cada edição no registro ligado acima.
+- **Resultado:** imagens geradas e inspecionadas, estudo v01. Dimensões nativas 1670–1672 × 941, SHA-256, prompts efetivos, revisões e limites no registro. Folhas de recorte e stills conferidos no motor local; não equivale a teste em movimento ou aprovação. Nomes locais explicitamente solicitados, sem competir com referência oficial.
+
+### MM-11-Q08 · Refrão final, vale de manhã
+
+- **Situação/função:** estudo v01, transformação simbólica sob a música; sem pessoas no telão.
+- **Imagem-base, composição, luz e restrições (prompt preparado):**
+
+> Edite a imagem 1 sem mudar o enquadramento, a câmera, a perspectiva, a escala nem a posição de nada: mesma proporção 16:9, mesmo tamanho, mesma luz. Não recorte, não amplie, não desloque. Mantenha o mesmo traço de gravura. Momento: manhã plena. O mesmo vale, as mesmas aldeias e oliveiras, agora iluminados pelo sol que nasce à direita, acima dos montes (a 78% da largura e 30% da altura), com raios largos e suaves; casas com paredes de pedra clara tocadas de dourado, telhados com luz, fumaça leve de uma chaminé, céu azul claro com nuvens marfim e douradas. Plenitude, sem branco estourado. Terço inferior do quadro calmo, escuro e com pouco detalhe (ali fica o palco). Faixa horizontal entre 20% e 36% da altura sem fonte de luz forte atrás (ali entram palavras na edição); a luz principal fica perto do horizonte ou para o lado. Pessoas, se houver, pequenas, de costas ou em silhueta, sem rosto detalhado, sem nudez. Tom reverente, silencioso.
+
+- **Tempo:** 171,5–218 s, PROVISÓRIO, fonte `_isaac/edicao/MM11_letra_refroes_tempos.json`; conferir no master.
+- **Animação/continuidade:** parallax diferencial por planos; Q01/Q06 preservam Terra/câmera, Q03/Q04/Q08 preservam vale/aldeias/oliveiras; Q07 sustenta chama pequena; Q08 recolhe luz à direita antes da cozinha. Efeitos e sincronismo na edição, não impressos nas bases.
+- **Camadas e referências:** `_isaac/bases/MM11M_Q08_ref.png`, `_isaac/bases/MM11M_Q08_fundo.png`, `_isaac/bases/MM11M_Q08_meio.png`, `_isaac/bases/MM11M_Q08_luz.png`. Q08 reutiliza frente do Q03. Referências reais e prompts de cada edição no registro ligado acima.
+- **Resultado:** imagens geradas e inspecionadas, estudo v01. Dimensões nativas 1670–1672 × 941, SHA-256, prompts efetivos, revisões e limites no registro. Folhas de recorte e stills conferidos no motor local; não equivale a teste em movimento ou aprovação. Nomes locais explicitamente solicitados, sem competir com referência oficial.

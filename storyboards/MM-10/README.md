@@ -39,6 +39,6 @@ Como preencher: [storyboards/README.md](../README.md).
 
 ## Alternativa de estrela · Q12 · 28/11/2026
 
-Gerada alternativa de estrela pequena de quatro pontas sobre a curva terrestre, com espaço escuro ao redor. O disco atual permanece preservado. A comparação visual favorece a estrela para o ponto luminoso isolado do briefing, mas a escolha cabe a Isaac/direção após conferir o fim da fala e o arquivo mundinho (P-10), ainda ausente. Nenhuma decisão aprovada foi registrada.
+Gerada alternativa de estrela pequena de quatro pontas sobre a curva terrestre, com espaço escuro ao redor. O disco atual permanece preservado. A comparação visual favorece a estrela para o ponto luminoso isolado do briefing, mas a escolha cabe a Isaac/direção após conferir o fim da fala. Por D-65 (28/11), o mundinho fica desconsiderado por ora: sua identificação em P-10 não bloqueia a escolha ou a passagem à MM-11. Nenhuma decisão aprovada foi registrada.
 
 [Ver estudos, comparação e arquivos](../estudos-2026-11-28/README.md) · [Prompts e revisões](../estudos-2026-11-28/prompts-efetivos.md). PNGs completos em `_isaac/bases/`, locais, com os nomes pedidos; JPEGs leves no registro. Resolução nativa 1672 × 941, não 4K. Propostas sem aprovação artística, animação ou teste LED nesta rodada.
