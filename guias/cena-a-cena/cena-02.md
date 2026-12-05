@@ -13,7 +13,7 @@ Em roupas cotidianas, elas se sentam para comer. Religiosidade começa apontando
 | Quando entra | Palco, som e luz | Imagem, material e saída |
 | --- | --- | --- |
 | Abre a casa depois da troca | As mulheres entram em roupa cotidiana. Ladra comenta a fome e Cobiça observa a casa. | Use a casa à noite, com as luzes internas acesas. Combine no ensaio qual imagem recebe a chegada antes da mesa. |
-| Elas chegam à mesa | As atrizes se sentam. A mesa real passa a concentrar a conversa. | Entre com a cozinha da MM-03 V03-01. Para quem está na plateia, a cozinha fica à direita e a metade esquerda fica preta. Sustente o fundo aprovado. |
+| Elas chegam à mesa | As atrizes se sentam. A mesa real passa a concentrar a conversa. | Use a [MM-03 Casa da Mari](<../../entregas-finais/MM-03 Casa da Mari.png>), PNG oficial de 1920 × 1080. Vista da plateia, a cozinha fica à direita e o degradê dissolve a imagem para o preto à esquerda. |
 | Religiosidade pega a Bíblia | Ela explica que a história começou antes da cruz. Autossuficiência pede que seja objetiva. | Segure a cozinha durante a conversa e na abertura da próxima cena. A mudança de responsável acontece com a mesma imagem no telão. |
 
 **Antes de entregar.** Passe a Isaac o arquivo exato da cozinha V03-01. Olhem o enquadramento da plateia com a mesa real no lugar.
