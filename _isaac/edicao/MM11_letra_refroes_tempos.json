@@ -1,0 +1,1111 @@
+{
+  "versao": "v01 (28/11/2026) · PROVISÓRIO · ENSAIO",
+  "faixa": "Luz do Mundo · Fernandinho",
+  "arquivo_audio": "_isaac/audio/Luz-do-Mundo_cortada-3m38s-fade.mp3 (CORTE de 3m38s com fade da gravação; não é master de palco confirmado; P-02)",
+  "duracao_s": 218.0,
+  "fps": 30,
+  "aviso": "PROVISÓRIO. Tempos estimados por análise de sinal, sem ouvir a faixa e sem alinhamento de letra (sem Whisper, a pedido do Isaac). A letra foi consultada só para mapear a estrutura; aqui ficam apenas assuntos e palavras-chave (1–4 palavras), nunca a letra. Conceito visual = PROPOSTA do Claude Code, não aprovada pela direção; não substitui o 'mundinho' (D-65: desconsiderado por ora, sem substituto definido). LOCAL (_isaac/), não subir ao repo.",
+  "metodo": "ffmpeg → mono 22,05 kHz; fluxo espectral (log) → pulso por pente, fase por janela de 30 s; energia por bloco de 2 compassos (3,84 s) em bandas (grave 30–120 Hz, presença 2–4,5 kHz, agudo 6–11 kHz); razão de energia no centro do estéreo (300–3400 Hz) como indício de voz; croma → autossemelhança, novidade (Foote) e tom provável; RMS por segundo para o fade. Script: _isaac/scripts/mm11_analise_v01.py (rodar com 62.5 para a tabela de 3,84 s e com 125 para a fase). Estrutura da letra (5 blocos: 3 estrofes de 3 linhas, recapitulação de 6 linhas = estrofes 2+3, refrão de 3 linhas) consultada no Vagalume só para contagem de linhas e palavras-chave.",
+  "grade": {
+    "bpm": 125.0,
+    "compasso": "4/4 (provável)",
+    "batida_s": 0.48,
+    "compasso_s": 1.92,
+    "fase_da_batida_s": 0.095,
+    "linha_de_letra_s": 5.12,
+    "nota": "O pente dá 62,5 e 125 bpm (meio-tempo e tempo); a fase a 125 bpm é a mesma (0,095 s) em todas as janelas de 30 s: andamento fixo, provável click. O tempo forte do compasso NÃO ficou claro (graves quase iguais nos 4 tempos), por isso o pulso de luz bate em toda batida, mais forte a cada 2. Linhas da letra caem a cada ~5,12 s (8 batidas + 2,67) tanto na 1ª estrofe quanto na recapitulação: indício forte, não prova."
+  },
+  "hipotese": "H2 (adotada): voz entra ~17,9 s; estrofes 1–3 (9 linhas) em 17,9–63,9 s, arranjo leve até 48,6 s e banda cheia a partir da 3ª estrofe (vida/luz/trevas); interlúdio instrumental 63,9–83,1 s e respiro 83,1–87,0 s; recapitulação (6 linhas) 87,0–117,7 s; 1º refrão 117,7–148,4 s (pico de energia); ponte/refrão leve sem baixo 148,4–171,5 s (provável mudança de tom); refrão final 171,5–213,7 s; fade 213,7–218,0 s. H1 (alternativa): 48,6–63,9 já seria um 1º refrão curto; se for, trocar C04/C05 por JESUS/LUZ DO MUNDO.",
+  "entrada_no_palco": "A faixa entra depois da fala da Mari 'nos trouxe pra Luz' (cena-05.md). O clipe começa no mesmo enquadramento do último quadro da MM-10 (Q12) e se transforma na 1ª imagem do MM-11. Palco todo branco durante a música.",
+  "saida": "Ao fim da música a operação volta à cozinha noturna V03-01 (luz à direita, preto à esquerda, D-55). O último quadro do MM-11 escurece até ficar só um brilho quente à direita, no lugar aproximado da lâmpada da cozinha, para o corte não pular.",
+  "secoes": [
+    {
+      "id": "intro",
+      "t0": 0.0,
+      "t1": 17.9,
+      "rotulo": "introdução instrumental (a fala da Mari pode estar terminando)",
+      "confianca": "média",
+      "evidencia": "fade-in 0–3 s; pouca energia central (0,26–0,43) até 17,9 s; graves presentes"
+    },
+    {
+      "id": "estrofe1",
+      "t0": 17.9,
+      "t1": 33.3,
+      "rotulo": "estrofe 1 (3 linhas): o Verbo",
+      "confianca": "média",
+      "evidencia": "centro sobe de 0,40 para 0,58 e agudo +14 dB em 17,9 s (voz entra); arranjo leve, grave −14 a −16 dB"
+    },
+    {
+      "id": "estrofe2",
+      "t0": 33.3,
+      "t1": 48.6,
+      "rotulo": "estrofe 2 (3 linhas): tudo feito por meio dele",
+      "confianca": "baixa",
+      "evidencia": "continuação do arranjo leve; fronteira só pela contagem de linhas (5,12 s)"
+    },
+    {
+      "id": "estrofe3",
+      "t0": 48.6,
+      "t1": 63.9,
+      "rotulo": "estrofe 3 (3 linhas): vida, luz dos homens, luz nas trevas",
+      "confianca": "média",
+      "evidencia": "banda entra em 48,6 s (grave −16 → −4 dB, total +5 dB); voz forte (centro 0,59–0,69); semelhante a 102–114 s (recapitulação, 0,85–0,91)"
+    },
+    {
+      "id": "interludio",
+      "t0": 63.9,
+      "t1": 83.1,
+      "rotulo": "interlúdio instrumental (banda cheia, sem voz)",
+      "confianca": "média",
+      "evidencia": "centro cai para 0,25–0,36 com energia alta; novidade harmônica em 63,9 s"
+    },
+    {
+      "id": "respiro",
+      "t0": 83.1,
+      "t1": 87.0,
+      "rotulo": "respiro / virada antes da recapitulação",
+      "confianca": "média",
+      "evidencia": "agudo cai −17 dB em 83,1 s; novidade em 83,1 e 87,0 s"
+    },
+    {
+      "id": "recap",
+      "t0": 87.0,
+      "t1": 117.7,
+      "rotulo": "recapitulação (6 linhas = estrofes 2 e 3) com banda",
+      "confianca": "média",
+      "evidencia": "voz volta (centro 0,58–0,67); 90,8 s ~ 37,1 s (0,80) e 106,2 s ~ 52,4 s (0,91); 30,7 s = 6 × 5,12 s"
+    },
+    {
+      "id": "refrao1",
+      "t0": 117.7,
+      "t1": 148.4,
+      "rotulo": "refrão (Jesus, luz do mundo) ×2",
+      "confianca": "média",
+      "evidencia": "pico de energia em 117,7 s (agudo e presença no máximo); 121,5 s ~ 175,3 s (0,97) e 136,9 ~ 190,7 (0,87)"
+    },
+    {
+      "id": "ponte",
+      "t0": 148.4,
+      "t1": 171.5,
+      "rotulo": "ponte / refrão leve, sem baixo (provável mudança de tom)",
+      "confianca": "baixa",
+      "evidencia": "grave some (−22 dB em 156–164 s); tom provável muda (B → F#) por volta de 152 s; centro 0,42–0,58"
+    },
+    {
+      "id": "refrao_final",
+      "t0": 171.5,
+      "t1": 213.7,
+      "rotulo": "refrão final (banda cheia, várias vezes)",
+      "confianca": "média",
+      "evidencia": "energia volta ao máximo em 171,5–175,3 s; 183,0 s ~ 129,2 s (0,97)"
+    },
+    {
+      "id": "fade",
+      "t0": 213.7,
+      "t1": 218.0,
+      "rotulo": "fade do corte (não é o fim real da música)",
+      "confianca": "alta",
+      "evidencia": "RMS −4 dB em 214 s, −11 em 216 s, −19 em 217 s"
+    }
+  ],
+  "linhas": [
+    {
+      "id": "E1L1",
+      "secao": "estrofe1",
+      "t_inicio": 17.9,
+      "assunto": "no princípio, o Verbo",
+      "incerto": false,
+      "margem_s": 0.8
+    },
+    {
+      "id": "E1L2",
+      "secao": "estrofe1",
+      "t_inicio": 23.0,
+      "assunto": "o Verbo junto de Deus",
+      "incerto": true,
+      "margem_s": 1.5
+    },
+    {
+      "id": "E1L3",
+      "secao": "estrofe1",
+      "t_inicio": 28.1,
+      "assunto": "o Verbo era Deus",
+      "incerto": true,
+      "margem_s": 1.5
+    },
+    {
+      "id": "E2L1",
+      "secao": "estrofe2",
+      "t_inicio": 33.3,
+      "assunto": "tudo foi feito",
+      "incerto": true,
+      "margem_s": 2.0
+    },
+    {
+      "id": "E2L2",
+      "secao": "estrofe2",
+      "t_inicio": 38.4,
+      "assunto": "por meio dele",
+      "incerto": true,
+      "margem_s": 2.0
+    },
+    {
+      "id": "E2L3",
+      "secao": "estrofe2",
+      "t_inicio": 43.5,
+      "assunto": "nada sem ele",
+      "incerto": true,
+      "margem_s": 2.0
+    },
+    {
+      "id": "E3L1",
+      "secao": "estrofe3",
+      "t_inicio": 48.6,
+      "assunto": "nele estava a vida",
+      "incerto": false,
+      "margem_s": 1.0,
+      "nota": "entrada da banda"
+    },
+    {
+      "id": "E3L2",
+      "secao": "estrofe3",
+      "t_inicio": 53.7,
+      "assunto": "a vida, luz dos homens",
+      "incerto": true,
+      "margem_s": 1.5
+    },
+    {
+      "id": "E3L3",
+      "secao": "estrofe3",
+      "t_inicio": 58.9,
+      "assunto": "a luz brilha nas trevas",
+      "incerto": true,
+      "margem_s": 1.5,
+      "nota": "momento da luz que vence: revelação da camada 'luz' do Q03"
+    },
+    {
+      "id": "R1L1",
+      "secao": "recap",
+      "t_inicio": 87.0,
+      "assunto": "tudo foi feito",
+      "incerto": true,
+      "margem_s": 1.5
+    },
+    {
+      "id": "R1L2",
+      "secao": "recap",
+      "t_inicio": 92.1,
+      "assunto": "por meio dele",
+      "incerto": true,
+      "margem_s": 2.0
+    },
+    {
+      "id": "R1L3",
+      "secao": "recap",
+      "t_inicio": 97.2,
+      "assunto": "nada sem ele",
+      "incerto": true,
+      "margem_s": 2.0
+    },
+    {
+      "id": "R1L4",
+      "secao": "recap",
+      "t_inicio": 102.4,
+      "assunto": "nele estava a vida",
+      "incerto": true,
+      "margem_s": 2.0
+    },
+    {
+      "id": "R1L5",
+      "secao": "recap",
+      "t_inicio": 107.5,
+      "assunto": "a vida, luz dos homens",
+      "incerto": true,
+      "margem_s": 2.0
+    },
+    {
+      "id": "R1L6",
+      "secao": "recap",
+      "t_inicio": 112.6,
+      "assunto": "a luz brilha nas trevas",
+      "incerto": true,
+      "margem_s": 2.0
+    },
+    {
+      "id": "C1L1",
+      "secao": "refrao1",
+      "t_inicio": 117.7,
+      "assunto": "Jesus",
+      "incerto": false,
+      "margem_s": 0.8
+    },
+    {
+      "id": "C1L2",
+      "secao": "refrao1",
+      "t_inicio": 122.8,
+      "assunto": "luz do mundo",
+      "incerto": true,
+      "margem_s": 1.5
+    },
+    {
+      "id": "C1L3",
+      "secao": "refrao1",
+      "t_inicio": 128.0,
+      "assunto": "luz do mundo (2ª)",
+      "incerto": true,
+      "margem_s": 1.5
+    },
+    {
+      "id": "C2L1",
+      "secao": "refrao1",
+      "t_inicio": 133.1,
+      "assunto": "Jesus",
+      "incerto": true,
+      "margem_s": 1.5
+    },
+    {
+      "id": "C2L2",
+      "secao": "refrao1",
+      "t_inicio": 138.2,
+      "assunto": "luz do mundo",
+      "incerto": true,
+      "margem_s": 1.5
+    },
+    {
+      "id": "C2L3",
+      "secao": "refrao1",
+      "t_inicio": 143.3,
+      "assunto": "luz do mundo (2ª)",
+      "incerto": true,
+      "margem_s": 1.5
+    },
+    {
+      "id": "PL1",
+      "secao": "ponte",
+      "t_inicio": 148.4,
+      "assunto": "refrão leve ou improviso (sem baixo)",
+      "incerto": true,
+      "margem_s": 4.0
+    },
+    {
+      "id": "F1L1",
+      "secao": "refrao_final",
+      "t_inicio": 175.3,
+      "assunto": "Jesus",
+      "incerto": true,
+      "margem_s": 2.0
+    },
+    {
+      "id": "F1L2",
+      "secao": "refrao_final",
+      "t_inicio": 180.4,
+      "assunto": "luz do mundo",
+      "incerto": true,
+      "margem_s": 2.0
+    },
+    {
+      "id": "F2L1",
+      "secao": "refrao_final",
+      "t_inicio": 190.7,
+      "assunto": "Jesus",
+      "incerto": true,
+      "margem_s": 2.0
+    },
+    {
+      "id": "F2L2",
+      "secao": "refrao_final",
+      "t_inicio": 195.8,
+      "assunto": "luz do mundo",
+      "incerto": true,
+      "margem_s": 2.0
+    },
+    {
+      "id": "F3L2",
+      "secao": "refrao_final",
+      "t_inicio": 206.0,
+      "assunto": "luz do mundo (última)",
+      "incerto": true,
+      "margem_s": 2.5
+    }
+  ],
+  "cartelas": [
+    {
+      "id": "C01",
+      "texto": "NO PRINCÍPIO",
+      "t_inicio": 18.1,
+      "t_fim": 22.2,
+      "secao": "estrofe1",
+      "linha": "E1L1",
+      "estilo": "tracking",
+      "tamanho": 0.085,
+      "pos": [
+        0.5,
+        0.28
+      ],
+      "incerto": false,
+      "conferir_texto": false
+    },
+    {
+      "id": "C02",
+      "texto": "O VERBO",
+      "t_inicio": 23.1,
+      "t_fim": 27.6,
+      "secao": "estrofe1",
+      "linha": "E1L2",
+      "estilo": "foco",
+      "tamanho": 0.11,
+      "pos": [
+        0.5,
+        0.28
+      ],
+      "incerto": true,
+      "conferir_texto": false
+    },
+    {
+      "id": "C03",
+      "texto": "TUDO POR ELE",
+      "t_inicio": 38.5,
+      "t_fim": 42.8,
+      "secao": "estrofe2",
+      "linha": "E2L2",
+      "estilo": "tinta",
+      "tamanho": 0.085,
+      "pos": [
+        0.5,
+        0.28
+      ],
+      "incerto": true,
+      "conferir_texto": true
+    },
+    {
+      "id": "C04",
+      "texto": "VIDA",
+      "t_inicio": 48.7,
+      "t_fim": 52.8,
+      "secao": "estrofe3",
+      "linha": "E3L1",
+      "estilo": "foco",
+      "tamanho": 0.13,
+      "pos": [
+        0.5,
+        0.28
+      ],
+      "incerto": false,
+      "conferir_texto": false
+    },
+    {
+      "id": "C05",
+      "texto": "LUZ NAS TREVAS",
+      "t_inicio": 59.0,
+      "t_fim": 63.6,
+      "secao": "estrofe3",
+      "linha": "E3L3",
+      "estilo": "luz",
+      "tamanho": 0.095,
+      "pos": [
+        0.5,
+        0.28
+      ],
+      "incerto": true,
+      "conferir_texto": true,
+      "nota": "mesmo instante da revelação da luz no Q03"
+    },
+    {
+      "id": "C06",
+      "texto": "LUZ DOS HOMENS",
+      "t_inicio": 107.6,
+      "t_fim": 111.8,
+      "secao": "recap",
+      "linha": "R1L5",
+      "estilo": "tinta",
+      "tamanho": 0.085,
+      "pos": [
+        0.5,
+        0.28
+      ],
+      "incerto": true,
+      "conferir_texto": true
+    },
+    {
+      "id": "C07",
+      "texto": "JESUS",
+      "t_inicio": 117.8,
+      "t_fim": 121.9,
+      "secao": "refrao1",
+      "linha": "C1L1",
+      "estilo": "luz",
+      "tamanho": 0.13,
+      "pos": [
+        0.5,
+        0.28
+      ],
+      "incerto": false,
+      "conferir_texto": false,
+      "nota": "mesmo instante do único impact frame"
+    },
+    {
+      "id": "C08",
+      "texto": "LUZ DO MUNDO",
+      "t_inicio": 122.9,
+      "t_fim": 127.6,
+      "secao": "refrao1",
+      "linha": "C1L2",
+      "estilo": "tracking",
+      "tamanho": 0.105,
+      "pos": [
+        0.5,
+        0.28
+      ],
+      "incerto": true,
+      "conferir_texto": false
+    },
+    {
+      "id": "C09",
+      "texto": "JESUS",
+      "t_inicio": 133.2,
+      "t_fim": 137.0,
+      "secao": "refrao1",
+      "linha": "C2L1",
+      "estilo": "foco",
+      "tamanho": 0.13,
+      "pos": [
+        0.5,
+        0.28
+      ],
+      "incerto": true,
+      "conferir_texto": false
+    },
+    {
+      "id": "C10",
+      "texto": "LUZ DO MUNDO",
+      "t_inicio": 138.3,
+      "t_fim": 143.0,
+      "secao": "refrao1",
+      "linha": "C2L2",
+      "estilo": "tracking",
+      "tamanho": 0.105,
+      "pos": [
+        0.5,
+        0.28
+      ],
+      "incerto": true,
+      "conferir_texto": false
+    },
+    {
+      "id": "C11",
+      "texto": "JESUS",
+      "t_inicio": 175.4,
+      "t_fim": 179.4,
+      "secao": "refrao_final",
+      "linha": "F1L1",
+      "estilo": "luz",
+      "tamanho": 0.13,
+      "pos": [
+        0.5,
+        0.28
+      ],
+      "incerto": true,
+      "conferir_texto": false
+    },
+    {
+      "id": "C12",
+      "texto": "LUZ DO MUNDO",
+      "t_inicio": 180.5,
+      "t_fim": 185.2,
+      "secao": "refrao_final",
+      "linha": "F1L2",
+      "estilo": "tracking",
+      "tamanho": 0.105,
+      "pos": [
+        0.5,
+        0.28
+      ],
+      "incerto": true,
+      "conferir_texto": false
+    },
+    {
+      "id": "C13",
+      "texto": "JESUS",
+      "t_inicio": 190.8,
+      "t_fim": 194.6,
+      "secao": "refrao_final",
+      "linha": "F2L1",
+      "estilo": "foco",
+      "tamanho": 0.13,
+      "pos": [
+        0.5,
+        0.28
+      ],
+      "incerto": true,
+      "conferir_texto": false
+    },
+    {
+      "id": "C14",
+      "texto": "LUZ DO MUNDO",
+      "t_inicio": 195.9,
+      "t_fim": 200.6,
+      "secao": "refrao_final",
+      "linha": "F2L2",
+      "estilo": "tracking",
+      "tamanho": 0.105,
+      "pos": [
+        0.5,
+        0.28
+      ],
+      "incerto": true,
+      "conferir_texto": false
+    },
+    {
+      "id": "C15",
+      "texto": "LUZ DO MUNDO",
+      "t_inicio": 206.1,
+      "t_fim": 212.6,
+      "secao": "refrao_final",
+      "linha": "F3L2",
+      "estilo": "luz",
+      "tamanho": 0.105,
+      "pos": [
+        0.5,
+        0.28
+      ],
+      "incerto": true,
+      "conferir_texto": false
+    }
+  ],
+  "abertura": {
+    "imagem_mm10": "storyboards/_gravura-ensaio/MM-10/MM10-Q12-gravura.png",
+    "alternativa_estrela": "_isaac/bases/MM10_Q12_estrela_gravura.png",
+    "zoom": 1.05,
+    "fusao_s": [
+      3.0,
+      9.0
+    ],
+    "nota": "O 1º quadro repete o último estado do loop da MM-10 (Q12, zoom 1,05, câmera parada) para o corte não pular. Disco × estrela segue decisão pendente do Isaac com a direção; trocar aqui se mudar."
+  },
+  "convencao_camadas": {
+    "nomes": "_isaac/bases/MM11M_Qxx_ref.png (composição completa) · _fundo.png · _meio.png · _frente.png · _luz.png (opcional)",
+    "fundo": "opaco, cena inteira SEM os elementos de meio/frente, com o que fica atrás deles desenhado (sem buraco)",
+    "chroma": "elemento sólido sobre verde chapado #00FF00, sem sombra projetada nem reflexo verde; o script recorta por dominância do verde, tira o verde das bordas e fecha furos",
+    "screen": "elemento de LUZ (raios, névoa clara, janelas acesas, faíscas) sobre preto puro #000000; o script soma por 'screen', sem recorte",
+    "deteccao": "o modo de cada arquivo é detectado pela borda (verde → chroma, preto → screen); o JSON pode forçar",
+    "alinhamento": "se existir _ref.png, meio/frente/luz são alinhados a ela (ECC afim, limite 5% de escala e 6% de deslocamento)",
+    "reserva": "faltou fundo, meio ou frente → usa _ref.png como imagem única com profundidade (Depth Anything, como o gen.py); sem _ref.png → gravura do MM-10 indicada em 'reserva' (só prévia; repete imagens da MM-10)"
+  },
+  "plano_imagens": [
+    {
+      "quadro": "Q01",
+      "t0": 0.0,
+      "t1": 33.3,
+      "conteudo": "o Verbo antes de tudo: céu profundo, a luz da MM-10 sobre a curva da Terra, véus de névoa",
+      "camadas": {
+        "fundo": 0.12,
+        "meio": 0.45,
+        "frente": 1.0
+      },
+      "cam": {
+        "z": [
+          1.05,
+          1.1
+        ],
+        "dx": [
+          0.0,
+          0.016
+        ],
+        "dz": [
+          0.0,
+          0.03
+        ]
+      },
+      "poeira": "estrelas",
+      "reserva": {
+        "img": "MM10_Q12",
+        "luz": null,
+        "cam": {
+          "z": [
+            1.05,
+            1.12
+          ],
+          "dz": [
+            0.0,
+            0.04
+          ],
+          "off": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              -0.02
+            ]
+          ]
+        }
+      },
+      "transicao_saida": {
+        "tipo": "tinta",
+        "dur": 3.0
+      },
+      "modos": {
+        "fundo": "opaca",
+        "meio": "chroma",
+        "frente": "screen"
+      }
+    },
+    {
+      "quadro": "Q02",
+      "t0": 33.3,
+      "t1": 48.6,
+      "conteudo": "tudo foi feito por meio dele: montes e vale ao amanhecer vistos do alto, ramos em silhueta nas bordas",
+      "camadas": {
+        "fundo": 0.1,
+        "meio": 0.5,
+        "frente": 1.0
+      },
+      "cam": {
+        "z": [
+          1.0,
+          1.06
+        ],
+        "dx": [
+          -0.02,
+          0.02
+        ],
+        "dz": [
+          0.0,
+          0.03
+        ]
+      },
+      "poeira": "motes",
+      "reserva": {
+        "img": "MM10_Q06",
+        "luz": null,
+        "cam": {
+          "z": [
+            1.0,
+            1.07
+          ],
+          "dz": [
+            0.0,
+            0.04
+          ],
+          "dx": [
+            -0.008,
+            0.008
+          ]
+        }
+      },
+      "transicao_saida": {
+        "tipo": "tinta",
+        "dur": 2.4
+      },
+      "modos": {
+        "fundo": "opaca",
+        "meio": "chroma",
+        "frente": "chroma"
+      }
+    },
+    {
+      "quadro": "Q03",
+      "t0": 48.6,
+      "t1": 63.9,
+      "conteudo": "a vida, luz dos homens, luz nas trevas: vale de noite, aldeias apagadas; em 58,9 s um feixe de luz desce",
+      "camadas": {
+        "fundo": 0.1,
+        "meio": 0.5,
+        "frente": 1.0,
+        "luz": 0.3
+      },
+      "revelar_luz": {
+        "t0": 58.6,
+        "dur": 3.5,
+        "modo": "do_alto"
+      },
+      "cam": {
+        "z": [
+          1.0,
+          1.07
+        ],
+        "dx": [
+          0.018,
+          -0.018
+        ],
+        "dz": [
+          0.0,
+          0.035
+        ]
+      },
+      "poeira": "escura",
+      "reserva": {
+        "img": "MM10_Q01",
+        "luz": "trevas_luz",
+        "foco": [
+          0.5,
+          0.18
+        ],
+        "cam": {
+          "z": [
+            1.0,
+            1.08
+          ],
+          "dz": [
+            0.0,
+            0.04
+          ]
+        }
+      },
+      "transicao_saida": {
+        "tipo": "tinta",
+        "dur": 3.0
+      },
+      "modos": {
+        "fundo": "opaca",
+        "meio": "chroma",
+        "frente": "chroma",
+        "luz": "screen"
+      }
+    },
+    {
+      "quadro": "Q04",
+      "t0": 63.9,
+      "t1": 87.0,
+      "conteudo": "a luz se espalha (instrumental): o mesmo vale, as aldeias acendendo uma a uma, céu clareando",
+      "camadas": {
+        "fundo": 0.1,
+        "meio": 0.5,
+        "frente": 1.0,
+        "luz": 0.5
+      },
+      "herda": {
+        "meio": "Q03",
+        "frente": "Q03"
+      },
+      "revelar_luz": {
+        "t0": 64.5,
+        "dur": 16.0,
+        "modo": "esq_dir"
+      },
+      "cam": {
+        "z": [
+          1.07,
+          1.0
+        ],
+        "dx": [
+          -0.02,
+          0.02
+        ],
+        "dz": [
+          0.035,
+          0.0
+        ]
+      },
+      "poeira": "motes",
+      "reserva": {
+        "img": "MM10_Q07",
+        "luz": "amanhecer",
+        "foco": [
+          0.88,
+          0.32
+        ],
+        "cam": {
+          "z": [
+            1.0,
+            1.07
+          ],
+          "dx": [
+            -0.008,
+            0.008
+          ],
+          "dz": [
+            0.0,
+            0.04
+          ]
+        }
+      },
+      "transicao_saida": {
+        "tipo": "tinta",
+        "dur": 3.0
+      },
+      "modos": {
+        "fundo": "opaca",
+        "meio": "chroma",
+        "frente": "chroma",
+        "luz": "screen"
+      }
+    },
+    {
+      "quadro": "Q05",
+      "t0": 87.0,
+      "t1": 117.7,
+      "conteudo": "vida e luz para as pessoas: silhuetas pequenas, de costas, com lamparinas, caminhando para a luz no horizonte",
+      "camadas": {
+        "fundo": 0.1,
+        "meio": 0.45,
+        "frente": 1.0
+      },
+      "cam": {
+        "z": [
+          1.0,
+          1.08
+        ],
+        "dx": [
+          0.015,
+          -0.015
+        ],
+        "dz": [
+          0.0,
+          0.045
+        ]
+      },
+      "poeira": "motes",
+      "reserva": {
+        "img": "MM10_Q06",
+        "luz": null,
+        "cam": {
+          "z": [
+            1.1,
+            1.02
+          ],
+          "dx": [
+            0.008,
+            -0.008
+          ],
+          "dz": [
+            0.04,
+            0.0
+          ],
+          "off": [
+            [
+              0,
+              -0.03
+            ],
+            [
+              0,
+              -0.01
+            ]
+          ]
+        }
+      },
+      "transicao_saida": {
+        "tipo": "luz",
+        "dur": 2.0
+      },
+      "foco_luz_saida": [
+        0.5,
+        0.42
+      ],
+      "modos": {
+        "fundo": "opaca",
+        "meio": "chroma",
+        "frente": "chroma"
+      }
+    },
+    {
+      "quadro": "Q06",
+      "t0": 117.7,
+      "t1": 148.4,
+      "conteudo": "luz do mundo (refrão): a mesma Terra do Q01, agora inteira iluminada ao amanhecer, grande luz no horizonte, partículas douradas",
+      "camadas": {
+        "fundo": 0.12,
+        "meio": 0.4,
+        "frente": 1.0
+      },
+      "pulso_batida": true,
+      "cam": {
+        "z": [
+          1.0,
+          1.08
+        ],
+        "dx": [
+          -0.012,
+          0.012
+        ],
+        "dz": [
+          0.0,
+          0.05
+        ]
+      },
+      "poeira": "motes",
+      "reserva": {
+        "img": "MM10_Q02",
+        "luz": "gloria",
+        "foco": [
+          0.5,
+          0.3
+        ],
+        "cam": {
+          "z": [
+            1.0,
+            1.08
+          ],
+          "dz": [
+            0.0,
+            0.05
+          ]
+        }
+      },
+      "transicao_saida": {
+        "tipo": "tinta",
+        "dur": 3.5
+      },
+      "modos": {
+        "fundo": "opaca",
+        "meio": "chroma",
+        "frente": "screen"
+      }
+    },
+    {
+      "quadro": "Q07",
+      "t0": 148.4,
+      "t1": 171.5,
+      "conteudo": "ponte: a candeia acesa no parapeito de pedra, de noite, vila com luzes ao longe, ramos de oliveira em silhueta no alto (proposta; Mt 5,14-15)",
+      "camadas": {
+        "fundo": 0.1,
+        "meio": 0.6,
+        "frente": 1.0,
+        "luz": 0.6
+      },
+      "cam": {
+        "z": [
+          1.0,
+          1.06
+        ],
+        "dx": [
+          0.0,
+          0.0
+        ],
+        "dz": [
+          0.0,
+          0.05
+        ]
+      },
+      "poeira": "brasas",
+      "reserva": {
+        "img": "MM10_Q01",
+        "luz": null,
+        "cam": {
+          "z": [
+            1.0,
+            1.06
+          ],
+          "dz": [
+            0.0,
+            0.03
+          ],
+          "dx": [
+            0.006,
+            -0.006
+          ]
+        }
+      },
+      "transicao_saida": {
+        "tipo": "luz",
+        "dur": 3.0
+      },
+      "foco_luz_saida": [
+        0.5,
+        0.35
+      ],
+      "modos": {
+        "fundo": "opaca",
+        "meio": "chroma",
+        "frente": "chroma",
+        "luz": "screen"
+      }
+    },
+    {
+      "quadro": "Q08",
+      "t0": 171.5,
+      "t1": 218.0,
+      "conteudo": "refrão final: o mesmo vale do Q03 de manhã, sol nascendo à direita, aldeias iluminadas; no fade a luz se recolhe a um brilho quente à direita (volta à cozinha)",
+      "camadas": {
+        "fundo": 0.1,
+        "meio": 0.5,
+        "frente": 1.0,
+        "luz": 0.15
+      },
+      "herda": {
+        "frente": "Q03"
+      },
+      "pulso_batida": true,
+      "cam": {
+        "z": [
+          1.0,
+          1.07
+        ],
+        "dx": [
+          -0.015,
+          0.01
+        ],
+        "dz": [
+          0.0,
+          0.04
+        ]
+      },
+      "poeira": "motes",
+      "reserva": {
+        "img": "MM10_Q07",
+        "luz": "gloria",
+        "foco": [
+          0.88,
+          0.32
+        ],
+        "cam": {
+          "z": [
+            1.0,
+            1.06
+          ],
+          "dx": [
+            -0.006,
+            0.004
+          ],
+          "dz": [
+            0.0,
+            0.035
+          ]
+        }
+      },
+      "modos": {
+        "fundo": "opaca",
+        "meio": "chroma",
+        "frente": "chroma",
+        "luz": "screen"
+      }
+    }
+  ],
+  "impact_frame": {
+    "t": 117.7,
+    "tipo": "clarão marfim/âmbar suave no 1º 'Jesus' do refrão (não é negativo, não pisca)",
+    "conferir": true
+  },
+  "pulso_na_batida": {
+    "janelas": [
+      [
+        117.7,
+        148.4
+      ],
+      [
+        171.5,
+        213.7
+      ]
+    ],
+    "amt": 0.035,
+    "nota": "toda batida (0,48 s), mais forte a cada 2; só nos refrões"
+  },
+  "saida_brilho": {
+    "t0": 212.0,
+    "t1": 218.0,
+    "pos": [
+      0.78,
+      0.26
+    ],
+    "nota": "ponto aproximado da lâmpada da cozinha V03-01 (1504/1920, 280/1080); conferir com o arquivo do Victor"
+  },
+  "acento_de_cor": {
+    "proposta": "marfim luminoso / branco quente #F6EBD2 com halo âmbar #D3A15B",
+    "status": "PROPOSTA do Claude Code (não aprovada). Segue a ideia do Isaac de um acento por música (ouro em Nasceu em Belém, lilás em Maravilhosa Graça, prata em Ó Noite Santa). Luz do Mundo pede a luz em si como acento e conversa com o palco todo branco; o azul-noturno fica nas trevas do início e some aos poucos."
+  },
+  "zona_do_palco": {
+    "y_min": 0.62,
+    "nota": "faixa inferior (38% da altura) reservada ao palco/dança; nenhuma cartela entra nela; nenhuma camada de frente com detalhe forte ali"
+  }
+}

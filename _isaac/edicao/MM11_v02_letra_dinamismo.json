@@ -1,0 +1,33 @@
+{
+  "versao": "v02b (02/12/2026) · PROVISÓRIO · ENSAIO",
+  "aviso": "Complementa MM11_letra_refroes_tempos.json (v01). Pedido do Isaac em 02/12: letra completa no refrão conforme a fala; vídeo todo mais dinâmico; refrão como clímax; v02b: menos impact (clarão/soco/tremida) e mais movimentação de câmera. TEMPOS DAS PALAVRAS = transcrição Whisper 'small' do corte local (_isaac/work/mm11_whisper_palavras.json), corrigida à mão onde a transcrição errou o texto (ex.: 'Eu canto' = Jesus). Precisão típica ±0,2–0,3 s: ouvir e corrigir aqui. O texto exibido é a letra colada pelo Isaac. Muda a regra 'palavras-chave, nunca a letra inteira' só no refrão: precisa de aprovação da direção e registro em docs/decisoes.md.",
+  "adiantar_s": 0.08,
+  "linhas": [
+    {"id": "R1-L1", "rows": [{"y": 0.19, "tam": 0.12, "p": [["JESUS", 119.16], ["JESUS", 122.16]]}, {"y": 0.35, "tam": 0.12, "p": [["LUZ", 126.88], ["DO", 128.28], ["MUNDO", 128.50]]}]},
+    {"id": "R1-L2", "rows": [{"y": 0.28, "tam": 0.115, "p": [["ELE", 129.74], ["É", 130.44], ["A", 130.70], ["LUZ", 130.82], ["DO", 131.52], ["MUNDO", 132.32]]}]},
+    {"id": "R1-L3", "rows": [{"y": 0.19, "tam": 0.12, "p": [["JESUS", 134.16], ["JESUS", 137.16]]}, {"y": 0.35, "tam": 0.12, "p": [["LUZ", 142.80], ["DO", 143.62], ["MUNDO", 143.86]]}]},
+    {"id": "R1-L4", "fim": 148.4, "rows": [{"y": 0.28, "tam": 0.115, "p": [["ELE", 144.98], ["É", 145.40], ["A", 145.76], ["LUZ", 146.08], ["DO", 146.86], ["MUNDO", 147.68]]}]},
+    {"id": "R2-L1", "rows": [{"y": 0.19, "tam": 0.12, "p": [["JESUS", 175.62], ["JESUS", 178.76]]}, {"y": 0.35, "tam": 0.12, "p": [["LUZ", 180.40], ["DO", 181.82], ["MUNDO", 182.26]]}]},
+    {"id": "R2-L2", "rows": [{"y": 0.28, "tam": 0.115, "p": [["ELE", 183.02], ["É", 184.12], ["A", 184.40], ["LUZ", 184.55], ["DO", 185.02], ["MUNDO", 186.08]]}]},
+    {"id": "R2-L3", "rows": [{"y": 0.19, "tam": 0.12, "p": [["JESUS", 187.98], ["JESUS", 190.96]]}, {"y": 0.35, "tam": 0.12, "p": [["LUZ", 196.02], ["DO", 197.42], ["MUNDO", 197.64]]}]},
+    {"id": "R2-L4", "rows": [{"y": 0.28, "tam": 0.115, "p": [["ELE", 198.42], ["É", 199.00], ["A", 199.40], ["LUZ", 199.68], ["DO", 200.62], ["MUNDO", 201.46]]}]},
+    {"id": "R2-FIM", "fim": 211.5, "rows": [{"y": 0.28, "tam": 0.12, "p": [["LUZ", 202.60], ["DO", 204.04], ["MUNDO", 204.24]]}]}
+  ],
+  "dinamismo": {
+    "transicao_fator": 0.45,
+    "intensidade_fora_do_refrao": 0.5,
+    "janelas_refrao": [[117.7, 148.4], [175.3, 213.7]],
+    "subida_s": 2.0,
+    "cortes_refrao": [[0.0, 0.0, 0.0], [0.12, 0.035, -0.015], [0.06, -0.04, 0.012], [0.18, 0.015, -0.025], [0.09, -0.03, -0.02], [0.15, 0.04, 0.01]],
+    "corte_a_cada_compassos": 2,
+    "balanco": {"fora": [0.012, 0.008], "refrao": [0.028, 0.018]},
+    "respiracao_z": {"fora": 0.03, "refrao": 0.06},
+    "punch_batida": 0.009,
+    "tremida": 0.0012
+  },
+  "impactos": [
+    {"t": 119.16, "forca": 0.4, "onda": false, "zoom": 0.07},
+    {"t": 175.62, "forca": 0.4, "onda": false, "zoom": 0.07}
+  ],
+  "pulso_batida": {"janelas": [[117.7, 148.4], [175.3, 213.7]], "amt": 0.05}
+}

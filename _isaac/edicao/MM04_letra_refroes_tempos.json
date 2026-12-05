@@ -1,0 +1,899 @@
+{
+ "versao": "v01 (28/11/2026) · PROVISÓRIO · ENSAIO",
+ "faixa": "Há Muito Tempo Atrás · Crianças Diante do Trono",
+ "arquivo_audio": "_isaac/audio/Ha-Muito-Tempo-Atras_CDT.mp3 (não é master de palco confirmado; P-02)",
+ "duracao_s": 239.02,
+ "fps": 30,
+ "aviso": "PROVISÓRIO. Tempos estimados por análise de sinal, sem ouvir a faixa e sem alinhamento de letra (sem Whisper, a pedido do Isaac). Todas as linhas e cartelas precisam ser conferidas de ouvido pelo Isaac. Cartelas = só palavras-chave (1–4 palavras), nunca a letra inteira; nada aprovado pela direção. LOCAL (_isaac/), não subir ao repo.",
+ "metodo": "ffmpeg → mono 22,05 kHz; fluxo espectral (log) → pulso por pente e autocorrelação; energia por compasso em bandas (grave 30–120 Hz, voz 200–1200, presença 2–4,5 kHz, agudo 6–11 kHz); razão de energia no centro do estéreo (300–3400 Hz) como indício de voz; croma por compasso → autossemelhança (repetições) e novidade. Script: _isaac/scripts/mm04_analise_v01.py. Linhas distribuídas em frases de 4 compassos (4,5 s) a partir das entradas de voz medidas.",
+ "grade": {
+  "bpm": 160.0,
+  "compasso": "3/4 (equivale a 6/8 com pulso pontuado de ~106,7)",
+  "compasso_s": 1.125,
+  "frase_4_compassos_s": 4.5,
+  "primeiro_tempo_forte_s": 1.09,
+  "fase_do_tempo_s": 0.34,
+  "nota": "A hipótese de ~153 bpm não se confirmou: pente e autocorrelação dão 159,7–160,0 bpm, fase estável na faixa toda (provável click). A periodicidade mais forte é de 3 tempos (1,125 s). Tempos fortes: 1,09 + n × 1,125 s."
+ },
+ "hipotese": "H1: a música tem dois ciclos iguais de 85,5 s (76 compassos): [estrofe leve, sem baixo → refrão com banda cheia] em 18–90 s e 103,5–175,5 s, separados pelo interlúdio 90–103,5 s; depois passagem 175,5–180 s e refrão final (4x) 180–235 s, provavelmente em outro tom. A letra publicada escreve o refrão longo só no fim; se os blocos cheios (58,5–90 e 144–175,5) não forem o refrão, trocar as cartelas C06–C08 e C13–C15.",
+ "secoes": [
+  {
+   "id": "intro",
+   "t0": 0.0,
+   "t1": 18.0,
+   "rotulo": "introdução instrumental (fala por cima no palco)",
+   "confianca": "média",
+   "evidencia": "pouca energia no centro do estéreo até 18 s (sem voz provável); fade-in 0–2,2 s; baixo entra em ~2,2 s; 16 compassos"
+  },
+  {
+   "id": "estrofe1",
+   "t0": 18.0,
+   "t1": 36.0,
+   "rotulo": "estrofe 1 (4 linhas; 'haja luz' é a 3ª)",
+   "confianca": "média",
+   "evidencia": "voz entra ~18,4 s; baixo some em 17,96 s (arranjo leve); respiro 25,5–27,0; acento em 26,96"
+  },
+  {
+   "id": "estrofe2",
+   "t0": 36.0,
+   "t1": 58.5,
+   "rotulo": "estrofe 2 (5 linhas, plantas → seres vivos)",
+   "confianca": "baixa",
+   "evidencia": "sem baixo até 57,3 s; voz contínua; enfraquece em 55–58,5 s"
+  },
+  {
+   "id": "refrao1",
+   "t0": 58.5,
+   "t1": 90.0,
+   "rotulo": "refrão curto + refrão (H1) com banda cheia",
+   "confianca": "baixa",
+   "evidencia": "golpe em 58,47 s, baixo e banda cheia; 28 compassos; mesmo encadeamento harmônico de 144–175,5 s"
+  },
+  {
+   "id": "interludio",
+   "t0": 90.0,
+   "t1": 103.5,
+   "rotulo": "interlúdio instrumental",
+   "confianca": "média",
+   "evidencia": "energia central cai (sem voz provável) 90–103,5 s; corresponde harmonicamente a 9–18 s"
+  },
+  {
+   "id": "estrofe3",
+   "t0": 103.5,
+   "t1": 121.5,
+   "rotulo": "estrofe 3 (primeiro homem)",
+   "confianca": "média",
+   "evidencia": "o trecho 103,5–189 s repete a harmonia de 18–103,5 s (deslocamento de 85,5 s = 76 compassos); voz volta em 103,5"
+  },
+  {
+   "id": "estrofe4",
+   "t0": 121.5,
+   "t1": 144.0,
+   "rotulo": "estrofe 4 (Adão e Eva, primeira família)",
+   "confianca": "baixa",
+   "evidencia": "respiro em ~121,5 s; voz some em 140,2–144 s"
+  },
+  {
+   "id": "refrao2",
+   "t0": 144.0,
+   "t1": 175.5,
+   "rotulo": "refrão curto + refrão (H1)",
+   "confianca": "baixa",
+   "evidencia": "espelho de 58,5–90 s (semelhança harmônica 0,88–0,97)"
+  },
+  {
+   "id": "passagem",
+   "t0": 175.5,
+   "t1": 180.0,
+   "rotulo": "passagem / provável mudança de tom",
+   "confianca": "média",
+   "evidencia": "voz quase some 175,5–180 s; perfil harmônico muda (D/G/A → G/E/F#/B)"
+  },
+  {
+   "id": "refrao_final",
+   "t0": 180.0,
+   "t1": 235.0,
+   "rotulo": "refrão final (4x)",
+   "confianca": "média",
+   "evidencia": "blocos de 8 compassos (9 s) muito parecidos entre si (0,8–0,9) de 180 a 234 s"
+  },
+  {
+   "id": "final",
+   "t0": 235.0,
+   "t1": 239.02,
+   "rotulo": "fade-out",
+   "confianca": "alta",
+   "evidencia": "energia cai de 235 a 239 s"
+  }
+ ],
+ "linhas": [
+  {
+   "id": "E1L1",
+   "secao": "estrofe1",
+   "t_inicio": 18.0,
+   "assunto": "abertura: muito tempo atrás",
+   "incerto": false,
+   "margem_s": 1.2,
+   "nota": "entrada da voz medida (~18,4 s, energia central sobe)"
+  },
+  {
+   "id": "E1L2",
+   "secao": "estrofe1",
+   "t_inicio": 22.5,
+   "assunto": "o mundo ainda não existia",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "E1L3",
+   "secao": "estrofe1",
+   "t_inicio": 27.0,
+   "assunto": "Deus fala: haja luz",
+   "incerto": true,
+   "margem_s": 2.3,
+   "nota": "respiro 25,5–27,0 s e acento de baixo em 26,96 s; candidato forte, conferir de ouvido"
+  },
+  {
+   "id": "E1L4",
+   "secao": "estrofe1",
+   "t_inicio": 31.5,
+   "assunto": "céu, mar, terra e ar",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "E2L1",
+   "secao": "estrofe2",
+   "t_inicio": 36.0,
+   "assunto": "plantas, deserto, riacho",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "E2L2",
+   "secao": "estrofe2",
+   "t_inicio": 40.5,
+   "assunto": "pedras e montes",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "E2L3",
+   "secao": "estrofe2",
+   "t_inicio": 45.0,
+   "assunto": "animais de todo tamanho",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "E2L4",
+   "secao": "estrofe2",
+   "t_inicio": 49.5,
+   "assunto": "peixes, aves, répteis",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "E2L5",
+   "secao": "estrofe2",
+   "t_inicio": 54.0,
+   "assunto": "todo ser vivo feito por Deus",
+   "incerto": true,
+   "margem_s": 2.3,
+   "nota": "voz vai diminuindo até 58,5 s; o refrão curto pode estar aqui ou no golpe de 58,5 s"
+  },
+  {
+   "id": "RC1",
+   "secao": "refrao1",
+   "t_inicio": 58.5,
+   "assunto": "refrão curto: há muito tempo atrás",
+   "incerto": true,
+   "margem_s": 2.3,
+   "nota": "golpe forte da banda em 58,47 s (maior ataque da 1ª metade)"
+  },
+  {
+   "id": "R1L1",
+   "secao": "refrao1",
+   "t_inicio": 58.5,
+   "assunto": "tudo era lindo",
+   "incerto": true,
+   "margem_s": 2.3,
+   "nota": "H1: o bloco cheio 58,5–90 s é o refrão; a letra publicada só escreve o refrão no fim"
+  },
+  {
+   "id": "R1L2",
+   "secao": "refrao1",
+   "t_inicio": 63.0,
+   "assunto": "não havia espinhos",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "R1L3",
+   "secao": "refrao1",
+   "t_inicio": 67.5,
+   "assunto": "tudo perfeito",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "R1L4",
+   "secao": "refrao1",
+   "t_inicio": 72.0,
+   "assunto": "não havia dor",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "R1L5",
+   "secao": "refrao1",
+   "t_inicio": 76.5,
+   "assunto": "há muito tempo atrás",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "R1L6",
+   "secao": "refrao1",
+   "t_inicio": 81.0,
+   "assunto": "repetição / fecho do refrão",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "E3L1",
+   "secao": "estrofe3",
+   "t_inicio": 103.5,
+   "assunto": "o primeiro homem",
+   "incerto": true,
+   "margem_s": 2.3,
+   "nota": "volta da voz medida em ~103,5 s depois do interlúdio"
+  },
+  {
+   "id": "E3L2",
+   "secao": "estrofe3",
+   "t_inicio": 108.0,
+   "assunto": "formado do pó da terra",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "E3L3",
+   "secao": "estrofe3",
+   "t_inicio": 112.5,
+   "assunto": "o sopro de vida",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "E3L4",
+   "secao": "estrofe3",
+   "t_inicio": 117.0,
+   "assunto": "no jardim, com a companheira",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "E4L1",
+   "secao": "estrofe4",
+   "t_inicio": 121.5,
+   "assunto": "Adão e Eva, a primeira família",
+   "incerto": true,
+   "margem_s": 2.3,
+   "nota": "respiro curto em ~121,5 s"
+  },
+  {
+   "id": "E4L2",
+   "secao": "estrofe4",
+   "t_inicio": 126.0,
+   "assunto": "felizes, em harmonia",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "E4L3",
+   "secao": "estrofe4",
+   "t_inicio": 130.5,
+   "assunto": "Deus os visitava",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "E4L4",
+   "secao": "estrofe4",
+   "t_inicio": 135.0,
+   "assunto": "passeava com eles no jardim / amigos de Deus",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "E4L5",
+   "secao": "estrofe4",
+   "t_inicio": 139.5,
+   "assunto": "eco final da estrofe",
+   "incerto": true,
+   "margem_s": 2.3,
+   "nota": "voz some em 140,2–144 s"
+  },
+  {
+   "id": "RC2",
+   "secao": "refrao2",
+   "t_inicio": 144.0,
+   "assunto": "refrão curto: há muito tempo atrás",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "R2L1",
+   "secao": "refrao2",
+   "t_inicio": 144.0,
+   "assunto": "tudo era lindo",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "R2L2",
+   "secao": "refrao2",
+   "t_inicio": 148.5,
+   "assunto": "não havia espinhos",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "R2L3",
+   "secao": "refrao2",
+   "t_inicio": 153.0,
+   "assunto": "tudo perfeito",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "R2L4",
+   "secao": "refrao2",
+   "t_inicio": 157.5,
+   "assunto": "não havia dor",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "R2L5",
+   "secao": "refrao2",
+   "t_inicio": 162.0,
+   "assunto": "há muito tempo atrás",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "R2L6",
+   "secao": "refrao2",
+   "t_inicio": 166.5,
+   "assunto": "repetição / fecho do refrão",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "RFa1",
+   "secao": "refrao_final",
+   "t_inicio": 180.0,
+   "assunto": "tudo era lindo",
+   "incerto": true,
+   "margem_s": 2.3,
+   "nota": "nova tonalidade provável a partir de ~176–182 s; blocos de 8 compassos (9 s) se repetem até 234 s"
+  },
+  {
+   "id": "RFa2",
+   "secao": "refrao_final",
+   "t_inicio": 184.5,
+   "assunto": "não havia espinhos",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "RFa3",
+   "secao": "refrao_final",
+   "t_inicio": 189.0,
+   "assunto": "tudo perfeito",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "RFa4",
+   "secao": "refrao_final",
+   "t_inicio": 193.5,
+   "assunto": "não havia dor",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "RFa5",
+   "secao": "refrao_final",
+   "t_inicio": 198.0,
+   "assunto": "há muito tempo atrás",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "RFa6",
+   "secao": "refrao_final",
+   "t_inicio": 202.5,
+   "assunto": "há muito tempo atrás (repetição)",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "RFb1",
+   "secao": "refrao_final",
+   "t_inicio": 207.0,
+   "assunto": "2ª passada do refrão",
+   "incerto": true,
+   "margem_s": 2.3
+  },
+  {
+   "id": "RFb5",
+   "secao": "refrao_final",
+   "t_inicio": 225.0,
+   "assunto": "há muito tempo atrás (repetições finais, '4x')",
+   "incerto": true,
+   "margem_s": 2.3
+  }
+ ],
+ "cartelas": [
+  {
+   "id": "C01",
+   "texto": "HÁ MUITO TEMPO",
+   "t_inicio": 18.4,
+   "t_fim": 22.0,
+   "secao": "estrofe1",
+   "linha": "E1L1",
+   "estilo": "tracking",
+   "tamanho": 0.08,
+   "pos": [
+    0.5,
+    0.3
+   ],
+   "incerto": false,
+   "conferir_texto": false
+  },
+  {
+   "id": "C02",
+   "texto": "HAJA LUZ",
+   "t_inicio": 27.0,
+   "t_fim": 31.0,
+   "secao": "estrofe1",
+   "linha": "E1L3",
+   "estilo": "luz",
+   "tamanho": 0.12,
+   "pos": [
+    0.5,
+    0.3
+   ],
+   "incerto": true,
+   "conferir_texto": false,
+   "nota": "mesmo instante do verde no palco e do único impact frame (clarão suave)"
+  },
+  {
+   "id": "C03",
+   "texto": "CÉU · MAR · TERRA",
+   "t_inicio": 31.7,
+   "t_fim": 35.2,
+   "secao": "estrofe1",
+   "linha": "E1L4",
+   "estilo": "tinta",
+   "tamanho": 0.07,
+   "pos": [
+    0.5,
+    0.3
+   ],
+   "incerto": true,
+   "conferir_texto": false
+  },
+  {
+   "id": "C04",
+   "texto": "PLANTAS",
+   "t_inicio": 36.3,
+   "t_fim": 40.0,
+   "secao": "estrofe2",
+   "linha": "E2L1",
+   "estilo": "foco",
+   "tamanho": 0.085,
+   "pos": [
+    0.5,
+    0.3
+   ],
+   "incerto": true,
+   "conferir_texto": false
+  },
+  {
+   "id": "C05",
+   "texto": "ANIMAIS",
+   "t_inicio": 45.3,
+   "t_fim": 49.0,
+   "secao": "estrofe2",
+   "linha": "E2L3",
+   "estilo": "foco",
+   "tamanho": 0.085,
+   "pos": [
+    0.5,
+    0.3
+   ],
+   "incerto": true,
+   "conferir_texto": false
+  },
+  {
+   "id": "C06",
+   "texto": "TUDO ERA LINDO",
+   "t_inicio": 58.6,
+   "t_fim": 62.6,
+   "secao": "refrao1",
+   "linha": "R1L1",
+   "estilo": "tinta",
+   "tamanho": 0.085,
+   "pos": [
+    0.5,
+    0.3
+   ],
+   "incerto": true,
+   "conferir_texto": true
+  },
+  {
+   "id": "C07",
+   "texto": "SEM DOR",
+   "t_inicio": 72.0,
+   "t_fim": 75.8,
+   "secao": "refrao1",
+   "linha": "R1L4",
+   "estilo": "foco",
+   "tamanho": 0.095,
+   "pos": [
+    0.5,
+    0.3
+   ],
+   "incerto": true,
+   "conferir_texto": true
+  },
+  {
+   "id": "C08",
+   "texto": "HÁ MUITO TEMPO ATRÁS",
+   "t_inicio": 76.6,
+   "t_fim": 81.5,
+   "secao": "refrao1",
+   "linha": "R1L5",
+   "estilo": "tracking",
+   "tamanho": 0.075,
+   "pos": [
+    0.5,
+    0.3
+   ],
+   "incerto": true,
+   "conferir_texto": false
+  },
+  {
+   "id": "C09",
+   "texto": "O PRIMEIRO HOMEM",
+   "t_inicio": 103.7,
+   "t_fim": 107.6,
+   "secao": "estrofe3",
+   "linha": "E3L1",
+   "estilo": "tinta",
+   "tamanho": 0.08,
+   "pos": [
+    0.5,
+    0.3
+   ],
+   "incerto": true,
+   "conferir_texto": false
+  },
+  {
+   "id": "C10",
+   "texto": "SOPRO DE VIDA",
+   "t_inicio": 112.7,
+   "t_fim": 116.5,
+   "secao": "estrofe3",
+   "linha": "E3L3",
+   "estilo": "foco",
+   "tamanho": 0.085,
+   "pos": [
+    0.5,
+    0.3
+   ],
+   "incerto": true,
+   "conferir_texto": true
+  },
+  {
+   "id": "C11",
+   "texto": "ADÃO E EVA",
+   "t_inicio": 121.7,
+   "t_fim": 125.6,
+   "secao": "estrofe4",
+   "linha": "E4L1",
+   "estilo": "tinta",
+   "tamanho": 0.09,
+   "pos": [
+    0.5,
+    0.3
+   ],
+   "incerto": true,
+   "conferir_texto": false
+  },
+  {
+   "id": "C12",
+   "texto": "AMIGOS DE DEUS",
+   "t_inicio": 135.2,
+   "t_fim": 139.2,
+   "secao": "estrofe4",
+   "linha": "E4L4",
+   "estilo": "foco",
+   "tamanho": 0.085,
+   "pos": [
+    0.5,
+    0.3
+   ],
+   "incerto": true,
+   "conferir_texto": true
+  },
+  {
+   "id": "C13",
+   "texto": "TUDO ERA LINDO",
+   "t_inicio": 144.1,
+   "t_fim": 148.1,
+   "secao": "refrao2",
+   "linha": "R2L1",
+   "estilo": "tinta",
+   "tamanho": 0.085,
+   "pos": [
+    0.5,
+    0.3
+   ],
+   "incerto": true,
+   "conferir_texto": true
+  },
+  {
+   "id": "C14",
+   "texto": "SEM DOR",
+   "t_inicio": 157.5,
+   "t_fim": 161.4,
+   "secao": "refrao2",
+   "linha": "R2L4",
+   "estilo": "foco",
+   "tamanho": 0.095,
+   "pos": [
+    0.5,
+    0.3
+   ],
+   "incerto": true,
+   "conferir_texto": true
+  },
+  {
+   "id": "C15",
+   "texto": "HÁ MUITO TEMPO ATRÁS",
+   "t_inicio": 162.1,
+   "t_fim": 167.0,
+   "secao": "refrao2",
+   "linha": "R2L5",
+   "estilo": "tracking",
+   "tamanho": 0.075,
+   "pos": [
+    0.5,
+    0.3
+   ],
+   "incerto": true,
+   "conferir_texto": false
+  },
+  {
+   "id": "C16",
+   "texto": "TUDO ERA LINDO",
+   "t_inicio": 180.2,
+   "t_fim": 184.2,
+   "secao": "refrao_final",
+   "linha": "RFa1",
+   "estilo": "tinta",
+   "tamanho": 0.09,
+   "pos": [
+    0.5,
+    0.3
+   ],
+   "incerto": true,
+   "conferir_texto": true
+  },
+  {
+   "id": "C17",
+   "texto": "SEM ESPINHOS",
+   "t_inicio": 184.6,
+   "t_fim": 188.6,
+   "secao": "refrao_final",
+   "linha": "RFa2",
+   "estilo": "foco",
+   "tamanho": 0.085,
+   "pos": [
+    0.5,
+    0.3
+   ],
+   "incerto": true,
+   "conferir_texto": true
+  },
+  {
+   "id": "C18",
+   "texto": "PERFEITO",
+   "t_inicio": 189.1,
+   "t_fim": 193.1,
+   "secao": "refrao_final",
+   "linha": "RFa3",
+   "estilo": "tinta",
+   "tamanho": 0.1,
+   "pos": [
+    0.5,
+    0.3
+   ],
+   "incerto": true,
+   "conferir_texto": true
+  },
+  {
+   "id": "C19",
+   "texto": "SEM DOR",
+   "t_inicio": 193.6,
+   "t_fim": 197.6,
+   "secao": "refrao_final",
+   "linha": "RFa4",
+   "estilo": "foco",
+   "tamanho": 0.1,
+   "pos": [
+    0.5,
+    0.3
+   ],
+   "incerto": true,
+   "conferir_texto": true
+  },
+  {
+   "id": "C20",
+   "texto": "HÁ MUITO TEMPO ATRÁS",
+   "t_inicio": 198.1,
+   "t_fim": 203.5,
+   "secao": "refrao_final",
+   "linha": "RFa5",
+   "estilo": "tracking",
+   "tamanho": 0.08,
+   "pos": [
+    0.5,
+    0.3
+   ],
+   "incerto": true,
+   "conferir_texto": false
+  },
+  {
+   "id": "C21",
+   "texto": "HÁ MUITO TEMPO ATRÁS",
+   "t_inicio": 225.1,
+   "t_fim": 234.5,
+   "secao": "refrao_final",
+   "linha": "RFb5",
+   "estilo": "tracking",
+   "tamanho": 0.085,
+   "pos": [
+    0.5,
+    0.3
+   ],
+   "incerto": true,
+   "conferir_texto": false,
+   "nota": "fica até o fim da voz; sai antes do fade"
+  }
+ ],
+ "plano_imagens": [
+  {
+   "quadro": "Q01",
+   "arquivo": "MM04M_Q01_gravura.png",
+   "t0": 0.0,
+   "t1": 27.0,
+   "conteudo": "trevas: terra sem forma, águas escuras",
+   "transicao_saida": {
+    "tipo": "luz",
+    "dur": 2.4
+   }
+  },
+  {
+   "quadro": "Q02",
+   "arquivo": "MM04M_Q02_gravura.png",
+   "t0": 27.0,
+   "t1": 36.0,
+   "conteudo": "haja luz: luz sobre céu e águas",
+   "transicao_saida": {
+    "tipo": "tinta",
+    "dur": 3.0
+   }
+  },
+  {
+   "quadro": "Q03",
+   "arquivo": "MM04M_Q03_gravura.png",
+   "t0": 36.0,
+   "t1": 45.0,
+   "conteudo": "plantas, deserto, riacho, montes",
+   "transicao_saida": {
+    "tipo": "tinta",
+    "dur": 3.0
+   }
+  },
+  {
+   "quadro": "Q04",
+   "arquivo": "MM04M_Q04_gravura.png",
+   "t0": 45.0,
+   "t1": 58.5,
+   "conteudo": "animais (pequenos, ao longe)",
+   "transicao_saida": {
+    "tipo": "tinta",
+    "dur": 2.0
+   }
+  },
+  {
+   "quadro": "Q05",
+   "arquivo": "MM04M_Q05_gravura.png",
+   "t0": 58.5,
+   "t1": 103.5,
+   "conteudo": "jardim pleno (conversão da base MM04_Q01)",
+   "pulso_compasso": [
+    58.5,
+    90.0
+   ],
+   "transicao_saida": {
+    "tipo": "tinta",
+    "dur": 3.0
+   }
+  },
+  {
+   "quadro": "Q06",
+   "arquivo": "MM04M_Q06_gravura.png",
+   "t0": 103.5,
+   "t1": 121.5,
+   "conteudo": "o primeiro homem (figura de luz)",
+   "transicao_saida": {
+    "tipo": "tinta",
+    "dur": 3.0
+   }
+  },
+  {
+   "quadro": "Q07",
+   "arquivo": "MM04M_Q07_gravura.png",
+   "t0": 121.5,
+   "t1": 144.0,
+   "conteudo": "Adão e Eva, primeira família (figuras de luz, de costas)",
+   "transicao_saida": {
+    "tipo": "tinta",
+    "dur": 3.0
+   }
+  },
+  {
+   "quadro": "Q05",
+   "arquivo": "MM04M_Q05_gravura.png",
+   "t0": 144.0,
+   "t1": 180.0,
+   "conteudo": "jardim pleno (2ª vez, outro movimento)",
+   "pulso_compasso": [
+    144.0,
+    175.5
+   ],
+   "transicao_saida": {
+    "tipo": "tinta",
+    "dur": 4.0
+   }
+  },
+  {
+   "quadro": "Q08",
+   "arquivo": "MM04M_Q08_gravura.png",
+   "t0": 180.0,
+   "t1": 239.02,
+   "conteudo": "jardim em glória (opcional; sem ela, Q05 aquecido)",
+   "pulso_compasso": [
+    180.0,
+    235.0
+   ],
+   "reserva": "Q05"
+  }
+ ],
+ "impact_frame": {
+  "t": 27.0,
+  "tipo": "clarão dourado suave (não é negativo), junto de 'haja luz' e do verde no palco",
+  "conferir": true
+ },
+ "zona_do_palco": {
+  "y_min": 0.62,
+  "nota": "faixa inferior (38% da altura) reservada à dança; nenhuma cartela entra nela"
+ }
+}
